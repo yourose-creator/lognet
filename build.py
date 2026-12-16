@@ -19,7 +19,8 @@ mobile_footer='''
  html.ns.ns body footer>div:not(.red_footer_banner){padding:28px 20px 36px!important;margin:0!important}
  html.ns.ns body footer .col-lg-9,html.ns.ns body footer .col-lg-3{padding:0!important;float:none;width:100%}
  html.ns.ns body footer .col-lg-9 .footer-top{display:flex;flex-wrap:wrap;row-gap:10px;height:auto!important;margin-bottom:18px}
- html.ns.ns body footer .footer-top a{font-size:12px!important;font-weight:500;letter-spacing:.04em;padding:0 10px!important}
+ html.ns.ns body footer .col-lg-9 .footer-top{column-gap:18px}
+ html.ns.ns body footer .footer-top a{font-size:12px!important;font-weight:500;letter-spacing:.04em;padding:0!important;border-left:0!important}
  html.ns.ns body footer .footer-bottom .col-xs-12{padding:0!important;position:static}
  html.ns.ns body footer .col-lg-9 .footer-bottom span{display:block;font-size:11px!important;line-height:1.75!important}
  html.ns.ns body footer .col-lg-9 .footer-bottom br{display:none}
