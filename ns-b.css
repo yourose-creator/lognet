@@ -80,3 +80,10 @@ html.ns.v-b body footer{border-top:1px solid #1f1f1f}
 html.ns.v-b body .main_items_type1 .new-product:before,
 html.ns.v-b body .main_items_type1 .best-product:before,
 html.ns.v-b body .main_items_type1 .discount:before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:#ff2b3d;margin-right:6px;vertical-align:middle;position:relative;top:-1px}
+
+/* ---------- 모바일 슬라이더: 묵직한 가속·감속 + 아래쪽 어둡게 ---------- */
+@media (max-width:991px){
+ html.ns.v-b.pg-main body .slider-v2 .swiper-wrapper{transition-timing-function:cubic-bezier(.77,0,.18,1)!important}
+ html.ns.v-b.pg-main body .slider-v2 .swiper-slide{position:relative}
+ html.ns.v-b.pg-main body .slider-v2 .swiper-slide:after{content:"";position:absolute;left:0;right:0;bottom:0;height:45%;background:linear-gradient(transparent,rgba(0,0,0,.55));pointer-events:none}
+}

@@ -354,6 +354,13 @@ html.ns.ns body .main_items_type1 .new-product,
 html.ns.ns body .main_items_type1 .best-product,
 html.ns.ns body .main_items_type1 .discount{background:#000!important;color:#fff!important}
 
+/* ---------- 모바일 슬라이더: 옆 사진은 흐리게, 지금 사진은 천천히 줌아웃 ---------- */
+@media (max-width:991px){
+ html.ns.ns.pg-main body .slider-v2 .swiper-slide{opacity:.25;overflow:hidden;transition:opacity .8s cubic-bezier(.4,0,.2,1)}
+ html.ns.ns.pg-main body .slider-v2 .swiper-slide-active{opacity:1}
+ html.ns.ns.pg-main body .slider-v2 .swiper-slide-active img{animation:nsA-kb 4.5s cubic-bezier(.2,.6,.3,1) both}
+}
+
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3 strong{display:none}
