@@ -1,6 +1,6 @@
-# ns.css + 목업 레이어 + 섹션 제목 변경 → dist/ns_A.css 등 완성 파일 생성
+# src/ns-original.css + 시안별 src/plan-*.css + 공통 수정 → dist/시안X_ns.css, dist/plan-x.css, ns-live.css 생성
 import re
-base=open('ns.css',encoding='utf-8').read()
+base=open('src/ns-original.css',encoding='utf-8').read()
 base_imps=re.findall(r'@import url\([^)]*\)[^;\n]*;\n',base)
 base_body=re.sub(r'@import url\([^)]*\)[^;\n]*;\n','',base)
 titles='''
@@ -58,13 +58,14 @@ html.ns.ns.ns body .main_items_type1 .best-product,
 html.ns.ns.ns body .main_items_type1 .discount{background:rgba(0,0,0,.6)!important;color:#fff!important;border-radius:2px!important;box-shadow:none!important;-webkit-backdrop-filter:blur(4px)!important;backdrop-filter:blur(4px)!important}
 '''
 plans={'A':(None,'NS 기존 스킨'),'B':('a','Gallery White'),'C':('b','Paddock Night'),'D':('d','Lookbook')}
+srcfile={'a':'src/plan-b.css','b':'src/plan-c.css','d':'src/plan-d.css'}
 import os
 for old in ['dist/ns_A.css','dist/ns_B.css','dist/ns_C.css','dist/시안A_ns.css','dist/시안B_ns.css','dist/시안C_ns.css','dist/시안D_ns.css']:
     if os.path.exists(old): os.remove(old)
 for plan,(v,n) in plans.items():
     imps=[]; body=''
     if v:
-        src=open(f'ns-{v}.css',encoding='utf-8').read()
+        src=open(srcfile[v],encoding='utf-8').read()
         imps=re.findall(r'@import url\([^)]*\)[^;\n]*;\n',src)
         body=re.sub(r'@import url\([^)]*\)[^;\n]*;\n','',src).replace(f'html.ns.v-{v}','html.ns.ns')
         body=re.sub(r'\n\s*사용법:[^\n]*\*/',' */',body)
