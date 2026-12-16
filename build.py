@@ -35,13 +35,19 @@ mobile_footer='''
  html.ns.ns body footer .col-lg-3 br{display:none}
 }
 '''
-names={'a':'Gallery White','b':'Paddock Night','c':'Race Spec'}
-for v,n in names.items():
-    src=open(f'ns-{v}.css',encoding='utf-8').read()
-    imps=re.findall(r'@import url\([^)]*\)[^;\n]*;\n',src)
-    body=re.sub(r'@import url\([^)]*\)[^;\n]*;\n','',src).replace(f'html.ns.v-{v}','html.ns.ns')
-    body=re.sub(r'\n\s*사용법:[^\n]*\*/',' */',body)
-    out=''.join(base_imps+imps)+f'/* 알파인스타즈 코리아 NS 스킨 — 목업 {v.upper()} ({n})\n   ns.css + 목업 {v.upper()} + 섹션 제목 변경을 합친 완성 파일. 로그넷 미리보기 스위치(html.ns)가 켜지면 적용 */\n'+base_body+f'\n/* ==================== 목업 {v.upper()}: {n} ==================== */\n'+body+titles+mobile_footer
-    assert f'v-{v}' not in out, v
-    open(f'dist/ns_{v.upper()}.css','w',encoding='utf-8').write(out)
-    print(v, len(out))
+plans={'A':(None,'NS 기존 스킨'),'B':('a','Gallery White'),'C':('b','Paddock Night'),'D':('d','Studio')}
+import os
+for old in ['dist/ns_A.css','dist/ns_B.css','dist/ns_C.css','dist/시안A_ns.css','dist/시안B_ns.css','dist/시안C_ns.css','dist/시안D_ns.css']:
+    if os.path.exists(old): os.remove(old)
+for plan,(v,n) in plans.items():
+    imps=[]; body=''
+    if v:
+        src=open(f'ns-{v}.css',encoding='utf-8').read()
+        imps=re.findall(r'@import url\([^)]*\)[^;\n]*;\n',src)
+        body=re.sub(r'@import url\([^)]*\)[^;\n]*;\n','',src).replace(f'html.ns.v-{v}','html.ns.ns')
+        body=re.sub(r'\n\s*사용법:[^\n]*\*/',' */',body)
+        assert f'v-{v}' not in body, v
+        body=f'\n/* ==================== 시안 {plan}: {n} ==================== */\n'+body
+    out=''.join(base_imps+imps)+f'/* 알파인스타즈 코리아 NS 스킨 — 시안 {plan} ({n})\n   로그넷 미리보기 스위치(html.ns)가 켜지면 적용 */\n'+base_body+body+titles+mobile_footer
+    open(f'dist/시안{plan}_ns.css','w',encoding='utf-8').write(out)
+    print(plan, n, len(out), out.count('/*')==out.count('*/'), out.count('{')==out.count('}'))

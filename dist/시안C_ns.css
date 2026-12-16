@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600&display=swap");
-/* 알파인스타즈 코리아 NS 스킨 — 목업 B (Paddock Night)
-   ns.css + 목업 B + 섹션 제목 변경을 합친 완성 파일. 로그넷 미리보기 스위치(html.ns)가 켜지면 적용 */
+/* 알파인스타즈 코리아 NS 스킨 — 시안 C (Paddock Night)
+   로그넷 미리보기 스위치(html.ns)가 켜지면 적용 */
 /* Alpinestars Korea 새 스킨 (기준: alpinestars_renewal_v3). html.ns 가 붙은 경우(미리보기 스위치 ON)에만 적용 */
 /* ============ 공통 (모든 페이지) ============ */
 html.ns body{background:#fff!important;color:#000;font-family:"Inter","Noto Sans KR","Malgun Gothic",sans-serif;font-size:14px;line-height:1.4;-webkit-font-smoothing:antialiased;word-break:keep-all}
@@ -272,7 +272,7 @@ html.ns.pg-main body #swiper-container1 .swiper-pagination1{filter:drop-shadow(0
 html.ns.pg-main body #swiper-container1 .swiper-pagination-bullet{opacity:.55}
 html.ns.pg-main body #swiper-container1 .swiper-pagination-bullet-active{opacity:1}
 
-/* ==================== 목업 B: Paddock Night ==================== */
+/* ==================== 시안 C: Paddock Night ==================== */
 /* 목업 B — Paddock Night
    전체를 어두운 톤으로 바꾸고, 브랜드 레드는 라벨과 할인가에만. */
 
@@ -335,6 +335,25 @@ html.ns.ns body .pagination>li>a,html.ns.ns body .pagination>li>span{color:#fff!
 html.ns.ns body .pagination>li>a:hover{border-color:#fff!important}
 html.ns.ns body .pagination>.active>a,html.ns.ns body .pagination>.active>span{background:#fff!important;color:#000!important;border-color:#fff!important}
 html.ns.ns body footer{border-top:1px solid #1f1f1f}
+
+/* ---------- 메인 슬라이더: 묵직하게 가속·감속하는 슬라이드, 오른쪽 세로 막대 표시 (PC) ---------- */
+@media (min-width:992px){
+ html.ns.ns.pg-main body #swiper-container1 .swiper-wrapper{transition-timing-function:cubic-bezier(.77,0,.18,1)!important}
+ html.ns.ns.pg-main body #swiper-container1 .swiper-slide>a{position:relative}
+ html.ns.ns.pg-main body #swiper-container1 .swiper-slide>a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:40%;background:linear-gradient(transparent,rgba(11,11,11,.55));pointer-events:none}
+ html.ns.ns.pg-main body #swiper-container1 .swiper-pagination1{left:auto!important;right:40px!important;top:50%!important;bottom:auto!important;transform:translateY(-50%);flex-direction:column;gap:8px}
+ html.ns.ns.pg-main body #swiper-container1 .swiper-pagination1:after,
+ html.ns.ns.pg-main body #swiper-container1 .swiper-pagination1 .swiper-pagination-bullet-active:before{content:none!important}
+ html.ns.ns.pg-main body #swiper-container1 .swiper-pagination1 .swiper-pagination-bullet{width:2px!important;height:22px!important;transition:opacity .3s,height .4s cubic-bezier(.16,1,.3,1)}
+ html.ns.ns.pg-main body #swiper-container1 .swiper-pagination1 .swiper-pagination-bullet-active{width:2px!important;height:44px!important}
+ html.ns.ns.pg-main body .top_banner .swiper-button-next{right:auto!important;left:96px!important;top:auto!important;bottom:40px;margin:0!important;width:40px!important;height:40px}
+ html.ns.ns.pg-main body .top_banner .swiper-button-prev{left:40px!important;top:auto!important;bottom:40px;margin:0!important;width:40px!important;height:40px}
+ html.ns.ns.pg-main body .top_banner .swiper-button-next:after,html.ns.ns.pg-main body .top_banner .swiper-button-prev:after{width:26px!important;height:26px!important}
+}
+/* NEW·BEST 라벨: 반투명 검정 + 빨간 점 */
+html.ns.ns body .main_items_type1 .new-product:before,
+html.ns.ns body .main_items_type1 .best-product:before,
+html.ns.ns body .main_items_type1 .discount:before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:#ff2b3d;margin-right:6px;vertical-align:middle;position:relative;top:-1px}
 
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,

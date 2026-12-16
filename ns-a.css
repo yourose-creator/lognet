@@ -60,3 +60,22 @@ html.ns.v-a body .pagination>li>a,html.ns.v-a body .pagination>li>span{border-ra
  html.ns.v-a.pg-main body .main_banner_cont_type_1>h3,
  html.ns.v-a.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:22px}
 }
+
+/* ---------- 메인 슬라이더: 겹쳐서 바뀌는 페이드 + 사진이 천천히 줌아웃, 점 표시 (PC) ---------- */
+@media (min-width:992px){
+ html.ns.v-a.pg-main body #swiper-container1 .swiper-wrapper{transform:none!important;transition-duration:0s!important}
+ html.ns.v-a.pg-main body #swiper-container1 .swiper-slide{position:absolute!important;top:0;left:0;width:100%!important;opacity:0;z-index:0;overflow:hidden;transition:opacity 1.1s cubic-bezier(.4,0,.2,1)!important}
+ html.ns.v-a.pg-main body #swiper-container1 .swiper-slide-active{opacity:1;z-index:1}
+ html.ns.v-a.pg-main body #swiper-container1 .swiper-slide-active img.sliderImg{animation:nsA-kb 6s cubic-bezier(.2,.6,.3,1) both}
+ @keyframes nsA-kb{from{transform:scale(1.07)}to{transform:scale(1)}}
+ html.ns.v-a.pg-main body .top_banner .swiper-button-next,html.ns.v-a.pg-main body .top_banner .swiper-button-prev{display:none!important}
+ html.ns.v-a.pg-main body #swiper-container1 .swiper-pagination1{left:48px!important;transform:none;gap:8px;filter:none}
+ html.ns.v-a.pg-main body #swiper-container1 .swiper-pagination1:after,
+ html.ns.v-a.pg-main body #swiper-container1 .swiper-pagination1 .swiper-pagination-bullet-active:before{content:none!important}
+ html.ns.v-a.pg-main body #swiper-container1 .swiper-pagination1 .swiper-pagination-bullet{width:6px!important;height:6px!important;border-radius:6px!important;opacity:.5!important;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+ html.ns.v-a.pg-main body #swiper-container1 .swiper-pagination1 .swiper-pagination-bullet-active{width:24px!important;opacity:1!important}
+}
+/* NEW·BEST 라벨: 검정 사각 + 흰 글자 */
+html.ns.v-a body .main_items_type1 .new-product,
+html.ns.v-a body .main_items_type1 .best-product,
+html.ns.v-a body .main_items_type1 .discount{background:#000!important;color:#fff!important}

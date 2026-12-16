@@ -1,5 +1,7 @@
-/* Alpinestars Korea 새 스킨 (기준: alpinestars_renewal_v3). html.ns 가 붙은 경우(미리보기 스위치 ON)에만 적용 */
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600&display=swap");
+/* 알파인스타즈 코리아 NS 스킨 — 시안 A (NS 기존 스킨)
+   로그넷 미리보기 스위치(html.ns)가 켜지면 적용 */
+/* Alpinestars Korea 새 스킨 (기준: alpinestars_renewal_v3). html.ns 가 붙은 경우(미리보기 스위치 ON)에만 적용 */
 /* ============ 공통 (모든 페이지) ============ */
 html.ns body{background:#fff!important;color:#000;font-family:"Inter","Noto Sans KR","Malgun Gothic",sans-serif;font-size:14px;line-height:1.4;-webkit-font-smoothing:antialiased;word-break:keep-all}
 html.ns body h1,html.ns body h2,html.ns body h3,html.ns body h4,html.ns body h5,html.ns body h6,
@@ -269,3 +271,32 @@ html.ns.pg-main body #swiper-container1 .swiper-pagination1:after{content:counte
 html.ns.pg-main body #swiper-container1 .swiper-pagination1{filter:drop-shadow(0 0 1px rgba(0,0,0,.7)) drop-shadow(0 1px 4px rgba(0,0,0,.3))}
 html.ns.pg-main body #swiper-container1 .swiper-pagination-bullet{opacity:.55}
 html.ns.pg-main body #swiper-container1 .swiper-pagination-bullet-active{opacity:1}
+
+/* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
+html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
+html.ns.ns.pg-main body .main_banner_cont_type_1>h3 strong{display:none}
+html.ns.pg-main body .main_banner_cont_type_3:first-child>h3:after{content:"Editor\2019s Choice"}
+html.ns.pg-main body .main_banner_cont_type_1>h3:after{content:"Stories & Guides"}
+
+/* ===== 모바일 푸터 정리: 배지 겹침 해소, 글자 크기·여백 정돈 ===== */
+@media (max-width:991px){
+ html.ns.ns body footer .red_footer_banner{padding:24px 0 20px!important}
+ html.ns.ns body footer .red_footer_banner img{height:36px}
+ html.ns.ns body footer>div:not(.red_footer_banner){padding:28px 20px 36px!important;margin:0!important}
+ html.ns.ns body footer .col-lg-9,html.ns.ns body footer .col-lg-3{padding:0!important;float:none;width:100%}
+ html.ns.ns body footer .col-lg-9 .footer-top{display:flex;flex-wrap:wrap;row-gap:10px;height:auto!important;margin-bottom:18px}
+ html.ns.ns body footer .col-lg-9 .footer-top{column-gap:18px}
+ html.ns.ns body footer .footer-top a{font-size:12px!important;font-weight:500;letter-spacing:.04em;padding:0!important;border-left:0!important}
+ html.ns.ns body footer .footer-bottom .col-xs-12{padding:0!important;position:static}
+ html.ns.ns body footer .col-lg-9 .footer-bottom span{display:block;font-size:11px!important;line-height:1.75!important}
+ html.ns.ns body footer .col-lg-9 .footer-bottom br{display:none}
+ html.ns.ns body footer .footer-bottom .pull-right{position:static!important;float:none!important;display:flex!important;align-items:center;gap:10px;margin:16px 0 0!important;width:auto!important}
+ html.ns.ns body footer .footer-bottom .pull-right>*{float:none!important;margin:0!important}
+ html.ns.ns body footer .footer-bottom .pull-right img{height:30px!important;width:auto!important}
+ html.ns.ns body footer .col-lg-9>div:last-child{font-size:11px!important;margin-top:12px}
+ html.ns.ns body footer .col-lg-3{margin-top:24px;padding-top:20px!important;border-top:1px solid rgba(255,255,255,.15)}
+ html.ns.ns body footer .col-lg-3 .footer-top{font-size:11px!important;font-weight:500;letter-spacing:.08em;color:rgba(255,255,255,.6)}
+ html.ns.ns body footer .col-lg-3 .footer-bottom{width:auto!important;height:auto!important}
+ html.ns.ns body footer .col-lg-3 h1{font-size:24px!important;font-weight:500!important;margin:6px 0 0!important;padding:0!important;line-height:1.2}
+ html.ns.ns body footer .col-lg-3 br{display:none}
+}
