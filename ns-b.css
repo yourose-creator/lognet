@@ -96,3 +96,12 @@ html.ns.v-b.pg-main body .main_items_type1 .discount:before{content:"";display:i
 html.ns.v-b body .sub_top_red_nav_cont_,html.ns.v-b body .breadcrumbDiv[style*="d0112b"]{background:#000!important;border-bottom-color:#000}
 html.ns.v-b body .sub_top_red_nav_cont_ a,html.ns.v-b body .breadcrumbDiv[style*="d0112b"] a,html.ns.v-b body .breadcrumbDiv[style*="d0112b"] li{color:rgba(255,255,255,.6)!important}
 html.ns.v-b body .sub_top_red_nav_cont_ li.active a,html.ns.v-b body .breadcrumbDiv[style*="d0112b"] li.active,html.ns.v-b body .breadcrumbDiv[style*="d0112b"] li:last-child a{color:#fff!important}
+
+/* ---------- 목록·상세: 대문자·넓은 자간, 각진 검정 버튼 ---------- */
+html.ns.v-b.pg-category body .new_category_ui_ h1{font-size:22px!important;font-weight:600!important;letter-spacing:.14em!important}
+html.ns.v-b.pg-detail body .product-title{font-size:20px!important;font-weight:600!important;letter-spacing:.08em!important}
+html.ns.v-b.pg-detail body .price-sales{font-size:18px!important;font-weight:500!important;letter-spacing:.04em}
+html.ns.v-b.pg-detail body #btn_go_checkout,html.ns.v-b.pg-detail body #btn_add_cart,html.ns.v-b.pg-detail body #btn_add_wishlist,html.ns.v-b.pg-detail body #btn_add_restock{border-radius:0!important;font-size:12px!important;font-weight:600!important;letter-spacing:.16em;text-transform:uppercase}
+html.ns.v-b.pg-detail body .product_tab .tab_flex a{font-size:12px!important;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+html.ns.v-b.pg-detail body .product_tab .tab_flex.active a,html.ns.v-b.pg-detail body .product_tab .tab_flex a:hover{border-bottom-width:3px!important}
+html.ns.v-b body .btn_filter,html.ns.v-b body .change-order select.form-control{border-radius:0!important}

@@ -361,6 +361,14 @@ html.ns.ns body .main_items_type1 .discount{background:#000!important;color:#fff
  html.ns.ns.pg-main body .slider-v2 .swiper-slide-active img{animation:nsA-kb 4.5s cubic-bezier(.2,.6,.3,1) both}
 }
 
+/* ---------- 목록·상세: 각진 얇은 선 버튼, 가벼운 제목 ---------- */
+html.ns.ns.pg-category body .new_category_ui_ h1{font-size:30px!important;font-weight:500!important;letter-spacing:-.01em;text-transform:none}
+html.ns.ns.pg-detail body .product-title{font-size:26px!important;font-weight:500!important;letter-spacing:-.01em;text-transform:none}
+html.ns.ns.pg-detail body .price-sales{font-size:18px!important;font-weight:400!important}
+html.ns.ns.pg-detail body #btn_go_checkout,html.ns.ns.pg-detail body #btn_add_cart,html.ns.ns.pg-detail body #btn_add_wishlist,html.ns.ns.pg-detail body #btn_add_restock{border-radius:2px!important;font-size:14px!important;letter-spacing:.04em}
+html.ns.ns.pg-detail body .product_tab .tab_flex a{font-weight:400;letter-spacing:.02em}
+html.ns.ns.pg-detail body .product_tab .tab_flex.active a,html.ns.ns.pg-detail body .product_tab .tab_flex a:hover{border-bottom-width:1px!important}
+
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3 strong{display:none}
