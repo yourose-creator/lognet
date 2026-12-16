@@ -278,18 +278,18 @@ html.ns.pg-main body #swiper-container1 .swiper-pagination-bullet-active{opacity
 
 html.ns.ns body,
 html.ns.ns body .main-container,
-html.ns.ns body .main-container.headerOffset{background:#0b0b0b!important;color:#ececec}
+html.ns.ns body .main-container.headerOffset{background:#000!important;color:#ececec}
 html.ns.ns ::selection{background:#fff;color:#000}
 html.ns.ns body a:focus-visible,html.ns.ns body button:focus-visible{outline-color:#fff}
 
 /* ---------- 헤더 ---------- */
-html.ns.ns body .navbar .navbar-top{background:#0b0b0b;color:rgba(255,255,255,.6)}
+html.ns.ns body .navbar .navbar-top{background:#000;color:rgba(255,255,255,.6)}
 html.ns.ns body .navbar .userMenu li a{color:rgba(255,255,255,.7)}
 html.ns.ns body .navbar .userMenu li a:hover{color:#fff}
 @media (min-width:992px){
- html.ns.ns body .navbar-top + .container.text-center{background:#0b0b0b;border-bottom:1px solid #1f1f1f}
+ html.ns.ns body .navbar-top + .container.text-center{background:#000;border-bottom:1px solid #1f1f1f}
  html.ns.ns body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle{font-size:12px!important;font-weight:500!important;letter-spacing:.14em}
- html.ns.ns.pg-main body .navbar.stuck{background:#0b0b0b!important;border-bottom:1px solid #1f1f1f!important}
+ html.ns.ns.pg-main body .navbar.stuck{background:#000!important;border-bottom:1px solid #1f1f1f!important}
 }
 
 /* ---------- 섹션 제목 ---------- */
@@ -340,7 +340,7 @@ html.ns.ns body footer{border-top:1px solid #1f1f1f}
 @media (min-width:992px){
  html.ns.ns.pg-main body #swiper-container1 .swiper-wrapper{transition-timing-function:cubic-bezier(.77,0,.18,1)!important}
  html.ns.ns.pg-main body #swiper-container1 .swiper-slide>a{position:relative}
- html.ns.ns.pg-main body #swiper-container1 .swiper-slide>a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:40%;background:linear-gradient(transparent,rgba(11,11,11,.55));pointer-events:none}
+ html.ns.ns.pg-main body #swiper-container1 .swiper-slide>a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:40%;background:linear-gradient(transparent,rgba(0,0,0,.55));pointer-events:none}
  html.ns.ns.pg-main body #swiper-container1 .swiper-pagination1{left:auto!important;right:40px!important;top:50%!important;bottom:auto!important;transform:translateY(-50%);flex-direction:column;gap:8px}
  html.ns.ns.pg-main body #swiper-container1 .swiper-pagination1:after,
  html.ns.ns.pg-main body #swiper-container1 .swiper-pagination1 .swiper-pagination-bullet-active:before{content:none!important}
@@ -397,3 +397,8 @@ html.ns.ns body .main_items_type1 .description h5 a{display:-webkit-box!importan
 @media (max-width:991px){
  html.ns.ns body .main_items_type1 .description h5 a{-webkit-line-clamp:3;min-height:4.05em}
 }
+
+/* ===== 이 시안의 NEW·BEST 라벨: 반투명 검정 + 빨간 점 + 흰 글자 ===== */
+html.ns.ns.ns body .main_items_type1 .new-product,
+html.ns.ns.ns body .main_items_type1 .best-product,
+html.ns.ns.ns body .main_items_type1 .discount{background:rgba(0,0,0,.6)!important;color:#fff!important;border-radius:2px!important;box-shadow:none!important;-webkit-backdrop-filter:blur(4px)!important;backdrop-filter:blur(4px)!important}

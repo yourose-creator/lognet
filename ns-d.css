@@ -1,10 +1,10 @@
 /* 목업 D — Studio
-   차가운 연회색 바탕, 각진 흰 카드, 반투명 흰 헤더. 슬라이드는 옆으로 닦아내듯 바뀜.
+   흰 바탕, 얇은 테두리 카드, 반투명 흰 헤더. 슬라이드는 옆으로 닦아내듯 바뀜.
    사용법: ns.css 다음에 불러오고 <html>에 class="ns v-d" */
 
 html.ns.v-d body,
 html.ns.v-d body .main-container,
-html.ns.v-d body .main-container.headerOffset{background:#f1f2f4!important}
+html.ns.v-d body .main-container.headerOffset{background:#fff!important}
 html.ns.v-d ::selection{background:#111;color:#fff}
 
 /* ---------- 헤더: 스크롤하면 반투명 흰 유리 ---------- */
@@ -59,8 +59,8 @@ html.ns.v-d.pg-main body .main_banner_cont_type_3 .categoryProduct{margin:0 -8px
 /* ---------- 상품 카드: 흰 카드 ---------- */
 html.ns.v-d body .main_items_type1{padding:0 8px;margin-bottom:16px}
 html.ns.v-d body div:not(#ns_x) .item.main_items_type1 .product,
-html.ns.v-d body .item.main_items_type1:hover .product{background:#fff!important;border-radius:0!important;padding:8px 8px 18px!important;transition:box-shadow .3s,transform .3s cubic-bezier(.16,1,.3,1)}
-html.ns.v-d body .item.main_items_type1:hover .product{box-shadow:0 10px 30px rgba(17,17,17,.08)!important;transform:translateY(-2px)}
+html.ns.v-d body .item.main_items_type1:hover .product{background:#fff!important;border-radius:0!important;padding:8px 8px 18px!important;border:1px solid #e6e6e6!important;transition:box-shadow .3s,transform .3s cubic-bezier(.16,1,.3,1)}
+html.ns.v-d body .item.main_items_type1:hover .product{border-color:#111!important;box-shadow:0 10px 30px rgba(17,17,17,.08)!important;transform:translateY(-2px)}
 html.ns.v-d body .main_items_type1 .image{background:#e9ebee;border-radius:0}
 html.ns.v-d body .main_items_type1 .new-product,
 html.ns.v-d body .main_items_type1 .best-product,

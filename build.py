@@ -51,6 +51,12 @@ html.ns.ns body .main_items_type1 .description h5 a{display:-webkit-box!importan
  html.ns.ns body .main_items_type1 .description h5 a{-webkit-line-clamp:3;min-height:4.05em}
 }
 '''
+dark_label='''
+/* ===== 이 시안의 NEW·BEST 라벨: 반투명 검정 + 빨간 점 + 흰 글자 ===== */
+html.ns.ns.ns body .main_items_type1 .new-product,
+html.ns.ns.ns body .main_items_type1 .best-product,
+html.ns.ns.ns body .main_items_type1 .discount{background:rgba(0,0,0,.6)!important;color:#fff!important;border-radius:2px!important;box-shadow:none!important;-webkit-backdrop-filter:blur(4px)!important;backdrop-filter:blur(4px)!important}
+'''
 plans={'A':(None,'NS 기존 스킨'),'B':('a','Gallery White'),'C':('b','Paddock Night'),'D':('d','Studio')}
 import os
 for old in ['dist/ns_A.css','dist/ns_B.css','dist/ns_C.css','dist/시안A_ns.css','dist/시안B_ns.css','dist/시안C_ns.css','dist/시안D_ns.css']:
@@ -64,7 +70,7 @@ for plan,(v,n) in plans.items():
         body=re.sub(r'\n\s*사용법:[^\n]*\*/',' */',body)
         assert f'v-{v}' not in body, v
         body=f'\n/* ==================== 시안 {plan}: {n} ==================== */\n'+body
-    out=''.join(base_imps+imps)+f'/* 알파인스타즈 코리아 NS 스킨 — 시안 {plan} ({n})\n   로그넷 미리보기 스위치(html.ns)가 켜지면 적용 */\n'+base_body+body+titles+mobile_footer+common_fix
+    out=''.join(base_imps+imps)+f'/* 알파인스타즈 코리아 NS 스킨 — 시안 {plan} ({n})\n   로그넷 미리보기 스위치(html.ns)가 켜지면 적용 */\n'+base_body+body+titles+mobile_footer+common_fix+(dark_label if plan in 'CD' else '')
     open(f'dist/시안{plan}_ns.css','w',encoding='utf-8').write(out)
     print(plan, n, len(out), out.count('/*')==out.count('*/'), out.count('{')==out.count('}'))
 import shutil
