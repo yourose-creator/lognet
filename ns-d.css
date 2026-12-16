@@ -112,9 +112,9 @@ html.ns.v-d body .pagination>.active>a,html.ns.v-d body .pagination>.active>span
  html.ns.v-d.pg-main body .main_banner_cont_type_3:first-child .main_items_type1 .price span{font-size:12px}
  html.ns.v-d.pg-main body .main_banner_cont_type_3:nth-child(2) .categoryProduct{margin:0 -6px!important;width:calc(100% + 12px)!important}
  html.ns.v-d.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1{padding:0 6px!important}
- html.ns.v-d.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .description{padding-left:38px!important}
- html.ns.v-d.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .description:before{font-size:28px}
- html.ns.v-d.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .price{padding-left:38px!important}
+ html.ns.v-d.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .description{padding-left:0!important;margin-top:12px!important}
+ html.ns.v-d.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .description:before{position:static;display:block;font-size:26px;margin-bottom:6px}
+ html.ns.v-d.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .price{padding-left:0!important}
  html.ns.v-d.pg-main body .main_banner_cont_type_1>div{flex-direction:column}
 }
 
