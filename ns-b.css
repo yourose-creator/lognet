@@ -5,7 +5,7 @@
 html.ns.v-b body,
 html.ns.v-b body .main-container,
 html.ns.v-b body .main-container.headerOffset{background:#0b0b0b!important;color:#ececec}
-html.ns.v-b ::selection{background:#e10b25;color:#fff}
+html.ns.v-b ::selection{background:#fff;color:#000}
 html.ns.v-b body a:focus-visible,html.ns.v-b body button:focus-visible{outline-color:#fff}
 
 /* ---------- 헤더 ---------- */
@@ -14,7 +14,7 @@ html.ns.v-b body .navbar .userMenu li a{color:rgba(255,255,255,.7)}
 html.ns.v-b body .navbar .userMenu li a:hover{color:#fff}
 @media (min-width:992px){
  html.ns.v-b body .navbar-top + .container.text-center{background:#0b0b0b;border-bottom:1px solid #1f1f1f}
- html.ns.v-b body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle{font-size:13px!important;font-weight:600!important;letter-spacing:.08em}
+ html.ns.v-b body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle{font-size:12px!important;font-weight:500!important;letter-spacing:.14em}
  html.ns.v-b.pg-main body .navbar.stuck{background:#0b0b0b!important;border-bottom:1px solid #1f1f1f!important}
 }
 
@@ -24,7 +24,7 @@ html.ns.v-b.pg-main body .main_banner_cont_type_3,
 html.ns.v-b.pg-main body .main_banner_cont_type_1{margin:0 0 88px!important}
 html.ns.v-b.pg-main body .main_banner_cont_type_3>h3,
 html.ns.v-b.pg-main body .main_banner_cont_type_1>h3,
-html.ns.v-b.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{color:#fff!important;font-size:20px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+html.ns.v-b.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{color:#fff!important;font-size:15px;font-weight:500;letter-spacing:.16em;text-transform:uppercase}
 html.ns.v-b.pg-main body .main_banner_cont_type_3>h3,
 html.ns.v-b.pg-main body .main_banner_cont_type_1>h3,
 html.ns.v-b.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"]{margin-bottom:24px!important}
@@ -36,14 +36,14 @@ html.ns.v-b.pg-main body .main_banner_cont_type_3>div[style*="background-color: 
 html.ns.v-b body .main_items_type1 .image{background:#171717}
 html.ns.v-b body .main_items_type1 .new-product,
 html.ns.v-b body .main_items_type1 .best-product,
-html.ns.v-b body .main_items_type1 .discount{background:#e10b25!important;color:#fff!important;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;line-height:20px;padding:0 6px;border-radius:2px;top:12px;left:12px;bottom:auto}
+html.ns.v-b body .main_items_type1 .discount{background:rgba(0,0,0,.6)!important;color:#fff!important;font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;line-height:20px;padding:0 8px;border-radius:0;top:12px;left:12px;bottom:auto;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
 html.ns.v-b body .main_items_type1 .description{margin-top:14px}
 html.ns.v-b body .item .description h5 a{color:#f2f2f2;font-size:14px;font-weight:500;letter-spacing:.01em;line-height:1.35}
 html.ns.v-b body .item .description h5 a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
 html.ns.v-b body .main_items_type1 .price,
 html.ns.v-b body .main_items_type1 .price span{color:rgba(255,255,255,.72);font-size:14px;font-weight:400;font-variant-numeric:tabular-nums}
 html.ns.v-b body .main_items_type1 .price span.old-price{color:rgba(255,255,255,.38)}
-html.ns.v-b body .main_items_type1 .price span.old-price + span{color:#ff4a5c}
+html.ns.v-b body .main_items_type1 .price span.old-price + span{color:#ff6b78}
 html.ns.v-b body .main_items_type1 .add-fav{background:rgba(0,0,0,.55)}
 html.ns.v-b body .main_items_type1 .add-fav i{color:#fff}
 html.ns.v-b body .main_items_type1 .img_item_option:hover{border-color:#fff}

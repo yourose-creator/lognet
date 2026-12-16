@@ -299,7 +299,7 @@ html.ns.ns.pg-main body .main_banner_cont_type_1>h3,
 html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"]{border-top:1px solid #000!important;padding-top:18px!important;margin-bottom:32px!important}
 html.ns.ns.pg-main body .main_banner_cont_type_3>h3,
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3,
-html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:28px;font-weight:500;letter-spacing:-.015em;line-height:1.2}
+html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:24px;font-weight:500;letter-spacing:-.01em;line-height:1.25}
 html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] a{color:rgba(0,0,0,.55)!important;text-decoration:none;font-size:13px}
 html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] a:hover{color:#000!important;text-decoration:underline}
 html.ns.ns.pg-main body .main_banner_cont_type_3 .categoryProduct{margin:0 -8px!important;width:calc(100% + 16px)!important}

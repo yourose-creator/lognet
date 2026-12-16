@@ -283,7 +283,7 @@ html.ns.ns body .main-container.headerOffset{background:#f2f2ef!important}
 
 /* ---------- 헤더: 검정 유지, 메뉴만 좁은 서체 ---------- */
 @media (min-width:992px){
- html.ns.ns body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle{font-family:"Barlow Condensed","Noto Sans KR",sans-serif!important;font-size:17px!important;font-weight:600!important;letter-spacing:.04em;padding:0 12px!important}
+ html.ns.ns body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle{font-family:"Barlow Condensed","Noto Sans KR",sans-serif!important;font-size:16px!important;font-weight:500!important;letter-spacing:.06em;padding:0 12px!important}
 }
 
 /* ---------- 섹션 제목: 큰 좁은 서체 + 아래 검정 선 ---------- */
@@ -292,13 +292,13 @@ html.ns.ns.pg-main body .main_banner_cont_type_3,
 html.ns.ns.pg-main body .main_banner_cont_type_1{margin:0 0 80px!important}
 html.ns.ns.pg-main body .main_banner_cont_type_3>h3,
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3,
-html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"]{margin:0!important;padding:0 0 14px!important;border-bottom:2px solid #000!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"]{margin:0!important;padding:0 0 14px!important;border-bottom:1px solid #000!important}
 html.ns.ns.pg-main body .main_banner_cont_type_3>h3,
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3,
-html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-family:"Barlow Condensed","Noto Sans KR",sans-serif!important;font-size:44px;font-weight:700;line-height:1;letter-spacing:.005em;text-transform:uppercase}
+html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-family:"Barlow Condensed","Noto Sans KR",sans-serif!important;font-size:34px;font-weight:600;line-height:1;letter-spacing:.02em;text-transform:uppercase}
 html.ns.ns.pg-main body .main_banner_cont_type_3>h3 strong,
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3 strong,
-html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3 strong{font-weight:700}
+html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3 strong{font-weight:600}
 html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] a{font-family:"Barlow Condensed",sans-serif!important;font-size:17px;font-weight:600;letter-spacing:.04em;text-decoration:none}
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3{margin-bottom:16px!important}
 
@@ -309,12 +309,12 @@ html.ns.ns body .main_items_type1{float:none;padding:16px 16px 22px;margin:0;bac
 html.ns.ns body .main_items_type1 .image{background:#fff}
 html.ns.ns body .main_items_type1 .new-product,
 html.ns.ns body .main_items_type1 .best-product,
-html.ns.ns body .main_items_type1 .discount{background:#000!important;color:#fff!important;font-family:"Barlow Condensed",sans-serif!important;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;line-height:20px;padding:0 6px;border-radius:0;top:0;left:0;bottom:auto}
+html.ns.ns body .main_items_type1 .discount{background:#fff!important;color:#000!important;border:1px solid #000;font-family:"Barlow Condensed",sans-serif!important;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;line-height:18px;padding:0 6px;border-radius:0;top:8px;left:8px;bottom:auto}
 html.ns.ns body .main_items_type1 .description{margin-top:14px}
-html.ns.ns body .item .description h5 a{font-family:"Barlow Condensed","Noto Sans KR",sans-serif!important;font-size:19px;font-weight:600;line-height:1.15;letter-spacing:.01em;text-transform:uppercase}
+html.ns.ns body .item .description h5 a{font-family:"Barlow Condensed","Noto Sans KR",sans-serif!important;font-size:17px;font-weight:500;line-height:1.2;letter-spacing:.02em;text-transform:uppercase}
 html.ns.ns body .main_items_type1 .price{margin-top:8px}
 html.ns.ns body .main_items_type1 .price,
-html.ns.ns body .main_items_type1 .price span{font-family:"Barlow Condensed","Noto Sans KR",sans-serif!important;font-size:19px;font-weight:500;font-variant-numeric:tabular-nums}
+html.ns.ns body .main_items_type1 .price span{font-family:"Barlow Condensed","Noto Sans KR",sans-serif!important;font-size:17px;font-weight:500;color:rgba(0,0,0,.7);font-variant-numeric:tabular-nums}
 html.ns.ns body .main_items_type1 .add-fav{border-radius:0;background:#fff;border:1px solid #000}
 
 /* ---------- Picks & Guides ---------- */
@@ -331,7 +331,7 @@ html.ns.ns body .pagination>li>a,html.ns.ns body .pagination>li>span{border-radi
  html.ns.ns body .main_items_type1{padding:10px 10px 16px}
  html.ns.ns.pg-main body .main_banner_cont_type_3>h3,
  html.ns.ns.pg-main body .main_banner_cont_type_1>h3,
- html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:32px}
+ html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:26px}
  html.ns.ns body .item .description h5 a,html.ns.ns body .main_items_type1 .price span{font-size:16px}
 }
 
