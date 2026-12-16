@@ -35,7 +35,7 @@ html.ns.v-a body .main_items_type1{padding:0 8px;margin-bottom:48px}
 html.ns.v-a body .main_items_type1 .image{background:#f3f3f1}
 html.ns.v-a body .main_items_type1 .new-product,
 html.ns.v-a body .main_items_type1 .best-product,
-html.ns.v-a body .main_items_type1 .discount{background:transparent!important;color:#000!important;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:0;border-radius:0;top:14px;left:14px;bottom:auto}
+html.ns.v-a body .main_items_type1 .discount{background:#fff!important;color:#000!important;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;line-height:18px;padding:0 6px;border-radius:0;top:12px;left:12px;bottom:auto}
 html.ns.v-a body .main_items_type1 .description{margin-top:16px}
 html.ns.v-a body .item .description h5 a{font-size:14px;font-weight:500;letter-spacing:.01em;line-height:1.35}
 html.ns.v-a body .main_items_type1 .price{margin-top:8px}
