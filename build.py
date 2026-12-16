@@ -35,6 +35,22 @@ mobile_footer='''
  html.ns.ns body footer .col-lg-3 br{display:none}
 }
 '''
+
+common_fix='''
+/* ===== 공통: NEW·BEST 라벨 (흰 바탕 + 빨간 점) ===== */
+html.ns.ns body .main_items_type1 .new-product,
+html.ns.ns body .main_items_type1 .best-product,
+html.ns.ns body .main_items_type1 .discount{background:#fff!important;color:#000!important;font-size:10px!important;font-weight:600!important;letter-spacing:.12em!important;text-transform:uppercase!important;line-height:20px!important;padding:0 8px 0 7px!important;border:0!important;border-radius:4px!important;top:10px!important;left:10px!important;bottom:auto!important;box-shadow:0 1px 3px rgba(0,0,0,.12)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html.ns.ns body .main_items_type1 .new-product:before,
+html.ns.ns body .main_items_type1 .best-product:before,
+html.ns.ns body .main_items_type1 .discount:before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:#e10b25;margin-right:6px;vertical-align:middle;position:relative;top:-1px}
+
+/* ===== 공통: 상품명 길이와 상관없이 가격 줄 맞춤 (PC 2줄, 모바일 3줄 고정) ===== */
+html.ns.ns body .main_items_type1 .description h5 a{display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.35!important;min-height:2.7em}
+@media (max-width:991px){
+ html.ns.ns body .main_items_type1 .description h5 a{-webkit-line-clamp:3;min-height:4.05em}
+}
+'''
 plans={'A':(None,'NS 기존 스킨'),'B':('a','Gallery White'),'C':('b','Paddock Night'),'D':('d','Studio')}
 import os
 for old in ['dist/ns_A.css','dist/ns_B.css','dist/ns_C.css','dist/시안A_ns.css','dist/시안B_ns.css','dist/시안C_ns.css','dist/시안D_ns.css']:
@@ -48,6 +64,11 @@ for plan,(v,n) in plans.items():
         body=re.sub(r'\n\s*사용법:[^\n]*\*/',' */',body)
         assert f'v-{v}' not in body, v
         body=f'\n/* ==================== 시안 {plan}: {n} ==================== */\n'+body
-    out=''.join(base_imps+imps)+f'/* 알파인스타즈 코리아 NS 스킨 — 시안 {plan} ({n})\n   로그넷 미리보기 스위치(html.ns)가 켜지면 적용 */\n'+base_body+body+titles+mobile_footer
+    out=''.join(base_imps+imps)+f'/* 알파인스타즈 코리아 NS 스킨 — 시안 {plan} ({n})\n   로그넷 미리보기 스위치(html.ns)가 켜지면 적용 */\n'+base_body+body+titles+mobile_footer+common_fix
     open(f'dist/시안{plan}_ns.css','w',encoding='utf-8').write(out)
     print(plan, n, len(out), out.count('/*')==out.count('*/'), out.count('{')==out.count('}'))
+import shutil
+for plan in 'ABCD':
+    shutil.copyfile(f'dist/시안{plan}_ns.css', f'dist/plan-{plan.lower()}.css')
+shutil.copyfile('dist/시안A_ns.css','ns-live.css')
+print('ascii copies + ns-live.css (= 시안 A)')
