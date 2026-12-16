@@ -404,7 +404,6 @@ html.ns.ns.pg-detail body #btn_go_checkout,html.ns.ns.pg-detail body #btn_add_ca
 html.ns.ns.pg-detail body .product-images-box img{background:#f2f2f2}
 html.ns.ns.pg-detail body .product_tab .tab_flex a{font-size:15px!important;font-weight:600;color:rgba(0,0,0,.35)!important}
 html.ns.ns.pg-detail body .product_tab .tab_flex.active a,html.ns.ns.pg-detail body .product_tab .tab_flex a:hover{color:#111!important;border-bottom-width:2px!important}
-html.ns.ns body .btn_filter,html.ns.ns body .change-order select.form-control{border-radius:0!important}
 @media (min-width:992px){
  html.ns.ns body:not(.x) .navbar{background:#fff!important}
  html.ns.ns.pg-main body .navbar:not(.stuck){background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,0))!important}
