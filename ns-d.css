@@ -131,3 +131,8 @@ html.ns.v-d.pg-detail body .product-images-box img{background:#f2f2f2}
 html.ns.v-d.pg-detail body .product_tab .tab_flex a{font-size:15px!important;font-weight:600;color:rgba(0,0,0,.35)!important}
 html.ns.v-d.pg-detail body .product_tab .tab_flex.active a,html.ns.v-d.pg-detail body .product_tab .tab_flex a:hover{color:#111!important;border-bottom-width:2px!important}
 html.ns.v-d body .btn_filter,html.ns.v-d body .change-order select.form-control{border-radius:0!important}
+@media (min-width:992px){
+ html.ns.v-d body:not(.x) .navbar{background:#fff!important}
+ html.ns.v-d.pg-main body .navbar:not(.stuck){background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,0))!important}
+ html.ns.v-d.pg-main body .navbar.stuck{background:transparent!important}
+}
