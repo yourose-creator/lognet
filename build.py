@@ -10,13 +10,37 @@ html.ns.ns.pg-main body .main_banner_cont_type_1>h3 strong{display:none}
 html.ns.pg-main body .main_banner_cont_type_3:first-child>h3:after{content:"Editor\\2019s Choice"}
 html.ns.pg-main body .main_banner_cont_type_1>h3:after{content:"Stories & Guides"}
 '''
+
+mobile_footer='''
+/* ===== 모바일 푸터 정리: 배지 겹침 해소, 글자 크기·여백 정돈 ===== */
+@media (max-width:991px){
+ html.ns.ns body footer .red_footer_banner{padding:24px 0 20px!important}
+ html.ns.ns body footer .red_footer_banner img{height:36px}
+ html.ns.ns body footer>div:not(.red_footer_banner){padding:28px 20px 36px!important;margin:0!important}
+ html.ns.ns body footer .col-lg-9,html.ns.ns body footer .col-lg-3{padding:0!important;float:none;width:100%}
+ html.ns.ns body footer .col-lg-9 .footer-top{display:flex;flex-wrap:wrap;row-gap:10px;height:auto!important;margin-bottom:18px}
+ html.ns.ns body footer .footer-top a{font-size:12px!important;font-weight:500;letter-spacing:.04em;padding:0 10px!important}
+ html.ns.ns body footer .footer-bottom .col-xs-12{padding:0!important;position:static}
+ html.ns.ns body footer .col-lg-9 .footer-bottom span{display:block;font-size:11px!important;line-height:1.75!important}
+ html.ns.ns body footer .col-lg-9 .footer-bottom br{display:none}
+ html.ns.ns body footer .footer-bottom .pull-right{position:static!important;float:none!important;display:flex!important;align-items:center;gap:10px;margin:16px 0 0!important;width:auto!important}
+ html.ns.ns body footer .footer-bottom .pull-right>*{float:none!important;margin:0!important}
+ html.ns.ns body footer .footer-bottom .pull-right img{height:30px!important;width:auto!important}
+ html.ns.ns body footer .col-lg-9>div:last-child{font-size:11px!important;margin-top:12px}
+ html.ns.ns body footer .col-lg-3{margin-top:24px;padding-top:20px!important;border-top:1px solid rgba(255,255,255,.15)}
+ html.ns.ns body footer .col-lg-3 .footer-top{font-size:11px!important;font-weight:500;letter-spacing:.08em;color:rgba(255,255,255,.6)}
+ html.ns.ns body footer .col-lg-3 .footer-bottom{width:auto!important;height:auto!important}
+ html.ns.ns body footer .col-lg-3 h1{font-size:24px!important;font-weight:500!important;margin:6px 0 0!important;padding:0!important;line-height:1.2}
+ html.ns.ns body footer .col-lg-3 br{display:none}
+}
+'''
 names={'a':'Gallery White','b':'Paddock Night','c':'Race Spec'}
 for v,n in names.items():
     src=open(f'ns-{v}.css',encoding='utf-8').read()
     imps=re.findall(r'@import url\([^)]*\)[^;\n]*;\n',src)
     body=re.sub(r'@import url\([^)]*\)[^;\n]*;\n','',src).replace(f'html.ns.v-{v}','html.ns.ns')
     body=re.sub(r'\n\s*사용법:[^\n]*\*/',' */',body)
-    out=''.join(base_imps+imps)+f'/* 알파인스타즈 코리아 NS 스킨 — 목업 {v.upper()} ({n})\n   ns.css + 목업 {v.upper()} + 섹션 제목 변경을 합친 완성 파일. 로그넷 미리보기 스위치(html.ns)가 켜지면 적용 */\n'+base_body+f'\n/* ==================== 목업 {v.upper()}: {n} ==================== */\n'+body+titles
+    out=''.join(base_imps+imps)+f'/* 알파인스타즈 코리아 NS 스킨 — 목업 {v.upper()} ({n})\n   ns.css + 목업 {v.upper()} + 섹션 제목 변경을 합친 완성 파일. 로그넷 미리보기 스위치(html.ns)가 켜지면 적용 */\n'+base_body+f'\n/* ==================== 목업 {v.upper()}: {n} ==================== */\n'+body+titles+mobile_footer
     assert f'v-{v}' not in out, v
     open(f'dist/ns_{v.upper()}.css','w',encoding='utf-8').write(out)
     print(v, len(out))
