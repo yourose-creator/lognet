@@ -22,15 +22,13 @@ html.ns.v-d ::selection{background:#111;color:#fff}
  html.ns.v-d.pg-main body .navbar:not(.stuck) .navbar-brand>img{filter:none}
 }
 
-/* ---------- 메인 슬라이더: 새 사진이 오른쪽에서 닦아내듯 덮음, 하단 진행 막대 (PC) ---------- */
+/* ---------- 메인 슬라이더: 들어오는 사진이 어둠에서 밝아지며 제자리로, 하단 진행 막대 (PC) ---------- */
 @media (min-width:992px){
- html.ns.v-d.pg-main body #swiper-container1 .swiper-wrapper{transform:none!important;transition-duration:0s!important}
- html.ns.v-d.pg-main body #swiper-container1 .swiper-slide{position:absolute!important;top:0;left:0;width:100%!important;z-index:0;opacity:0;overflow:hidden}
- html.ns.v-d.pg-main body #swiper-container1 .swiper-slide-prev{opacity:1;z-index:1}
- html.ns.v-d.pg-main body #swiper-container1 .swiper-slide-active{opacity:1;z-index:2;animation:nsD-wipe 1.1s cubic-bezier(.77,0,.18,1) both}
- html.ns.v-d.pg-main body #swiper-container1 .swiper-slide-active img.sliderImg{animation:nsD-img 1.6s cubic-bezier(.16,1,.3,1) both}
- @keyframes nsD-wipe{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0 0 0 0)}}
- @keyframes nsD-img{from{transform:scale(1.12) translateX(3%)}to{transform:none}}
+ html.ns.v-d.pg-main body #swiper-container1{background:#000}
+ html.ns.v-d.pg-main body #swiper-container1 .swiper-wrapper{transition-timing-function:cubic-bezier(.65,0,.25,1)!important}
+ html.ns.v-d.pg-main body #swiper-container1 .swiper-slide{overflow:hidden}
+ html.ns.v-d.pg-main body #swiper-container1 .swiper-slide img.sliderImg{filter:brightness(.35);transform:scale(1.12);transition:filter 1s cubic-bezier(.4,0,.2,1),transform 1.4s cubic-bezier(.16,1,.3,1)}
+ html.ns.v-d.pg-main body #swiper-container1 .swiper-slide-active img.sliderImg{filter:none;transform:none}
  html.ns.v-d.pg-main body .top_banner .swiper-button-next,html.ns.v-d.pg-main body .top_banner .swiper-button-prev{display:none!important}
  html.ns.v-d.pg-main body #swiper-container1 .swiper-pagination1{left:48px!important;right:48px!important;width:auto!important;transform:none;bottom:36px!important;gap:6px;filter:none}
  html.ns.v-d.pg-main body #swiper-container1 .swiper-pagination1:after,
