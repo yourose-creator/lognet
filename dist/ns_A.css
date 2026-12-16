@@ -278,65 +278,65 @@ html.ns.pg-main body #swiper-container1 .swiper-pagination-bullet-active{opacity
 
 /* ---------- 헤더: 흰 바탕 + 검정 글자 (메인 배너 위에서는 투명 유지) ---------- */
 @media (min-width:992px){
- html.ns body .navbar-top + .container.text-center{background:#fff;border-bottom:1px solid #e5e5e5}
- html.ns body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle{color:#000;font-size:13px!important;letter-spacing:.06em;padding:0 12px!important}
- html.ns body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle:hover{color:#000;text-underline-offset:8px}
- html.ns body .navbar .navbar-brand>img{filter:invert(1)}
- html.ns body .navbar .top_nav_right a,html.ns body .navbar .top_nav_right i{color:#000}
- html.ns.pg-main body .navbar.stuck{background:#fff!important}
- html.ns.pg-main body .navbar:not(.stuck) ul.nav.navbar-nav>li>a.dropdown-toggle,
- html.ns.pg-main body .navbar:not(.stuck) .top_nav_right a,
- html.ns.pg-main body .navbar:not(.stuck) .top_nav_right i{color:#fff}
- html.ns.pg-main body .navbar:not(.stuck) .navbar-brand>img{filter:none}
+ html.ns.ns body .navbar-top + .container.text-center{background:#fff;border-bottom:1px solid #e5e5e5}
+ html.ns.ns body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle{color:#000;font-size:13px!important;letter-spacing:.06em;padding:0 12px!important}
+ html.ns.ns body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle:hover{color:#000;text-underline-offset:8px}
+ html.ns.ns body .navbar .navbar-brand>img{filter:invert(1)}
+ html.ns.ns body .navbar .top_nav_right a,html.ns.ns body .navbar .top_nav_right i{color:#000}
+ html.ns.ns.pg-main body .navbar.stuck{background:#fff!important}
+ html.ns.ns.pg-main body .navbar:not(.stuck) ul.nav.navbar-nav>li>a.dropdown-toggle,
+ html.ns.ns.pg-main body .navbar:not(.stuck) .top_nav_right a,
+ html.ns.ns.pg-main body .navbar:not(.stuck) .top_nav_right i{color:#fff}
+ html.ns.ns.pg-main body .navbar:not(.stuck) .navbar-brand>img{filter:none}
 }
 
 /* ---------- 섹션: 위쪽 가는 선 + 큰 제목, 섹션 사이 여백 넓게 ---------- */
-html.ns.pg-main body .col-xs-12.text-center[style*="padding: 60px"]{padding-top:96px!important}
-html.ns.pg-main body .main_banner_cont_type_3,
-html.ns.pg-main body .main_banner_cont_type_1{padding:0 48px!important;margin:0 0 96px!important}
-html.ns.pg-main body .main_banner_cont_type_3>h3,
-html.ns.pg-main body .main_banner_cont_type_1>h3,
-html.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"]{border-top:1px solid #000!important;padding-top:18px!important;margin-bottom:32px!important}
-html.ns.pg-main body .main_banner_cont_type_3>h3,
-html.ns.pg-main body .main_banner_cont_type_1>h3,
-html.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:28px;font-weight:500;letter-spacing:-.015em;line-height:1.2}
-html.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] a{color:rgba(0,0,0,.55)!important;text-decoration:none;font-size:13px}
-html.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] a:hover{color:#000!important;text-decoration:underline}
-html.ns.pg-main body .main_banner_cont_type_3 .categoryProduct{margin:0 -8px!important;width:calc(100% + 16px)!important}
+html.ns.ns.pg-main body .col-xs-12.text-center[style*="padding: 60px"]{padding-top:96px!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3,
+html.ns.ns.pg-main body .main_banner_cont_type_1{padding:0 48px!important;margin:0 0 96px!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3>h3,
+html.ns.ns.pg-main body .main_banner_cont_type_1>h3,
+html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"]{border-top:1px solid #000!important;padding-top:18px!important;margin-bottom:32px!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3>h3,
+html.ns.ns.pg-main body .main_banner_cont_type_1>h3,
+html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:28px;font-weight:500;letter-spacing:-.015em;line-height:1.2}
+html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] a{color:rgba(0,0,0,.55)!important;text-decoration:none;font-size:13px}
+html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] a:hover{color:#000!important;text-decoration:underline}
+html.ns.ns.pg-main body .main_banner_cont_type_3 .categoryProduct{margin:0 -8px!important;width:calc(100% + 16px)!important}
 
 /* ---------- 상품 카드: 연회색 이미지판, 라벨은 글자만 ---------- */
-html.ns body .main_items_type1{padding:0 8px;margin-bottom:48px}
-html.ns body .main_items_type1 .image{background:#f3f3f1}
-html.ns body .main_items_type1 .new-product,
-html.ns body .main_items_type1 .best-product,
-html.ns body .main_items_type1 .discount{background:#fff!important;color:#000!important;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;line-height:18px;padding:0 6px;border-radius:0;top:12px;left:12px;bottom:auto}
-html.ns body .main_items_type1 .description{margin-top:16px}
-html.ns body .item .description h5 a{font-size:14px;font-weight:500;letter-spacing:.01em;line-height:1.35}
-html.ns body .main_items_type1 .price{margin-top:8px}
-html.ns body .main_items_type1 .price,
-html.ns body .main_items_type1 .price span{font-size:14px;font-weight:400;color:rgba(0,0,0,.72);font-variant-numeric:tabular-nums}
-html.ns body .main_items_type1 .price span.old-price + span{color:#b00d22}
+html.ns.ns body .main_items_type1{padding:0 8px;margin-bottom:48px}
+html.ns.ns body .main_items_type1 .image{background:#f3f3f1}
+html.ns.ns body .main_items_type1 .new-product,
+html.ns.ns body .main_items_type1 .best-product,
+html.ns.ns body .main_items_type1 .discount{background:#fff!important;color:#000!important;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;line-height:18px;padding:0 6px;border-radius:0;top:12px;left:12px;bottom:auto}
+html.ns.ns body .main_items_type1 .description{margin-top:16px}
+html.ns.ns body .item .description h5 a{font-size:14px;font-weight:500;letter-spacing:.01em;line-height:1.35}
+html.ns.ns body .main_items_type1 .price{margin-top:8px}
+html.ns.ns body .main_items_type1 .price,
+html.ns.ns body .main_items_type1 .price span{font-size:14px;font-weight:400;color:rgba(0,0,0,.72);font-variant-numeric:tabular-nums}
+html.ns.ns body .main_items_type1 .price span.old-price + span{color:#b00d22}
 
 /* ---------- Picks & Guides: 간격 16px, 사진만 살짝 확대 ---------- */
-html.ns.pg-main body .main_banner_cont_type_1>div{gap:16px}
-html.ns.pg-main body .main_banner_cont_type_1 .cont_9_1 a{display:block;overflow:hidden}
-html.ns.pg-main body .main_banner_cont_type_1 .cont_9_1 img{display:block;transition:transform .9s cubic-bezier(.16,1,.3,1)}
-html.ns.pg-main body .main_banner_cont_type_1 .cont_9_1 a:hover img{transform:scale(1.03)}
+html.ns.ns.pg-main body .main_banner_cont_type_1>div{gap:16px}
+html.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1 a{display:block;overflow:hidden}
+html.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1 img{display:block;transition:transform .9s cubic-bezier(.16,1,.3,1)}
+html.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1 a:hover img{transform:scale(1.03)}
 
 /* ---------- 버튼·페이지 번호: 얇은 선 ---------- */
-html.ns body .btn{border-radius:2px!important;letter-spacing:.02em}
-html.ns body .pagination>li>a,html.ns body .pagination>li>span{border-radius:2px!important}
+html.ns.ns body .btn{border-radius:2px!important;letter-spacing:.02em}
+html.ns.ns body .pagination>li>a,html.ns.ns body .pagination>li>span{border-radius:2px!important}
 
 @media (max-width:768px){
- html.ns.pg-main body .main_banner_cont_type_3,
- html.ns.pg-main body .main_banner_cont_type_1{padding:0 16px!important;margin-bottom:64px!important}
- html.ns.pg-main body .main_banner_cont_type_3>h3,
- html.ns.pg-main body .main_banner_cont_type_1>h3,
- html.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:22px}
+ html.ns.ns.pg-main body .main_banner_cont_type_3,
+ html.ns.ns.pg-main body .main_banner_cont_type_1{padding:0 16px!important;margin-bottom:64px!important}
+ html.ns.ns.pg-main body .main_banner_cont_type_3>h3,
+ html.ns.ns.pg-main body .main_banner_cont_type_1>h3,
+ html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:22px}
 }
 
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
-html.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
-html.ns.pg-main body .main_banner_cont_type_1>h3 strong{display:none}
+html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
+html.ns.ns.pg-main body .main_banner_cont_type_1>h3 strong{display:none}
 html.ns.pg-main body .main_banner_cont_type_3:first-child>h3:after{content:"Editor\2019s Choice"}
 html.ns.pg-main body .main_banner_cont_type_1>h3:after{content:"Stories & Guides"}
