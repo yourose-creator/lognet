@@ -409,6 +409,8 @@ html.ns.ns.pg-detail body .product_tab .tab_flex.active a,html.ns.ns.pg-detail b
  html.ns.ns.pg-main body .navbar:not(.stuck){background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,0))!important}
  html.ns.ns.pg-main body .navbar.stuck{background:transparent!important}
 }
+html.ns.ns.pg-category body .btn_filter{background:#fff!important;border:1px solid #111!important}
+html.ns.ns.pg-category body .btn_filter:hover{background:#111!important}
 
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,

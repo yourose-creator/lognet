@@ -135,3 +135,5 @@ html.ns.v-d.pg-detail body .product_tab .tab_flex.active a,html.ns.v-d.pg-detail
  html.ns.v-d.pg-main body .navbar:not(.stuck){background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,0))!important}
  html.ns.v-d.pg-main body .navbar.stuck{background:transparent!important}
 }
+html.ns.v-d.pg-category body .btn_filter{background:#fff!important;border:1px solid #111!important}
+html.ns.v-d.pg-category body .btn_filter:hover{background:#111!important}
