@@ -20,6 +20,7 @@ html.ns.v-d ::selection{background:#111;color:#fff}
  html.ns.v-d.pg-main body .navbar:not(.stuck) .top_nav_right a,
  html.ns.v-d.pg-main body .navbar:not(.stuck) .top_nav_right i{color:#fff}
  html.ns.v-d.pg-main body .navbar:not(.stuck) .navbar-brand>img{filter:none}
+ html.ns.v-d.pg-main body .navbar:not(.stuck) .navbar-top + .container.text-center{-webkit-backdrop-filter:none;backdrop-filter:none;border-bottom-color:transparent}
 }
 
 /* ---------- 메인 슬라이더: 들어오는 사진이 어둠에서 밝아지며 제자리로, 하단 진행 막대 (PC) ---------- */
@@ -81,8 +82,6 @@ html.ns.v-d.pg-main body .main_banner_cont_type_1 .cont_9_1 a:hover img{transfor
 html.ns.v-d body .btn-primary,html.ns.v-d body .btn-success,html.ns.v-d body .btn-info,html.ns.v-d body .btn-black,html.ns.v-d body .btn-dark{background:#111!important;border-color:#111!important}
 html.ns.v-d body .pagination>.active>a,html.ns.v-d body .pagination>.active>span{background:#111!important;border-color:#111!important}
 
-/* ---------- 푸터: 진회색 ---------- */
-html.ns.v-d body footer,html.ns.v-d body footer .red_footer_banner{background:#16171a!important}
 
 @media (max-width:768px){
  html.ns.v-d.pg-main body .main_banner_cont_type_3,
