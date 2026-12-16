@@ -1,0 +1,62 @@
+/* 목업 A — Gallery White
+   흰 헤더, 넓은 여백, 가는 선으로 정리한 에디토리얼 톤.
+   사용법: ns.css 다음에 불러오고 <html>에 class="ns v-a" */
+
+/* ---------- 헤더: 흰 바탕 + 검정 글자 (메인 배너 위에서는 투명 유지) ---------- */
+@media (min-width:992px){
+ html.ns.v-a body .navbar-top + .container.text-center{background:#fff;border-bottom:1px solid #e5e5e5}
+ html.ns.v-a body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle{color:#000;font-size:13px!important;letter-spacing:.06em;padding:0 12px!important}
+ html.ns.v-a body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle:hover{color:#000;text-underline-offset:8px}
+ html.ns.v-a body .navbar .navbar-brand>img{filter:invert(1)}
+ html.ns.v-a body .navbar .top_nav_right a,html.ns.v-a body .navbar .top_nav_right i{color:#000}
+ html.ns.v-a.pg-main body .navbar.stuck{background:#fff!important}
+ html.ns.v-a.pg-main body .navbar:not(.stuck) ul.nav.navbar-nav>li>a.dropdown-toggle,
+ html.ns.v-a.pg-main body .navbar:not(.stuck) .top_nav_right a,
+ html.ns.v-a.pg-main body .navbar:not(.stuck) .top_nav_right i{color:#fff}
+ html.ns.v-a.pg-main body .navbar:not(.stuck) .navbar-brand>img{filter:none}
+}
+
+/* ---------- 섹션: 위쪽 가는 선 + 큰 제목, 섹션 사이 여백 넓게 ---------- */
+html.ns.v-a.pg-main body .col-xs-12.text-center[style*="padding: 60px"]{padding-top:96px!important}
+html.ns.v-a.pg-main body .main_banner_cont_type_3,
+html.ns.v-a.pg-main body .main_banner_cont_type_1{padding:0 48px!important;margin:0 0 96px!important}
+html.ns.v-a.pg-main body .main_banner_cont_type_3>h3,
+html.ns.v-a.pg-main body .main_banner_cont_type_1>h3,
+html.ns.v-a.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"]{border-top:1px solid #000!important;padding-top:18px!important;margin-bottom:32px!important}
+html.ns.v-a.pg-main body .main_banner_cont_type_3>h3,
+html.ns.v-a.pg-main body .main_banner_cont_type_1>h3,
+html.ns.v-a.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:28px;font-weight:500;letter-spacing:-.015em;line-height:1.2}
+html.ns.v-a.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] a{color:rgba(0,0,0,.55)!important;text-decoration:none;font-size:13px}
+html.ns.v-a.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] a:hover{color:#000!important;text-decoration:underline}
+html.ns.v-a.pg-main body .main_banner_cont_type_3 .categoryProduct{margin:0 -8px!important;width:calc(100% + 16px)!important}
+
+/* ---------- 상품 카드: 연회색 이미지판, 라벨은 글자만 ---------- */
+html.ns.v-a body .main_items_type1{padding:0 8px;margin-bottom:48px}
+html.ns.v-a body .main_items_type1 .image{background:#f3f3f1}
+html.ns.v-a body .main_items_type1 .new-product,
+html.ns.v-a body .main_items_type1 .best-product,
+html.ns.v-a body .main_items_type1 .discount{background:transparent!important;color:#000!important;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:0;border-radius:0;top:14px;left:14px;bottom:auto}
+html.ns.v-a body .main_items_type1 .description{margin-top:16px}
+html.ns.v-a body .item .description h5 a{font-size:14px;font-weight:500;letter-spacing:.01em;line-height:1.35}
+html.ns.v-a body .main_items_type1 .price{margin-top:8px}
+html.ns.v-a body .main_items_type1 .price,
+html.ns.v-a body .main_items_type1 .price span{font-size:14px;font-weight:400;color:rgba(0,0,0,.72);font-variant-numeric:tabular-nums}
+html.ns.v-a body .main_items_type1 .price span.old-price + span{color:#b00d22}
+
+/* ---------- Picks & Guides: 간격 16px, 사진만 살짝 확대 ---------- */
+html.ns.v-a.pg-main body .main_banner_cont_type_1>div{gap:16px}
+html.ns.v-a.pg-main body .main_banner_cont_type_1 .cont_9_1 a{display:block;overflow:hidden}
+html.ns.v-a.pg-main body .main_banner_cont_type_1 .cont_9_1 img{display:block;transition:transform .9s cubic-bezier(.16,1,.3,1)}
+html.ns.v-a.pg-main body .main_banner_cont_type_1 .cont_9_1 a:hover img{transform:scale(1.03)}
+
+/* ---------- 버튼·페이지 번호: 얇은 선 ---------- */
+html.ns.v-a body .btn{border-radius:2px!important;letter-spacing:.02em}
+html.ns.v-a body .pagination>li>a,html.ns.v-a body .pagination>li>span{border-radius:2px!important}
+
+@media (max-width:768px){
+ html.ns.v-a.pg-main body .main_banner_cont_type_3,
+ html.ns.v-a.pg-main body .main_banner_cont_type_1{padding:0 16px!important;margin-bottom:64px!important}
+ html.ns.v-a.pg-main body .main_banner_cont_type_3>h3,
+ html.ns.v-a.pg-main body .main_banner_cont_type_1>h3,
+ html.ns.v-a.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:22px}
+}
