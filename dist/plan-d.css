@@ -350,6 +350,8 @@ html.ns.ns.pg-main body .col-xs-12.text-center[style*="padding: 60px"]{padding-t
 html.ns.ns.pg-main body .main_banner_cont_type_3,html.ns.ns.pg-main body .main_banner_cont_type_1{padding:0 48px!important;margin:0 0 128px!important;width:100%!important;max-width:none!important}
 html.ns.ns body .main_items_type1 .image{background:#f2f2f2}
 
+html.ns.ns.pg-main body .main_banner_cont_type_3 .morePost,html.ns.ns.pg-main body .main_banner_cont_type_3 .morePost>.container{margin-left:0!important;margin-right:0!important;padding-left:0!important;padding-right:0!important;width:auto!important;max-width:100%!important}
+
 /* ---------- 제목: 대문자 + 오른쪽으로 이어지는 가는 선 ---------- */
 html.ns.ns.pg-main body .main_banner_cont_type_3>h3,html.ns.ns.pg-main body .main_banner_cont_type_1>h3,html.ns.ns.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="background-color: black"]{display:flex!important;align-items:center;gap:24px;text-align:left!important;background:none!important;height:auto!important;padding:0!important;margin:0 0 36px!important;color:#111!important}
 html.ns.ns.pg-main body .main_banner_cont_type_3>h3,html.ns.ns.pg-main body .main_banner_cont_type_1>h3,html.ns.ns.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="background-color: black"] h3{font-size:30px!important;font-weight:800!important;letter-spacing:.02em!important;line-height:1!important;text-transform:uppercase;color:#111!important;float:none!important;margin:0!important}
