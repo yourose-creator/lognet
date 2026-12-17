@@ -16,6 +16,8 @@ html.ns.v-b body .navbar .userMenu li a:hover{color:#fff}
  html.ns.v-b body .navbar-top + .container.text-center{background:#000;border-bottom:1px solid #1f1f1f}
  html.ns.v-b body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle{font-size:12px!important;font-weight:500!important;letter-spacing:.14em}
  html.ns.v-b.pg-main body .navbar.stuck{background:#000!important;border-bottom:1px solid #1f1f1f!important}
+ /* 메인 배너 위(투명 상태)에서는 메뉴 아래 줄 없앰 */
+ html.ns.v-b.pg-main body .navbar:not(.stuck) .navbar-top + .container.text-center{border-bottom-color:transparent!important}
 }
 
 /* ---------- 섹션 제목 ---------- */
