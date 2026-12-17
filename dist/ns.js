@@ -64,6 +64,20 @@
     return true;
   }
 
+
+  /* 메인: 화면 맨 위(배너 위)일 때 html에 ns-top → 모바일 헤더를 배너 위에 투명하게 */
+  function topFlag() {
+    if (!H.classList.contains('pg-main')) return;
+    var nb = document.querySelector('.navbar'), bn = document.querySelector('.top_banner');
+    var lim = bn ? bn.getBoundingClientRect().height - (nb ? nb.offsetHeight : 80) : 400;
+    H.classList.toggle('ns-top', window.scrollY < Math.max(40, lim));
+  }
+  window.addEventListener('scroll', topFlag, { passive: true });
+  window.addEventListener('resize', topFlag);
+  topFlag();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', topFlag);
+  window.addEventListener('load', topFlag);
+
   var tries = 0;
   function run() { if (!stripD() && ++tries < 40) setTimeout(run, 250); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();

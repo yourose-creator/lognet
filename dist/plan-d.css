@@ -489,6 +489,21 @@ html.ns.ns body .main_items_type1 .description h5 a{display:-webkit-box!importan
  html.ns.ns body .main_items_type1 .description h5 a{-webkit-line-clamp:3;min-height:4.05em}
 }
 
+/* ==================== 모바일 메인: 로고·메뉴를 배너 위에 투명하게 (PC와 같은 느낌) ====================
+   ns.js가 화면 맨 위에 있을 때 html에 ns-top 을 붙임 → 내리면 원래 헤더 색으로 */
+@media (max-width:991px){
+ html.ns.ns.pg-main body .top_banner.headerOffset{padding-top:0!important}
+ html.ns.ns.pg-main body .navbar,html.ns.ns.pg-main body .navbar .navbar-top,html.ns.ns.pg-main body .navbar .navbar-top + .container.text-center{transition:background-color .3s,background-image .3s,border-color .3s}
+ html.ns.ns.pg-main.ns-top body .navbar,html.ns.ns.pg-main.ns-top body .navbar .navbar-top,html.ns.ns.pg-main.ns-top body .navbar .navbar-top + .container.text-center{background-color:transparent!important;border-color:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important}
+ html.ns.ns.pg-main.ns-top body .navbar{background-image:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,0))!important}
+ html.ns.ns.pg-main.ns-top body .navbar .navbar-top{border-bottom:1px solid rgba(255,255,255,.18)!important}
+ html.ns.ns.pg-main.ns-top body .navbar .userMenu li a{color:#fff!important}
+ html.ns.ns.pg-main.ns-top body .navbar .navbar-brand>img{filter:none!important}
+ html.ns.ns.pg-main.ns-top body .navbar .top_nav_left a,html.ns.ns.pg-main.ns-top body .navbar .top_nav_left i,html.ns.ns.pg-main.ns-top body .navbar .top_nav_left span,
+ html.ns.ns.pg-main.ns-top body .navbar .top_nav_right a,html.ns.ns.pg-main.ns-top body .navbar .top_nav_right i,html.ns.ns.pg-main.ns-top body .navbar .top_nav_right span{color:#fff!important}
+ html.ns.ns.pg-main.ns-top body .navbar .navbar-toggle .icon-bar{background-color:#fff!important}
+}
+
 /* ===== 이 시안의 NEW·BEST 라벨: 17번 (흰 칩 + 왼쪽 빨간 블록) ===== */
 html.ns.ns.ns body .main_items_type1 .new-product,
 html.ns.ns.ns body .main_items_type1 .best-product,
