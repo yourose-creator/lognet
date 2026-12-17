@@ -277,6 +277,20 @@
       ui.innerHTML = '<div class="nh-panel"><div class="nh-num"><b class="nh-cur">01</b><span>/ ' + pad(n) + '</span></div><div class="nh-title"></div><a class="nh-shop" href="#">SHOP NOW <span>\u2192</span></a><div class="nh-next-h">NEXT</div><div class="nh-thumbs"></div><div class="nh-arw">' + arrows + '</div></div>';
     }
     box.appendChild(ui);
+
+    /* 1번 배너: 글자 없는 새 사진 + 코드로 넣은 제목·SHOP NOW */
+    var first = [].filter.call(sw.slides, function (x) { return +x.getAttribute('data-swiper-slide-index') === 0; })[0];
+    if (first) {
+      var fi = first.querySelector('img'), fa = first.querySelector('a');
+      if (fi) { fi.removeAttribute('srcset'); fi.src = DIR + 'img/hero_01.jpg'; fi.alt = 'Winter Gear Collection'; }
+      if (fa && sk !== 'D') {
+        var cap = document.createElement('div');
+        cap.className = 'nh-cap';
+        cap.innerHTML = '<span class="nh-eye">ALPINESTARS</span><span class="nh-h">' + (heroTitle(fa.getAttribute('href')) || 'WINTER GEAR COLLECTION') + '</span><span class="nh-btn">SHOP NOW<i></i></span>';
+        fa.appendChild(cap);
+        fa.classList.add('nh-has-cap');
+      }
+    }
     if (sk === 'B' || sk === 'D') { sw.update(); if (sk === 'B' && sw.params.loop && sw.loopFix) try { sw.loopFix(); } catch (e) {} }
     var go = function (i) { sw.slideToLoop(i); };
     var pv = ui.querySelector('.nh-prev'), nx = ui.querySelector('.nh-next');
