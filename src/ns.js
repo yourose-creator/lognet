@@ -261,8 +261,7 @@
       ui.innerHTML = '<div class="nh-panel"><div class="nh-num"><b class="nh-cur">01</b><span>/ ' + pad(n) + '</span></div><a class="nh-shop" href="#">SHOP NOW <span>\u2192</span></a><div class="nh-next-h">NEXT</div><div class="nh-thumbs"></div><div class="nh-arw">' + arrows + '</div></div>';
     }
     box.appendChild(ui);
-    sw.update();
-    if (sw.params.loop && sw.loopFix) try { sw.loopFix(); } catch (e) {}
+    if (sk === 'B' || sk === 'D') { sw.update(); if (sk === 'B' && sw.params.loop && sw.loopFix) try { sw.loopFix(); } catch (e) {} }
     var go = function (i) { sw.slideToLoop(i); };
     var pv = ui.querySelector('.nh-prev'), nx = ui.querySelector('.nh-next');
     if (pv) pv.onclick = function () { sw.slidePrev(); };
