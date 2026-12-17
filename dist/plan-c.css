@@ -498,6 +498,12 @@ html.ns.ns.pg-main body .ns-ec-intro,html.ns.ns.pg-main body .ns-ec-intro *{text
 html.ns.ns.pg-main body .ns-ec-intro{align-self:end}
 html.ns.ns.pg-main body .ns-st-txt,html.ns.ns.pg-main body .ns-st-txt *{text-align:left!important}
 html.ns.ns.pg-main body .ns-st-txt{align-items:flex-start}
+html.ns.ns.pg-main body .ns-ec-intro .ns-hd{font-size:44px;letter-spacing:-.025em;line-height:1.05}
+html.ns.ns.pg-main body .ns-ec-intro .ns-sub{font-size:14px;color:rgba(255,255,255,.6);margin-top:14px;text-align:left!important}
+@media (max-width:991px){
+ html.ns.ns.pg-main body .ns-ec-intro .ns-hd{font-size:28px}
+ html.ns.ns.pg-main body .ns-ec-intro .ns-sub{font-size:12.5px;margin-top:8px}
+}
 
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,

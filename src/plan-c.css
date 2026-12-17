@@ -224,3 +224,9 @@ html.ns.v-b.pg-main body .ns-ec-intro,html.ns.v-b.pg-main body .ns-ec-intro *{te
 html.ns.v-b.pg-main body .ns-ec-intro{align-self:end}
 html.ns.v-b.pg-main body .ns-st-txt,html.ns.v-b.pg-main body .ns-st-txt *{text-align:left!important}
 html.ns.v-b.pg-main body .ns-st-txt{align-items:flex-start}
+html.ns.v-b.pg-main body .ns-ec-intro .ns-hd{font-size:44px;letter-spacing:-.025em;line-height:1.05}
+html.ns.v-b.pg-main body .ns-ec-intro .ns-sub{font-size:14px;color:rgba(255,255,255,.6);margin-top:14px;text-align:left!important}
+@media (max-width:991px){
+ html.ns.v-b.pg-main body .ns-ec-intro .ns-hd{font-size:28px}
+ html.ns.v-b.pg-main body .ns-ec-intro .ns-sub{font-size:12.5px;margin-top:8px}
+}
