@@ -231,7 +231,7 @@
 
 
   /* 배너 제목: 연결된 페이지의 제목 (임시로 알려진 것은 미리 적어 두고, 모르는 것은 한 번 불러와 저장) */
-  var HERO_T = { 'c275': 'WINTER GEAR COLLECTION', 'c128': 'NEW', 'c91': 'SHOP', 'c247': 'FW26 Sportswear', 'p281': '알파인스타즈 헬멧, SR-10헬멧', 'p295': 'Tech-Air Crash', 'c274': 'Re-stock' };
+  var HERO_T = { 'c275': 'WINTER GEAR COLLECTION', 'c128': 'MC27', 'c91': 'MX27', 'c247': 'FW26 Sportswear', 'p281': '알파인스타즈 헬멧, SR-10헬멧', 'p295': 'Tech-Air Crash', 'c274': 'Re-stock' };
   function heroKey(href) { var m = /(category|page)\.php\?wc_id=(\d+)/.exec(href || ''); return m ? (m[1] === 'page' ? 'p' : 'c') + m[2] : href; }
   function heroTitle(href, cb) {
     var k = heroKey(href);
