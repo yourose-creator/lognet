@@ -219,3 +219,8 @@ html.ns.v-b.pg-main body .ns-st-txt:hover .e{letter-spacing:.2em}
  html.ns.v-b.pg-main body .ns-st-txt .d{font-size:12.5px;margin-top:3px}
  html.ns.v-b.pg-main body .ns-st-txt .e{display:none}
 }
+html.ns.v-b.pg-main body .main_banner_cont_type_3.ns-ec>.morePost{grid-row:1;align-self:end}
+html.ns.v-b.pg-main body .ns-ec-intro,html.ns.v-b.pg-main body .ns-ec-intro *{text-align:left!important}
+html.ns.v-b.pg-main body .ns-ec-intro{align-self:end}
+html.ns.v-b.pg-main body .ns-st-txt,html.ns.v-b.pg-main body .ns-st-txt *{text-align:left!important}
+html.ns.v-b.pg-main body .ns-st-txt{align-items:flex-start}

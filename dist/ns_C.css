@@ -493,6 +493,11 @@ html.ns.ns.pg-main body .ns-st-txt:hover .e{letter-spacing:.2em}
  html.ns.ns.pg-main body .ns-st-txt .d{font-size:12.5px;margin-top:3px}
  html.ns.ns.pg-main body .ns-st-txt .e{display:none}
 }
+html.ns.ns.pg-main body .main_banner_cont_type_3.ns-ec>.morePost{grid-row:1;align-self:end}
+html.ns.ns.pg-main body .ns-ec-intro,html.ns.ns.pg-main body .ns-ec-intro *{text-align:left!important}
+html.ns.ns.pg-main body .ns-ec-intro{align-self:end}
+html.ns.ns.pg-main body .ns-st-txt,html.ns.ns.pg-main body .ns-st-txt *{text-align:left!important}
+html.ns.ns.pg-main body .ns-st-txt{align-items:flex-start}
 
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
