@@ -349,11 +349,11 @@ html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1 .
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1 .item_option_cont{display:none}
 
 /* ---------- BEST: 순위 숫자 ---------- */
-html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .categoryProduct{counter-reset:nsrank;margin:0 -12px!important;width:calc(100% + 24px)!important}
-html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1{counter-increment:nsrank;padding:0 12px!important;margin-bottom:24px}
-html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .description{margin-top:18px!important;padding-left:58px!important;position:relative}
-html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .description:before{content:counter(nsrank,decimal-leading-zero);position:absolute;left:0;top:-4px;font-size:40px;font-weight:300;line-height:1;letter-spacing:-.04em;color:#111;font-variant-numeric:tabular-nums}
-html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .price{padding-left:58px!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct{counter-reset:nsrank;margin:0 -12px!important;width:calc(100% + 24px)!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1{counter-increment:nsrank;padding:0 12px!important;margin-bottom:24px}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description{margin-top:18px!important;padding-left:58px!important;position:relative}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description:before{content:counter(nsrank,decimal-leading-zero);position:absolute;left:0;top:-4px;font-size:40px;font-weight:300;line-height:1;letter-spacing:-.04em;color:#111;font-variant-numeric:tabular-nums}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .price{padding-left:58px!important}
 
 /* ---------- 상품 카드 공통 ---------- */
 html.ns.ns body .main_items_type1 .image{background:#f2f2f2}
@@ -384,11 +384,11 @@ html.ns.ns body .pagination>.active>a,html.ns.ns body .pagination>.active>span{b
  html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1 .product>.item_hover_option_bt:not(.image){padding:48px 12px 12px}
  html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .item .description h5 a{font-size:13px}
  html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1 .price span{font-size:12px}
- html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .categoryProduct{margin:0 -6px!important;width:calc(100% + 12px)!important}
- html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1{padding:0 6px!important}
- html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .description{padding-left:0!important;margin-top:12px!important}
- html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .description:before{position:static;display:block;font-size:26px;margin-bottom:6px}
- html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .price{padding-left:0!important}
+ html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct{margin:0 -6px!important;width:calc(100% + 12px)!important}
+ html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1{padding:0 6px!important}
+ html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description{padding-left:0!important;margin-top:12px!important}
+ html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description:before{position:static;display:block;font-size:26px;margin-bottom:6px}
+ html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .price{padding-left:0!important}
  html.ns.ns.pg-main body .main_banner_cont_type_1>div{flex-direction:column}
 }
 
@@ -427,7 +427,7 @@ html.ns.ns.pg-main body .main_banner_cont_type_3>h3:before,
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3:before,
 html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"]:before{font-size:14px;font-weight:700;letter-spacing:.18em;color:#e10b25;line-height:1;align-self:flex-start;margin-top:6px}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3:before{content:"01"}
-html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2)>h3:before{content:"02"}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe))>h3:before{content:"02"}
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3:before{content:"03"}
 html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"]:before{content:"04"}
 html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] p{float:none!important;margin:0!important;font-size:15px}
@@ -446,19 +446,20 @@ html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1 .
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1 .image img.item_img_{width:100%;height:100%;object-fit:cover}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:nth-child(1) .image{aspect-ratio:auto}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:nth-child(4) .image{aspect-ratio:4/3}
+html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:nth-child(4) .image img.item_img_{object-position:50% 18%}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:nth-child(1) .description h5 a{font-size:24px!important;font-weight:700}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:nth-child(1) .price span{font-size:17px!important}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:nth-child(1) .product>.item_hover_option_bt:not(.image){padding:120px 40px 36px}
 
 /* BEST: 검정 띠 + 큰 빨간 순위 숫자 */
-html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2){background:#0b0b0b;max-width:none!important;width:100%!important;padding:96px 48px 88px!important;margin:0 0 112px!important}
-html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2)>h3{color:#fff!important;border-top-color:rgba(255,255,255,.85)}
-html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .image{background:#1a1a1a}
-html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .description{padding-left:0!important;margin-top:20px!important}
-html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .description:before{left:-4px;top:-122px;font-size:136px;font-weight:800;letter-spacing:-.07em;color:#e10b25;z-index:3;pointer-events:none}
-html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .item .description h5 a{color:#fff!important;font-size:15px;font-weight:600}
-html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .price{padding-left:0!important}
-html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .price span{color:rgba(255,255,255,.7)!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)){background:#0b0b0b;max-width:none!important;width:100%!important;padding:96px 48px 88px!important;margin:0 0 112px!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe))>h3{color:#fff!important;border-top-color:rgba(255,255,255,.85)}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .image{background:#1a1a1a}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description{padding-left:0!important;margin-top:20px!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description:before{left:-4px;top:-122px;font-size:136px;font-weight:800;letter-spacing:-.07em;color:#e10b25;z-index:3;pointer-events:none}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .item .description h5 a{color:#fff!important;font-size:15px;font-weight:600}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .price{padding-left:0!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .price span{color:rgba(255,255,255,.7)!important}
 
 @media (max-width:991px){
  html.ns.ns.pg-main body .main_banner_cont_type_3>h3,
@@ -476,9 +477,9 @@ html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 
  html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:nth-child(4){grid-column:1 / 3}
  html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:nth-child(1) .product>.item_hover_option_bt:not(.image){padding:80px 20px 20px}
  html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:nth-child(1) .description h5 a{font-size:19px!important}
- html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2){padding:64px 16px 48px!important;margin-bottom:72px!important}
- html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .description{margin-top:14px!important}
- html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2) .main_items_type1 .description:before{position:absolute;display:block;left:-2px;top:-66px;font-size:72px;margin:0}
+ html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)){padding:64px 16px 48px!important;margin-bottom:72px!important}
+ html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description{margin-top:14px!important}
+ html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description:before{position:absolute;display:block;left:-2px;top:-66px;font-size:72px;margin:0}
 }
 
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
