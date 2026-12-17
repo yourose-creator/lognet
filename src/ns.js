@@ -131,7 +131,103 @@
     return true;
   }
 
+  /* ===== 빠른 메뉴: 기존 오른쪽 메뉴의 내용을 읽어 시안별 모양으로 다시 그림 ===== */
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function quick() {
+    var sk = skin();
+    if (!/^[A-D]$/.test(sk)) return true;
+    if (document.querySelector('.nsq')) return true;
+    var src = document.getElementById('rightQuickMenuWrap');
+    if (!src) return document.readyState === 'complete';
+    var seen = {}, recent = [];
+    [].forEach.call(src.querySelectorAll('#recent_view_img .swiper-slide a'), function (a) {
+      var im = a.querySelector('img'); if (!im || seen[a.href]) return;
+      seen[a.href] = 1; recent.push({ href: a.href, img: im.getAttribute('src') });
+    });
+    var tel = ((src.querySelector('.phone') || {}).textContent || '').trim();
+    var bankTxt = ((src.querySelector('.bank_info li') || {}).textContent || '').replace(/\s+/g, ' ').trim();
+    var accM = bankTxt.match(/^(\S+)\s+([\d-]+)/), holder = (bankTxt.split(':')[1] || '').trim();
+    var bank = accM ? accM[1] : '', acc = accM ? accM[2] : '';
+    var links = [];
+    [].forEach.call(src.querySelectorAll('.right_wrap ul.right_menu1 li a'), function (a) { links.push({ href: a.getAttribute('href'), t: a.textContent.trim() }); });
+    src.classList.add('nsq-hide');
+
+    var svg = function (d, sw) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="' + (sw || 1.6) + '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>'; };
+    var I = { clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>', up: '<path d="M12 19V5M6 11l6-6 6 6"/>', menu: '<path d="M4 7h16M4 12h16M4 17h16"/>', x: '<path d="M6 6l12 12M18 6 6 18"/>' };
+    var thumbs = function (n) { return recent.length ? '<div class="nsq-thumbs">' + recent.slice(0, n).map(function (r) { return '<a href="' + esc(r.href) + '"><img src="' + esc(r.img) + '" alt="최근 본 상품" loading="lazy"></a>'; }).join('') + '</div>' : '<div class="nsq-empty">아직 본 상품이 없어요</div>'; };
+    var telH = tel ? '<a class="nsq-tel" href="tel:' + esc(tel.replace(/[^\d]/g, '')) + '">' + esc(tel) + '</a>' : '';
+    var accH = acc ? '<div class="nsq-acc">' + esc(bank + ' ' + acc) + ' <button type="button" class="nsq-copy" data-acc="' + esc(acc) + '">복사</button></div><div class="nsq-sm">예금주 ' + esc(holder) + '</div>' : '';
+    var chips = '<div class="nsq-chips">' + links.map(function (l) { return '<a href="' + esc(l.href) + '">' + esc(l.t) + '</a>'; }).join('') + '</div>';
+
+    var top = document.createElement('button');
+    top.type = 'button'; top.className = 'nsq nsq-top'; top.setAttribute('aria-label', '맨 위로'); top.innerHTML = svg(I.up);
+    top.onclick = function () { window.scrollTo({ top: 0, behavior: 'smooth' }); };
+    document.body.appendChild(top);
+    var onScroll = function () { top.classList.toggle('on', window.scrollY > 600); };
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+    var box = document.createElement('div');
+    if (sk === 'A') {
+      box.className = 'nsq nsq-a';
+      box.innerHTML = '<button type="button" class="nsq-pill">' + svg(I.clock) + (recent.length ? '최근 본 상품 <b>' + recent.length + '</b>' : '고객센터') + '</button>' +
+        '<div class="nsq-bar"><div><div class="nsq-h">최근 본 상품<button type="button" class="nsq-x">접기 ▾</button></div>' + thumbs(8) + '</div>' +
+        '<div class="nsq-side"><div class="nsq-sm">고객센터</div>' + telH + accH + '<div class="nsq-links">' + links.map(function (l) { return '<a href="' + esc(l.href) + '">' + esc(l.t) + '</a>'; }).join('') + '</div></div></div>';
+      document.body.appendChild(box);
+      box.querySelector('.nsq-pill').onclick = function () { box.classList.add('open'); };
+      box.querySelector('.nsq-x').onclick = function () { box.classList.remove('open'); };
+    } else if (sk === 'B') {
+      var right = document.querySelector('.navbar .top_nav_right');
+      if (right) {
+        var ico = document.createElement('button');
+        ico.type = 'button'; ico.className = 'nsq nsq-b-ico'; ico.setAttribute('aria-label', '최근 본 상품');
+        ico.innerHTML = svg(I.clock) + (recent.length ? '<i></i>' : '');
+        right.insertBefore(ico, right.firstChild);
+        var dd = document.createElement('div');
+        dd.className = 'nsq nsq-b-dd';
+        dd.innerHTML = '<div class="nsq-h">최근 본 상품</div>' + thumbs(8);
+        document.body.appendChild(dd);
+        ico.onclick = function (e) { e.stopPropagation(); dd.classList.toggle('open'); };
+        document.addEventListener('click', function (e) { if (!dd.contains(e.target)) dd.classList.remove('open'); });
+      }
+      var ft = document.querySelector('footer');
+      if (ft) {
+        box.className = 'nsq nsq-b-band';
+        box.innerHTML = '<div><div class="nsq-sm">고객센터</div>' + telH + '</div><div><div class="nsq-sm">무통장 입금 계좌</div>' + accH + '</div>' + chips;
+        ft.parentNode.insertBefore(box, ft);
+      }
+    } else if (sk === 'C') {
+      box.className = 'nsq nsq-c';
+      box.innerHTML = '<button type="button" class="nsq-c-fab" aria-label="빠른 메뉴">' + svg(I.menu).replace('<svg', '<svg class="m"') + svg(I.x).replace('<svg', '<svg class="x"') + '</button>' +
+        '<div class="nsq-c-card"><section><div class="nsq-h">최근 본 상품</div>' + thumbs(4) + '</section>' +
+        '<section><div class="nsq-sm">고객센터</div>' + telH + '</section>' + (accH ? '<section>' + accH + '</section>' : '') + '<section>' + chips + '</section></div>';
+      document.body.appendChild(box);
+      box.querySelector('.nsq-c-fab').onclick = function (e) { e.stopPropagation(); box.classList.toggle('open'); };
+      document.addEventListener('click', function (e) { if (!box.contains(e.target)) box.classList.remove('open'); });
+    } else {
+      box.className = 'nsq nsq-d';
+      box.innerHTML = '<button type="button" class="nsq-d-btn">' + svg(I.menu) + '빠른 메뉴</button><div class="nsq-d-dim"></div>' +
+        '<aside class="nsq-d-drawer" aria-label="빠른 메뉴"><div class="nsq-d-hd">빠른 메뉴<button type="button" aria-label="닫기">\u00d7</button></div>' +
+        '<div class="nsq-d-tabs"><button type="button" class="on" data-t="0">최근 본</button><button type="button" data-t="1">고객센터</button><button type="button" data-t="2">커뮤니티</button></div>' +
+        '<div class="nsq-d-body"><div class="nsq-d-pane on">' + thumbs(12) + '</div><div class="nsq-d-pane"><div class="nsq-sm">고객센터</div>' + telH + '<div style="height:16px"></div><div class="nsq-sm">무통장 입금 계좌</div>' + accH + '</div><div class="nsq-d-pane">' + chips + '</div></div>' +
+        '<div class="nsq-d-foot">' + telH + (acc ? '<div class="nsq-sm">' + esc(bank + ' ' + acc + ' · ' + holder) + '</div>' : '') + '</div></aside>';
+      document.body.appendChild(box);
+      var open = function (v) { box.classList.toggle('open', v); };
+      box.querySelector('.nsq-d-btn').onclick = function () { open(true); };
+      box.querySelector('.nsq-d-dim').onclick = function () { open(false); };
+      box.querySelector('.nsq-d-hd button').onclick = function () { open(false); };
+      var tabs = box.querySelectorAll('.nsq-d-tabs button'), panes = box.querySelectorAll('.nsq-d-pane');
+      [].forEach.call(tabs, function (b, i) { b.onclick = function () { [].forEach.call(tabs, function (x, j) { x.classList.toggle('on', i === j); panes[j].classList.toggle('on', i === j); }); }; });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') open(false); });
+    }
+    document.addEventListener('click', function (e) {
+      var c = e.target.closest && e.target.closest('.nsq-copy'); if (!c) return;
+      var v = c.getAttribute('data-acc'), done = function () { c.textContent = '복사됨'; setTimeout(function () { c.textContent = '복사'; }, 1500); };
+      if (navigator.clipboard) navigator.clipboard.writeText(v).then(done, function () {}); else { var t = document.createElement('textarea'); t.value = v; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); done(); } catch (er) {} t.remove(); }
+    });
+    return true;
+  }
+
   var tries = 0;
-  function run() { var a = stripD(), b = storiesC(); if (!(a && b) && ++tries < 40) setTimeout(run, 250); }
+  function run() { var a = stripD(), b = storiesC(), c = quick(); if (!(a && b && c) && ++tries < 40) setTimeout(run, 250); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
