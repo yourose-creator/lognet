@@ -37,10 +37,10 @@ mobile_footer='''
 '''
 
 common_fix='''
-/* ===== 공통: NEW·BEST 라벨 (흰 바탕 + 빨간 점) ===== */
+/* ===== 공통: NEW·BEST 라벨 — 11번 (각진 흰 칩 + 빨간 점) ===== */
 html.ns.ns body .main_items_type1 .new-product,
 html.ns.ns body .main_items_type1 .best-product,
-html.ns.ns body .main_items_type1 .discount{background:#fff!important;color:#000!important;font-size:10px!important;font-weight:600!important;letter-spacing:.12em!important;text-transform:uppercase!important;line-height:20px!important;padding:0 8px 0 7px!important;border:0!important;border-radius:4px!important;top:10px!important;left:10px!important;bottom:auto!important;box-shadow:0 1px 3px rgba(0,0,0,.12)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html.ns.ns body .main_items_type1 .discount{background:#fff!important;color:#111!important;font-size:10px!important;font-weight:600!important;letter-spacing:.16em!important;text-transform:uppercase!important;line-height:22px!important;height:22px!important;padding:0 9px 0 8px!important;border:0!important;border-radius:3px!important;top:10px!important;left:10px!important;bottom:auto!important;box-shadow:0 2px 8px rgba(0,0,0,.12)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 html.ns.ns body .main_items_type1 .new-product:before,
 html.ns.ns body .main_items_type1 .best-product:before,
 html.ns.ns body .main_items_type1 .discount:before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:#e10b25;margin-right:6px;vertical-align:middle;position:relative;top:-1px}
@@ -52,10 +52,13 @@ html.ns.ns body .main_items_type1 .description h5 a{display:-webkit-box!importan
 }
 '''
 dark_label='''
-/* ===== 이 시안의 NEW·BEST 라벨: 반투명 검정 + 빨간 점 + 흰 글자 ===== */
+/* ===== 이 시안의 NEW·BEST 라벨: 17번 (흰 칩 + 왼쪽 빨간 블록) ===== */
 html.ns.ns.ns body .main_items_type1 .new-product,
 html.ns.ns.ns body .main_items_type1 .best-product,
-html.ns.ns.ns body .main_items_type1 .discount{background:rgba(0,0,0,.6)!important;color:#fff!important;border-radius:2px!important;box-shadow:none!important;-webkit-backdrop-filter:blur(4px)!important;backdrop-filter:blur(4px)!important}
+html.ns.ns.ns body .main_items_type1 .discount{display:inline-flex!important;align-items:center;background:#fff!important;color:#111!important;font-weight:700!important;letter-spacing:.14em!important;height:22px!important;line-height:22px!important;padding:0 9px 0 0!important;border-radius:2px!important;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.12)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html.ns.ns.ns body .main_items_type1 .new-product:before,
+html.ns.ns.ns body .main_items_type1 .best-product:before,
+html.ns.ns.ns body .main_items_type1 .discount:before{width:6px!important;height:22px!important;border-radius:0!important;margin-right:8px!important;top:0!important}
 '''
 plans={'A':('e','NS 스킨 + 비대칭 배치'),'B':('a','Gallery White'),'C':('b','Paddock Night'),'D':('d','Editorial')}
 srcfile={'e':'src/plan-a.css','a':'src/plan-b.css','b':'src/plan-c.css','d':'src/plan-d.css'}
