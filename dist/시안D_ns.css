@@ -489,6 +489,43 @@ html.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:not(:first-child){gri
 html.ns.ns.pg-main body .main_banner_cont_type_3>h3 *,html.ns.ns.pg-main body .main_banner_cont_type_1>h3 *,html.ns.ns.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="background-color: black"] h3 *,
 html.ns.ns.pg-main body .main_banner_cont_type_3>h3:after,html.ns.ns.pg-main body .main_banner_cont_type_1>h3:after{font-family:"Barlow Condensed","Inter","Noto Sans KR",sans-serif!important}
 
+/* =====================================================================
+   v5 (12/17) — 검정 바탕 (메인만). 흰 2(A·B) / 검정 2(C·D) 비교용
+   ===================================================================== */
+html.ns.ns.pg-main body,html.ns.ns.pg-main body .main-container,html.ns.ns.pg-main body .main-container.headerOffset,
+html.ns.ns.pg-main body .col-xs-12.text-center[style*="padding: 60px"]{background:#000!important}
+html.ns.ns.pg-main ::selection{background:#fff;color:#000}
+/* 헤더: 내려가면 검정 반투명 유리 */
+@media (min-width:992px){
+ html.ns.ns.pg-main body .navbar.stuck .navbar-top + .container.text-center{background:rgba(0,0,0,.72)!important;border-bottom-color:rgba(255,255,255,.08)!important}
+ html.ns.ns.pg-main body .navbar.stuck ul.nav.navbar-nav>li>a.dropdown-toggle,html.ns.ns.pg-main body .navbar.stuck .top_nav_right a,html.ns.ns.pg-main body .navbar.stuck .top_nav_right i{color:#fff!important}
+ html.ns.ns.pg-main body .navbar.stuck .navbar-brand>img{filter:none!important}
+}
+/* 제목·선 */
+html.ns.ns.pg-main body .main_banner_cont_type_3>h3,html.ns.ns.pg-main body .main_banner_cont_type_1>h3,html.ns.ns.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="background-color: black"],
+html.ns.ns.pg-main body .main_banner_cont_type_3>h3 *,html.ns.ns.pg-main body .main_banner_cont_type_1>h3 *,html.ns.ns.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="background-color: black"] h3{color:#fff!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3>h3:before,html.ns.ns.pg-main body .main_banner_cont_type_1>h3:before,html.ns.ns.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="background-color: black"]:before{background:rgba(255,255,255,.55)!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="background-color: black"] p a{color:rgba(255,255,255,.5)!important}
+/* 상품 카드 */
+html.ns.ns.pg-main body .main_items_type1 .image{background:#171717!important}
+html.ns.ns.pg-main body .item .description h5 a{color:#f2f2f2!important}
+html.ns.ns.pg-main body .main_items_type1 .price,html.ns.ns.pg-main body .main_items_type1 .price span{color:rgba(255,255,255,.75)!important}
+html.ns.ns.pg-main body .main_items_type1 .price span.old-price{color:rgba(255,255,255,.35)!important}
+/* Editor's Choice 띠: 스크롤 막대·화살표 */
+html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .categoryProduct::-webkit-scrollbar-track{background:#262626}
+html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .categoryProduct::-webkit-scrollbar-thumb{background:#fff}
+html.ns.ns.pg-main body .ns-strip-nav button{border-color:rgba(255,255,255,.25)!important;color:#fff!important}
+html.ns.ns.pg-main body .ns-strip-nav button:hover:not(:disabled){border-color:#fff!important}
+html.ns.ns.pg-main body .ns-strip-nav .ns-count{color:rgba(255,255,255,.75)!important}
+/* BEST 순위표 */
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct{border-bottom-color:rgba(255,255,255,.55)!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1{border-top-color:rgba(255,255,255,.55)!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:nth-child(n+3){border-top-color:#262626!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .product:before{color:#fff!important}
+@media (max-width:991px){
+ html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:nth-child(2){border-top-color:#262626!important}
+}
+
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3 strong{display:none}
