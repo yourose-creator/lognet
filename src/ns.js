@@ -2,6 +2,8 @@
    html[data-ns="A~D"] 로 시안을 구분 */
 (function () {
   var H = document.documentElement;
+  var ME = (document.currentScript && document.currentScript.src) || '';
+  var DIR = ME ? ME.replace(/ns\.js.*$/, '') : 'https://yourose-creator.github.io/lognet/dist/';
   function skin() { return H.getAttribute('data-ns') || ''; }
 
   /* 시안 C·D: Editor's Choice 가로 띠 — 화살표 버튼 + 마우스로 끌어서 넘기기 */
@@ -12,6 +14,16 @@
     if (strip.getAttribute('data-ns-init')) return true;
     strip.setAttribute('data-ns-init', '1');
     var sec = strip.closest('.main_banner_cont_type_3');
+    /* 시안 C: 왼쪽 소개 문구 */
+    var holder = sec;
+    if (skin() === 'C') {
+      sec.classList.add('ns-ec');
+      var intro = document.createElement('div');
+      intro.className = 'ns-ec-intro';
+      intro.innerHTML = '<div><div class="ns-eye">EDITOR\u2019S CHOICE</div><div class="ns-hd">이번 시즌,<br>에디터가 고른<br>4가지 제품</div></div>';
+      sec.insertBefore(intro, sec.firstChild);
+      holder = intro;
+    }
 
     var nav = document.createElement('div');
     nav.className = 'ns-strip-nav';
@@ -19,7 +31,7 @@
     nav.innerHTML = '<span class="ns-count"></span>' +
                     '<button type="button" class="ns-prev" aria-label="이전 상품">' + chev('M10 3 5 8l5 5') + '</button>' +
                     '<button type="button" class="ns-next" aria-label="다음 상품">' + chev('M6 3l5 5-5 5') + '</button>';
-    sec.appendChild(nav);
+    holder.appendChild(nav);
     var count = nav.children[0], prev = nav.children[1], next = nav.children[2];
     var total = strip.querySelectorAll('.main_items_type1').length;
     var pad = function (n) { return (n < 10 ? '0' : '') + n; };
@@ -89,7 +101,37 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', topFlag);
   window.addEventListener('load', topFlag);
 
+  /* 시안 C: Stories & Guides — 새 사진 + 설명 글 (지그재그) */
+  function storiesC() {
+    if (skin() !== 'C' || !H.classList.contains('pg-main')) return true;
+    var sec = document.querySelector('.main_banner_cont_type_1');
+    if (!sec) return false;
+    var cards = sec.querySelectorAll('.cont_9_1');
+    if (cards.length < 3) return false;
+    if (sec.classList.contains('ns-st')) return true;
+    var D = [
+      ['story_size.jpg', 'Find Your Size', '나에게 맞는 사이즈 찾기'],
+      ['story_lookbook.jpg', 'Brand Lookbook', '이번 시즌 룩북'],
+      ['story_media.jpg', 'Alpinestars Media Spot', '영상·라이딩 콘텐츠']
+    ];
+    for (var i = 0; i < 3; i++) {
+      var c = cards[i], a = c.querySelector('a'), im = c.querySelector('img');
+      if (!a || !im) continue;
+      im.removeAttribute('srcset');
+      im.src = DIR + 'img/' + D[i][0];
+      im.alt = D[i][1];
+      var t = document.createElement('a');
+      t.className = 'ns-st-txt';
+      t.href = a.href;
+      if (a.target) t.target = a.target;
+      t.innerHTML = '<span class="n">0' + (i + 1) + '</span><span class="t">' + D[i][1] + '</span><span class="d">' + D[i][2] + '</span><span class="e">EXPLORE \u2192</span>';
+      c.appendChild(t);
+    }
+    sec.classList.add('ns-st');
+    return true;
+  }
+
   var tries = 0;
-  function run() { if (!stripD() && ++tries < 40) setTimeout(run, 250); }
+  function run() { var a = stripD(), b = storiesC(); if (!(a && b) && ++tries < 40) setTimeout(run, 250); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
