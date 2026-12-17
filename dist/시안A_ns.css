@@ -451,6 +451,11 @@ html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) 
  html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description{margin-top:12px!important}
  html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description:before{font-size:11px!important;margin-bottom:6px!important}
 }
+html.ns.ns.pg-main body .main_banner_cont_type_3>h3 strong,
+html.ns.ns.pg-main body .main_banner_cont_type_1>h3 strong,
+html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3 strong{font-weight:500!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3>h3 *,html.ns.ns.pg-main body .main_banner_cont_type_1>h3 *,html.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3 *,
+html.ns.ns.pg-main body .main_banner_cont_type_3>h3:after,html.ns.ns.pg-main body .main_banner_cont_type_1>h3:after{font-family:"Inter Tight","Inter","Noto Sans KR",sans-serif!important}
 
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,

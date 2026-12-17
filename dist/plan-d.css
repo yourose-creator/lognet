@@ -486,6 +486,8 @@ html.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:not(:first-child){gri
  html.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:first-child,
  html.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:not(:first-child){aspect-ratio:490/300!important}
 }
+html.ns.ns.pg-main body .main_banner_cont_type_3>h3 *,html.ns.ns.pg-main body .main_banner_cont_type_1>h3 *,html.ns.ns.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="background-color: black"] h3 *,
+html.ns.ns.pg-main body .main_banner_cont_type_3>h3:after,html.ns.ns.pg-main body .main_banner_cont_type_1>h3:after{font-family:"Barlow Condensed","Inter","Noto Sans KR",sans-serif!important}
 
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,

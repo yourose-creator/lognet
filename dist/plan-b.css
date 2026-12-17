@@ -398,7 +398,7 @@ html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) 
 html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct:before,
 html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct:after{display:none}
 html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1{width:auto!important;float:none!important;padding:0!important;margin:0!important;counter-increment:nsrankb}
-html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .product{background:#f3f3f1;padding:44px 32px 28px;height:auto!important;min-height:0;position:relative}
+html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .product{background:#f3f3f1!important;padding:44px 32px 28px!important;height:auto!important;min-height:0;position:relative}
 html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .product:before{content:counter(nsrankb,decimal-leading-zero);position:absolute;left:18px;top:14px;font-size:12px;font-weight:600;letter-spacing:.16em;color:#111}
 html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .image{aspect-ratio:4/5;overflow:hidden;background:#e9e9e6;box-shadow:0 18px 30px -22px rgba(0,0,0,.45)}
 html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .image a{display:block;height:100%}
@@ -413,7 +413,7 @@ html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) 
  html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:nth-child(even){transform:translateY(44px)}
  html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1 .description{margin-top:12px}
  html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
- html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .product{padding:32px 14px 18px}
+ html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .product{padding:32px 14px 18px!important}
  html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .product:before{left:12px;top:11px;font-size:11px}
  html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description{margin-top:14px}
  html.ns.ns.pg-main body .main_banner_cont_type_1>div{flex-direction:column}

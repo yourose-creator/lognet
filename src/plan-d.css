@@ -212,3 +212,5 @@ html.ns.v-d.pg-main body .main_banner_cont_type_1 .cont_9_1:not(:first-child){gr
  html.ns.v-d.pg-main body .main_banner_cont_type_1 .cont_9_1:first-child,
  html.ns.v-d.pg-main body .main_banner_cont_type_1 .cont_9_1:not(:first-child){aspect-ratio:490/300!important}
 }
+html.ns.v-d.pg-main body .main_banner_cont_type_3>h3 *,html.ns.v-d.pg-main body .main_banner_cont_type_1>h3 *,html.ns.v-d.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="background-color: black"] h3 *,
+html.ns.v-d.pg-main body .main_banner_cont_type_3>h3:after,html.ns.v-d.pg-main body .main_banner_cont_type_1>h3:after{font-family:"Barlow Condensed","Inter","Noto Sans KR",sans-serif!important}

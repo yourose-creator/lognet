@@ -68,6 +68,10 @@
     strip.addEventListener('dragstart', function (e) { e.preventDefault(); });
 
     update();
+    if (window.ResizeObserver) new ResizeObserver(update).observe(strip);
+    window.addEventListener('load', update);
+    strip.addEventListener('load', update, true);
+    setTimeout(update, 1500);
     return true;
   }
 
