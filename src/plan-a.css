@@ -144,3 +144,36 @@ html.ns.v-e.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe))
  html.ns.v-e.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description:before{position:absolute;display:block;left:-2px;top:-54px;font-size:60px;margin:0}
 }
 
+
+/* =====================================================================
+   v3 (12/17 피드백) — 배경 흰색 하나로, BEST 순위 숫자 작게, 제목 글꼴 정리
+   ===================================================================== */
+@import url("https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&display=swap");
+/* 섹션 제목: 얇고 단정한 Inter Tight */
+html.ns.v-e.pg-main body .main_banner_cont_type_3>h3,
+html.ns.v-e.pg-main body .main_banner_cont_type_1>h3,
+html.ns.v-e.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-family:"Inter Tight","Inter","Noto Sans KR",sans-serif!important;font-size:46px!important;font-weight:500!important;letter-spacing:-.035em!important}
+html.ns.v-e.pg-main body .main_banner_cont_type_3>h3:after,
+html.ns.v-e.pg-main body .main_banner_cont_type_1>h3:after{font-family:inherit}
+html.ns.v-e.pg-main body .main_banner_cont_type_3>h3:before,
+html.ns.v-e.pg-main body .main_banner_cont_type_1>h3:before,
+html.ns.v-e.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"]:before{font-family:"Inter Tight","Inter",sans-serif;font-size:12px;font-weight:600;letter-spacing:.2em;margin-top:4px}
+
+/* BEST: 검정 띠 없애고 흰 바탕 */
+html.ns.v-e.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)){background:#fff;padding:0 48px!important}
+html.ns.v-e.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe))>h3{color:#111!important;border-top-color:#111}
+html.ns.v-e.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .image{background:#f2f2f2}
+html.ns.v-e.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .item .description h5 a{color:#111!important;font-size:15px;font-weight:500}
+html.ns.v-e.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .price span{color:#111!important;font-weight:600}
+/* 순위 숫자: 사진 위 큰 숫자 → 상품명 위 작은 숫자 */
+html.ns.v-e.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description{margin-top:18px!important}
+html.ns.v-e.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description:before{position:static!important;display:block;margin:0 0 8px!important;font-family:"Inter Tight","Inter",sans-serif;font-size:13px!important;font-weight:600!important;letter-spacing:.16em!important;color:#e10b25!important;text-shadow:none!important;line-height:1}
+
+@media (max-width:991px){
+ html.ns.v-e.pg-main body .main_banner_cont_type_3>h3,
+ html.ns.v-e.pg-main body .main_banner_cont_type_1>h3,
+ html.ns.v-e.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:30px!important}
+ html.ns.v-e.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)){padding:0 16px!important}
+ html.ns.v-e.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description{margin-top:12px!important}
+ html.ns.v-e.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description:before{font-size:11px!important;margin-bottom:6px!important}
+}

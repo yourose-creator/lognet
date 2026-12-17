@@ -171,3 +171,44 @@ html.ns.v-d.pg-main body .main_banner_cont_type_3:first-child .categoryProduct::
  html.ns.v-d.pg-main body .ns-strip-nav{display:none!important}
  html.ns.v-d.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:16px!important}
 }
+
+/* =====================================================================
+   v3 (12/17 피드백) — 화살표 고급화, 제목 글꼴 각지게, BEST 라벨 숨김,
+   Stories & Guides 세 타일 같은 크기
+   ===================================================================== */
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&display=swap");
+/* 제목: 각진 컨덴스드 대문자 */
+html.ns.v-d.pg-main body .main_banner_cont_type_3>h3,html.ns.v-d.pg-main body .main_banner_cont_type_1>h3,html.ns.v-d.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="background-color: black"] h3{font-family:"Barlow Condensed","Inter","Noto Sans KR",sans-serif!important;font-size:44px!important;font-weight:600!important;letter-spacing:.015em!important}
+html.ns.v-d.pg-main body .main_banner_cont_type_3>h3 strong{font-weight:600!important}
+html.ns.v-d.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="background-color: black"] p{font-family:"Barlow Condensed","Inter",sans-serif;font-size:18px;letter-spacing:.04em}
+
+/* 화살표: 얇은 선, 작게 */
+html.ns.v-d.pg-main body .ns-strip-nav{top:2px;gap:6px;align-items:center}
+html.ns.v-d.pg-main body .ns-strip-nav button{width:40px;height:40px;border:1px solid rgba(0,0,0,.18);border-radius:50%;background:transparent;color:#111;padding:0;display:flex;align-items:center;justify-content:center;font-size:0;line-height:0;transition:border-color .25s,background .25s,color .25s,opacity .25s}
+html.ns.v-d.pg-main body .ns-strip-nav button svg{width:16px;height:16px}
+html.ns.v-d.pg-main body .ns-strip-nav button:hover:not(:disabled){background:transparent;border-color:#111;color:#111}
+html.ns.v-d.pg-main body .ns-strip-nav button:disabled{opacity:.3}
+html.ns.v-d.pg-main body .ns-strip-nav .ns-count{font-family:"Barlow Condensed","Inter",sans-serif;font-size:15px;letter-spacing:.08em;color:#111;margin-right:10px;font-variant-numeric:tabular-nums}
+html.ns.v-d.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:200px!important}
+
+/* BEST: 작은 사진을 가리던 BEST 라벨 숨김 (순위표라 따로 표시 필요 없음) */
+html.ns.v-d.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .best-product{display:none!important}
+
+/* Stories & Guides: 세 타일 같은 크기로 나란히 */
+html.ns.v-d.pg-main body .main_banner_cont_type_1>div{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:auto!important;gap:12px!important}
+html.ns.v-d.pg-main body .main_banner_cont_type_1 .cont_9_1,
+html.ns.v-d.pg-main body .main_banner_cont_type_1 .cont_9_1:first-child,
+html.ns.v-d.pg-main body .main_banner_cont_type_1 .cont_9_1:not(:first-child){grid-row:auto!important;grid-column:auto!important;aspect-ratio:4/3!important}
+
+@media (max-width:991px){
+ html.ns.v-d.pg-main body .main_banner_cont_type_3>h3,html.ns.v-d.pg-main body .main_banner_cont_type_1>h3,html.ns.v-d.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="background-color: black"] h3{font-size:30px!important}
+ html.ns.v-d.pg-main body .ns-strip-nav{display:flex!important;right:16px;top:-2px}
+ html.ns.v-d.pg-main body .ns-strip-nav button{width:34px;height:34px}
+ html.ns.v-d.pg-main body .ns-strip-nav button svg{width:14px;height:14px}
+ html.ns.v-d.pg-main body .ns-strip-nav .ns-count{display:none}
+ html.ns.v-d.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:96px!important}
+ html.ns.v-d.pg-main body .main_banner_cont_type_1>div{grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
+ html.ns.v-d.pg-main body .main_banner_cont_type_1 .cont_9_1,
+ html.ns.v-d.pg-main body .main_banner_cont_type_1 .cont_9_1:first-child,
+ html.ns.v-d.pg-main body .main_banner_cont_type_1 .cont_9_1:not(:first-child){aspect-ratio:490/300!important}
+}

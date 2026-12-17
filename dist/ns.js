@@ -4,9 +4,9 @@
   var H = document.documentElement;
   function skin() { return H.getAttribute('data-ns') || ''; }
 
-  /* 시안 D: Editor's Choice 가로 띠 — PC에서 화살표 버튼 + 마우스로 끌어서 넘기기 */
+  /* 시안 C·D: Editor's Choice 가로 띠 — 화살표 버튼 + 마우스로 끌어서 넘기기 */
   function stripD() {
-    if (skin() !== 'D' || !H.classList.contains('pg-main')) return true;
+    if (!/^[CD]$/.test(skin()) || !H.classList.contains('pg-main')) return true;
     var strip = document.querySelector('.main_banner_cont_type_3:first-child .categoryProduct');
     if (!strip || !strip.querySelector('.main_items_type1')) return false;
     if (strip.getAttribute('data-ns-init')) return true;
@@ -15,10 +15,14 @@
 
     var nav = document.createElement('div');
     nav.className = 'ns-strip-nav';
-    nav.innerHTML = '<button type="button" class="ns-prev" aria-label="이전 상품">&#8249;</button>' +
-                    '<button type="button" class="ns-next" aria-label="다음 상품">&#8250;</button>';
+    var chev = function (d) { return '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="' + d + '"/></svg>'; };
+    nav.innerHTML = '<span class="ns-count"></span>' +
+                    '<button type="button" class="ns-prev" aria-label="이전 상품">' + chev('M10 3 5 8l5 5') + '</button>' +
+                    '<button type="button" class="ns-next" aria-label="다음 상품">' + chev('M6 3l5 5-5 5') + '</button>';
     sec.appendChild(nav);
-    var prev = nav.children[0], next = nav.children[1];
+    var count = nav.children[0], prev = nav.children[1], next = nav.children[2];
+    var total = strip.querySelectorAll('.main_items_type1').length;
+    var pad = function (n) { return (n < 10 ? '0' : '') + n; };
 
     function step() {
       var it = strip.querySelector('.main_items_type1');
@@ -29,6 +33,9 @@
       nav.style.display = max > 4 ? '' : 'none';
       prev.disabled = strip.scrollLeft <= 2;
       next.disabled = strip.scrollLeft >= max - 2;
+      var cur = Math.min(total, Math.round(strip.scrollLeft / step()) + 1);
+      if (strip.scrollLeft >= max - 2) cur = total;
+      count.textContent = pad(cur) + ' / ' + pad(total);
     }
     prev.onclick = function () { strip.scrollBy({ left: -step(), behavior: 'smooth' }); };
     next.onclick = function () { strip.scrollBy({ left: step(), behavior: 'smooth' }); };
