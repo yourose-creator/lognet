@@ -654,7 +654,7 @@ html[data-ns="B"] .nsq-d-btn:hover{background:#111;color:#fff;border-color:#111}
  .ns-hero-a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:180px;background:linear-gradient(transparent,rgba(0,0,0,.35));pointer-events:none;z-index:10}
 
  /* B: 카드형 — 여백 안 큰 카드 + 다음 배너 살짝 */
- html.ns.v-a.pg-main body .top_banner.headerOffset,html.ns.ns.pg-main body .ns-hero-b{background:#fff}
+ html.ns.pg-main[data-ns="B"] body .top_banner.headerOffset,html.ns.ns.pg-main body .ns-hero-b{background:#fff}
  .ns-hero-b{padding:96px 0 64px 48px}
  html.ns.pg-main .ns-hero-b #swiper-container1,html.ns.pg-main .ns-hero-b #swiper-container1 .swiper-wrapper,html.ns.pg-main .ns-hero-b #swiper-container1 .swiper-slide,html.ns.pg-main .ns-hero-b #swiper-container1 .swiper-slide>a{height:min(calc(100vh - 200px),760px)!important;min-height:440px!important}
  html.ns.pg-main .ns-hero-b #swiper-container1{overflow:hidden}
@@ -668,9 +668,9 @@ html[data-ns="B"] .nsq-d-btn:hover{background:#111;color:#fff;border-color:#111}
  .ns-hero-b .nh-prev,.ns-hero-b .nh-next{width:34px;height:34px;border-color:rgba(0,0,0,.2);color:#111}
  .ns-hero-b .nh-prev:hover,.ns-hero-b .nh-next:hover{border-color:#111;background:transparent}
  /* B: 배너 위가 흰 바탕이라 헤더를 처음부터 흰색으로 */
- html.ns.v-a.pg-main body .navbar:not(.stuck),html.ns.v-a.pg-main body .navbar:not(.stuck) .navbar-top,html.ns.v-a.pg-main body .navbar:not(.stuck) .navbar-top + .container.text-center{background:#fff!important;background-image:none!important}
- html.ns.v-a.pg-main body .navbar:not(.stuck) ul.nav.navbar-nav>li>a.dropdown-toggle,html.ns.v-a.pg-main body .navbar:not(.stuck) .top_nav_right a,html.ns.v-a.pg-main body .navbar:not(.stuck) .top_nav_right i,html.ns.v-a.pg-main body .navbar:not(.stuck) .userMenu li a{color:#111!important}
- html.ns.v-a.pg-main body .navbar:not(.stuck) .navbar-brand>img{filter:invert(1)!important}
+ html.ns.pg-main[data-ns="B"] body .navbar:not(.stuck),html.ns.pg-main[data-ns="B"] body .navbar:not(.stuck) .navbar-top,html.ns.pg-main[data-ns="B"] body .navbar:not(.stuck) .navbar-top + .container.text-center{background:#fff!important;background-image:none!important}
+ html.ns.pg-main[data-ns="B"] body .navbar:not(.stuck) ul.nav.navbar-nav>li>a.dropdown-toggle,html.ns.pg-main[data-ns="B"] body .navbar:not(.stuck) .top_nav_right a,html.ns.pg-main[data-ns="B"] body .navbar:not(.stuck) .top_nav_right i,html.ns.pg-main[data-ns="B"] body .navbar:not(.stuck) .userMenu li a{color:#111!important}
+ html.ns.pg-main[data-ns="B"] body .navbar:not(.stuck) .navbar-brand>img{filter:invert(1)!important}
 
  /* C: 아래쪽 번호 탭 — 지금 탭 선이 차오름 */
  .ns-hero-c .ns-hero-ui{left:48px;right:48px;bottom:36px;display:flex;gap:14px}
