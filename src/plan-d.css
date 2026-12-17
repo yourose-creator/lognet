@@ -189,7 +189,7 @@ html.ns.v-d.pg-main body .ns-strip-nav button svg{width:16px;height:16px}
 html.ns.v-d.pg-main body .ns-strip-nav button:hover:not(:disabled){background:transparent;border-color:#111;color:#111}
 html.ns.v-d.pg-main body .ns-strip-nav button:disabled{opacity:.3}
 html.ns.v-d.pg-main body .ns-strip-nav .ns-count{font-family:"Barlow Condensed","Inter",sans-serif;font-size:15px;letter-spacing:.08em;color:#111;margin-right:10px;font-variant-numeric:tabular-nums}
-html.ns.v-d.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:200px!important}
+html.ns.v-d.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:270px!important}
 
 /* BEST: 작은 사진을 가리던 BEST 라벨 숨김 (순위표라 따로 표시 필요 없음) */
 html.ns.v-d.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .best-product{display:none!important}

@@ -388,7 +388,7 @@ html.ns.ns body .btn_filter,html.ns.ns body .change-order select.form-control{bo
    ===================================================================== */
 /* Editor's Choice: 옆으로 넘기는 가로 띠 (오른쪽 화면 끝까지) */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child{position:relative;width:100%!important;max-width:none!important;padding:0 0 0 48px!important}
-html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:160px!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:270px!important}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .morePost,html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .morePost>.container{margin:0!important;padding:0!important;width:auto!important;max-width:100%!important}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .categoryProduct{display:flex!important;flex-wrap:nowrap!important;gap:20px;overflow-x:auto;min-width:0!important;max-width:100%!important;scroll-snap-type:x mandatory;margin:0!important;width:auto!important;padding:0 48px 22px 0!important;cursor:grab;scrollbar-width:none}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .categoryProduct::-webkit-scrollbar{display:none}
