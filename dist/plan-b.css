@@ -384,7 +384,7 @@ html.ns.ns.pg-detail body .product_tab .tab_flex.active a,html.ns.ns.pg-detail b
    Stories & Guides: 같은 크기 세로 카드 3장 (사진·글은 ns.js)
    ===================================================================== */
 /* Editor's Choice */
-html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .categoryProduct{display:grid!important;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);grid-template-rows:repeat(3,1fr);column-gap:40px;margin:0!important;width:100%!important}
+html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .categoryProduct{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);grid-template-rows:repeat(3,1fr);column-gap:48px;margin:0!important;width:100%!important}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .categoryProduct:before,html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .categoryProduct:after{display:none}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1{width:auto!important;max-width:none!important;float:none!important;padding:0!important;margin:0!important;height:auto!important}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1 .product{height:auto!important;min-height:0!important;position:relative}
@@ -394,14 +394,14 @@ html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1 .
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:hover .image img.item_img_{transform:scale(1.04)}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1 .item_option_cont{display:none!important}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:first-child{grid-row:1 / 4}
-html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:first-child .image{aspect-ratio:4/5}
+html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:first-child .image{aspect-ratio:1/1}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:first-child .product>.item_hover_option_bt:not(.image){position:absolute;left:0;right:0;bottom:0;z-index:2;padding:96px 32px 28px;background:linear-gradient(transparent,rgba(0,0,0,.62));pointer-events:none}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:first-child .product>.item_hover_option_bt:not(.image) a{pointer-events:auto}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:first-child .description{margin:0!important}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:first-child .description h5 a{color:#fff!important;font-size:22px!important;font-weight:600}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:first-child .price,html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:first-child .price span{color:rgba(255,255,255,.85)!important;font-size:16px}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:not(:first-child){border-bottom:1px solid #e5e5e5;display:flex;align-items:center}
-html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:not(:first-child) .product{display:grid;grid-template-columns:132px minmax(0,1fr);gap:24px;align-items:center;width:100%;padding:18px 0}
+html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:not(:first-child) .product{display:grid;grid-template-columns:150px minmax(0,1fr);gap:28px;align-items:center;width:100%;padding:18px 0}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:not(:first-child) .image{aspect-ratio:4/5}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:not(:first-child) .new-product{display:none!important}
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:not(:first-child) .description{margin:0 0 8px!important;padding:0!important;text-align:left}
@@ -448,6 +448,7 @@ html.ns.ns.pg-main body .ns-st-txt .d{font-size:14px;color:rgba(255,255,255,.8);
 html.ns.ns.pg-main body .ns-st-txt .e{font-size:12.5px;margin-top:16px;color:#fff;text-decoration:underline;text-underline-offset:4px}
 
 @media (max-width:991px){
+ html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:first-child .image{aspect-ratio:4/5}
  html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .categoryProduct,
  html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct{grid-template-columns:minmax(0,1fr);grid-template-rows:none}
  html.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:first-child,
