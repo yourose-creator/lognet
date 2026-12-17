@@ -1,0 +1,67 @@
+/* ==================== 메인 슬라이드 배너 (PC, ns.js) ====================
+   A 진행 바 / B 카드형(다음 배너 살짝) / C 번호 탭 / D 분할형 — 모바일은 기존 슬라이더 유지 */
+@media (min-width:992px){
+ html.ns.pg-main .ns-hero{position:relative}
+ html.ns.pg-main .ns-hero .swiper-pagination1,html.ns.pg-main .ns-hero .swiper-button-next,html.ns.pg-main .ns-hero .swiper-button-prev,html.ns.pg-main .top_banner .ns-hero~.swiper-button-next,html.ns.pg-main .top_banner .swiper-button-next,html.ns.pg-main .top_banner .swiper-button-prev{display:none!important}
+ .ns-hero-ui{position:absolute;z-index:20;color:#fff;font-size:12px;letter-spacing:.12em;font-variant-numeric:tabular-nums}
+ .ns-hero-ui button{background:none;border:0;padding:0;color:inherit;cursor:pointer;font:inherit}
+ .ns-hero-ui .nh-prev,.ns-hero-ui .nh-next{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.45);display:inline-flex;align-items:center;justify-content:center;transition:border-color .25s,background .25s}
+ .ns-hero-ui .nh-prev:hover,.ns-hero-ui .nh-next:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+ @keyframes nsHeroFill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+ /* A: 왼쪽 아래 01 ──── 07 ‹ › */
+ .ns-hero-a .ns-hero-ui{left:48px;right:48px;bottom:40px;display:flex;align-items:center;gap:16px}
+ .ns-hero-a .nh-track{flex:1;max-width:520px;height:2px;background:rgba(255,255,255,.3);position:relative;overflow:hidden;margin-right:auto}
+ .ns-hero-a .nh-track i{position:absolute;inset:0;background:#fff;transform-origin:left;transform:scaleX(0)}
+ .ns-hero-a .ns-hero-ui.run .nh-track i{animation:nsHeroFill var(--ns-hero-delay,4000ms) linear both}
+ .ns-hero-a .nh-tot{opacity:.6}
+ .ns-hero-a .nh-prev{margin-left:8px}
+ .ns-hero-a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:180px;background:linear-gradient(transparent,rgba(0,0,0,.35));pointer-events:none;z-index:10}
+
+ /* B: 카드형 — 여백 안 큰 카드 + 다음 배너 살짝 */
+ html.ns.v-a.pg-main body .top_banner.headerOffset,html.ns.ns.pg-main body .ns-hero-b{background:#fff}
+ .ns-hero-b{padding:96px 0 64px 48px}
+ html.ns.pg-main .ns-hero-b #swiper-container1,html.ns.pg-main .ns-hero-b #swiper-container1 .swiper-wrapper,html.ns.pg-main .ns-hero-b #swiper-container1 .swiper-slide,html.ns.pg-main .ns-hero-b #swiper-container1 .swiper-slide>a{height:min(calc(100vh - 200px),760px)!important;min-height:440px!important}
+ html.ns.pg-main .ns-hero-b #swiper-container1{overflow:hidden}
+ html.ns.pg-main .ns-hero-b #swiper-container1 .swiper-slide{opacity:.45!important;overflow:hidden;border-radius:6px;transition:opacity .6s}
+ html.ns.pg-main .ns-hero-b #swiper-container1 .swiper-slide-active{opacity:1!important}
+ html.ns.pg-main .ns-hero-b #swiper-container1 .swiper-slide img.sliderImg{animation:none!important}
+ .ns-hero-b .ns-hero-ui{left:48px;right:48px;bottom:20px;display:flex;align-items:center;gap:10px;color:#111}
+ .ns-hero-b .nh-dots{display:flex;gap:6px;margin-right:auto}
+ .ns-hero-b .nh-dots i{width:6px;height:6px;border-radius:3px;background:rgba(0,0,0,.2);transition:width .4s,background .4s}
+ .ns-hero-b .nh-dots i.on{width:26px;background:#111}
+ .ns-hero-b .nh-prev,.ns-hero-b .nh-next{width:34px;height:34px;border-color:rgba(0,0,0,.2);color:#111}
+ .ns-hero-b .nh-prev:hover,.ns-hero-b .nh-next:hover{border-color:#111;background:transparent}
+ /* B: 배너 위가 흰 바탕이라 헤더를 처음부터 흰색으로 */
+ html.ns.v-a.pg-main body .navbar:not(.stuck),html.ns.v-a.pg-main body .navbar:not(.stuck) .navbar-top,html.ns.v-a.pg-main body .navbar:not(.stuck) .navbar-top + .container.text-center{background:#fff!important;background-image:none!important}
+ html.ns.v-a.pg-main body .navbar:not(.stuck) ul.nav.navbar-nav>li>a.dropdown-toggle,html.ns.v-a.pg-main body .navbar:not(.stuck) .top_nav_right a,html.ns.v-a.pg-main body .navbar:not(.stuck) .top_nav_right i,html.ns.v-a.pg-main body .navbar:not(.stuck) .userMenu li a{color:#111!important}
+ html.ns.v-a.pg-main body .navbar:not(.stuck) .navbar-brand>img{filter:invert(1)!important}
+
+ /* C: 아래쪽 번호 탭 — 지금 탭 선이 차오름 */
+ .ns-hero-c .ns-hero-ui{left:48px;right:48px;bottom:36px;display:flex;gap:14px}
+ .ns-hero-c .nh-tab{flex:1;text-align:left;display:flex;flex-direction:column;gap:10px;opacity:.55;transition:opacity .3s}
+ .ns-hero-c .nh-tab.on,.ns-hero-c .nh-tab:hover{opacity:1}
+ .ns-hero-c .nh-tab i{display:block;height:2px;background:rgba(255,255,255,.3);position:relative;overflow:hidden}
+ .ns-hero-c .nh-tab i:after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left}
+ .ns-hero-c .nh-tab.done i:after{transform:scaleX(1)}
+ .ns-hero-c .ns-hero-ui.run .nh-tab.on i:after{animation:nsHeroFill var(--ns-hero-delay,4000ms) linear both}
+ .ns-hero-c .nh-tab span{font-size:11px;font-weight:600;letter-spacing:.16em}
+ .ns-hero-c:after{content:"";position:absolute;left:0;right:0;bottom:0;height:200px;background:linear-gradient(transparent,rgba(0,0,0,.55));pointer-events:none;z-index:10}
+
+ /* D: 분할형 — 왼쪽 검정 패널 + 오른쪽 배너 */
+ html.ns.pg-main .ns-hero-d{background:#000;padding-left:34%}
+ .ns-hero-d .ns-hero-ui{left:0;top:0;bottom:0;width:34%;background:#000;letter-spacing:0}
+ .ns-hero-d .nh-panel{height:100%;display:flex;flex-direction:column;justify-content:center;padding:96px 48px 48px}
+ .ns-hero-d .nh-num{display:flex;align-items:baseline;gap:10px;font-family:"Barlow Condensed","Inter",sans-serif}
+ .ns-hero-d .nh-num b{font-size:96px;font-weight:600;line-height:.9;letter-spacing:-.01em}
+ .ns-hero-d .nh-num span{font-size:22px;color:rgba(255,255,255,.5)}
+ .ns-hero-d .nh-shop{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;margin-top:28px;background:#fff;color:#111!important;font-size:12px;font-weight:600;letter-spacing:.16em;padding:14px 22px;text-decoration:none!important;transition:gap .3s}
+ .ns-hero-d .nh-shop:hover{gap:16px}
+ .ns-hero-d .nh-next-h{margin-top:auto;font-size:11px;letter-spacing:.2em;color:rgba(255,255,255,.5);font-weight:600}
+ .ns-hero-d .nh-thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+ .ns-hero-d .nh-thumbs button{position:relative;aspect-ratio:9/5;overflow:hidden;opacity:.7;transition:opacity .3s}
+ .ns-hero-d .nh-thumbs button:hover{opacity:1}
+ .ns-hero-d .nh-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+ .ns-hero-d .nh-thumbs span{position:absolute;left:6px;bottom:4px;font-size:10px;font-weight:600;letter-spacing:.1em;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+ .ns-hero-d .nh-arw{display:flex;gap:8px;margin-top:20px}
+}

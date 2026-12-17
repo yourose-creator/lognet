@@ -77,6 +77,7 @@ mobile_hero='''
  html.ns.ns.pg-main.ns-top body .navbar .navbar-toggle .icon-bar{background-color:#fff!important}
 }
 '''
+hero_css='\n'+open('src/hero.css',encoding='utf-8').read()
 quick_css='\n'+open('src/quick.css',encoding='utf-8').read()
 plans={'A':('e','NS 스킨 + 비대칭 배치'),'B':('a','Gallery White'),'C':('b','Paddock Night'),'D':('d','Editorial')}
 srcfile={'e':'src/plan-a.css','a':'src/plan-b.css','b':'src/plan-c.css','d':'src/plan-d.css'}
@@ -92,7 +93,7 @@ for plan,(v,n) in plans.items():
         body=re.sub(r'\n\s*사용법:[^\n]*\*/',' */',body)
         assert f'v-{v}' not in body, v
         body=f'\n/* ==================== 시안 {plan}: {n} ==================== */\n'+body
-    out=''.join(base_imps+imps)+f'/* 알파인스타즈 코리아 NS 스킨 — 시안 {plan} ({n})\n   로그넷 미리보기 스위치(html.ns)가 켜지면 적용 */\n'+base_body+body+titles+mobile_footer+common_fix+mobile_hero+quick_css+(dark_label if plan in 'CD' else '')
+    out=''.join(base_imps+imps)+f'/* 알파인스타즈 코리아 NS 스킨 — 시안 {plan} ({n})\n   로그넷 미리보기 스위치(html.ns)가 켜지면 적용 */\n'+base_body+body+titles+mobile_footer+common_fix+mobile_hero+quick_css+hero_css+(dark_label if plan in 'CD' else '')
     open(f'dist/시안{plan}_ns.css','w',encoding='utf-8').write(out)
     print(plan, n, len(out), out.count('/*')==out.count('*/'), out.count('{')==out.count('}'))
 import shutil

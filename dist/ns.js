@@ -229,7 +229,70 @@
     return true;
   }
 
+  /* ===== 메인 슬라이드 배너 (PC): A 진행 바 / B 카드형 / C 번호 탭 / D 분할형 ===== */
+  function hero() {
+    var sk = skin();
+    if (!/^[A-D]$/.test(sk) || !H.classList.contains('pg-main')) return true;
+    var el = document.getElementById('swiper-container1');
+    if (!el || !el.swiper) return document.readyState === 'complete' && !!el === false;
+    if (el.getAttribute('data-ns-hero')) return true;
+    if (window.innerWidth < 992) return true;
+    el.setAttribute('data-ns-hero', '1');
+    var sw = el.swiper, n = sw.slides.length, pad = function (x) { return (x < 10 ? '0' : '') + x; };
+    var delay = (sw.params.autoplay && sw.params.autoplay.delay) || 3000;
+    var box = el.parentNode;
+    box.classList.add('ns-hero', 'ns-hero-' + sk.toLowerCase());
+    H.style.setProperty('--ns-hero-delay', (delay + (sw.params.speed || 0)) + 'ms');
+    var chev = function (d) { return '<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="' + d + '"/></svg>'; };
+    var arrows = '<button type="button" class="nh-prev" aria-label="이전 배너">' + chev('M10 3 5 8l5 5') + '</button><button type="button" class="nh-next" aria-label="다음 배너">' + chev('M6 3l5 5-5 5') + '</button>';
+    var ui = document.createElement('div');
+    ui.className = 'ns-hero-ui';
+    if (sk === 'A') {
+      ui.innerHTML = '<span class="nh-cur">01</span><span class="nh-track"><i></i></span><span class="nh-tot">' + pad(n) + '</span>' + arrows;
+    } else if (sk === 'C') {
+      var t = ''; for (var i = 0; i < n; i++) t += '<button type="button" class="nh-tab" data-i="' + i + '"><span>' + pad(i + 1) + '</span><i></i></button>';
+      ui.innerHTML = t;
+    } else if (sk === 'B') {
+      ui.innerHTML = '<span class="nh-dots">' + Array(n + 1).join('<i></i>') + '</span>' + arrows;
+      sw.params.slidesPerView = 1.16;
+      sw.params.spaceBetween = 16;
+      sw.params.slidesOffsetBefore = 0;
+    } else {
+      ui.innerHTML = '<div class="nh-panel"><div class="nh-num"><b class="nh-cur">01</b><span>/ ' + pad(n) + '</span></div><a class="nh-shop" href="#">SHOP NOW <span>\u2192</span></a><div class="nh-next-h">NEXT</div><div class="nh-thumbs"></div><div class="nh-arw">' + arrows + '</div></div>';
+    }
+    box.appendChild(ui);
+    sw.update();
+    if (sw.params.loop && sw.loopFix) try { sw.loopFix(); } catch (e) {}
+    var go = function (i) { sw.slideToLoop(i); };
+    var pv = ui.querySelector('.nh-prev'), nx = ui.querySelector('.nh-next');
+    if (pv) pv.onclick = function () { sw.slidePrev(); };
+    if (nx) nx.onclick = function () { sw.slideNext(); };
+    [].forEach.call(ui.querySelectorAll('.nh-tab'), function (b) { b.onclick = function () { go(+b.getAttribute('data-i')); }; });
+    var srcOf = function (i) {
+      var s2 = [].filter.call(sw.slides, function (x) { return +x.getAttribute('data-swiper-slide-index') === i; })[0];
+      var a = s2 && s2.querySelector('a'), im = s2 && s2.querySelector('img');
+      return { href: a ? a.getAttribute('href') : '#', img: im ? im.getAttribute('src') : '' };
+    };
+    var upd = function () {
+      var r = sw.realIndex || 0;
+      [].forEach.call(ui.querySelectorAll('.nh-cur'), function (c) { c.textContent = pad(r + 1); });
+      ui.classList.remove('run'); void ui.offsetWidth; ui.classList.add('run');
+      [].forEach.call(ui.querySelectorAll('.nh-tab'), function (b, i) { b.classList.toggle('on', i === r); b.classList.toggle('done', i < r); });
+      [].forEach.call(ui.querySelectorAll('.nh-dots i'), function (d, i) { d.classList.toggle('on', i === r); });
+      var shop = ui.querySelector('.nh-shop');
+      if (shop) {
+        shop.setAttribute('href', srcOf(r).href);
+        var th = ''; for (var k = 1; k <= 3; k++) { var j = (r + k) % n, s3 = srcOf(j); th += '<button type="button" data-i="' + j + '"><img src="' + s3.img + '" alt=""><span>' + pad(j + 1) + '</span></button>'; }
+        var box2 = ui.querySelector('.nh-thumbs'); box2.innerHTML = th;
+        [].forEach.call(box2.querySelectorAll('button'), function (b) { b.onclick = function () { go(+b.getAttribute('data-i')); }; });
+      }
+    };
+    sw.on('slideChange', upd);
+    upd();
+    return true;
+  }
+
   var tries = 0;
-  function run() { var a = stripD(), b = storiesC(), c = quick(); if (!(a && b && c) && ++tries < 40) setTimeout(run, 250); }
+  function run() { var a = stripD(), b = storiesC(), c = quick(), d = hero(); if (!(a && b && c && d) && ++tries < 40) setTimeout(run, 250); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
