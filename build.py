@@ -63,7 +63,7 @@ html.ns.ns.ns body .main_items_type1 .discount:before{width:6px!important;height
 plans={'A':('e','NS 스킨 + 비대칭 배치'),'B':('a','Gallery White'),'C':('b','Paddock Night'),'D':('d','Editorial')}
 srcfile={'e':'src/plan-a.css','a':'src/plan-b.css','b':'src/plan-c.css','d':'src/plan-d.css'}
 import os
-for old in ['dist/ns_A.css','dist/ns_B.css','dist/ns_C.css','dist/시안A_ns.css','dist/시안B_ns.css','dist/시안C_ns.css','dist/시안D_ns.css']:
+for old in ['dist/시안A_ns.css','dist/시안B_ns.css','dist/시안C_ns.css','dist/시안D_ns.css']:
     if os.path.exists(old): os.remove(old)
 for plan,(v,n) in plans.items():
     imps=[]; body=''
@@ -80,4 +80,8 @@ for plan,(v,n) in plans.items():
 import shutil
 for plan in 'ABCD':
     shutil.copyfile(f'dist/시안{plan}_ns.css', f'dist/plan-{plan.lower()}.css')
+    shutil.copyfile(f'dist/시안{plan}_ns.css', f'dist/ns_{plan}.css')  # 헤더 로더가 불러오는 파일
 print('ascii copies (ns-live.css는 투표 후 직접 교체)')
+
+shutil.copyfile('src/ns.js','dist/ns.js')
+print('ns.js copied')

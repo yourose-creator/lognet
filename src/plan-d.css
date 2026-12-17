@@ -155,3 +155,19 @@ html.ns.v-d.pg-main body .main_banner_cont_type_1 .cont_9_1 a:hover img{transfor
  html.ns.v-d.pg-main body .main_banner_cont_type_1>div{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:8px}
  html.ns.v-d.pg-main body .main_banner_cont_type_1 .cont_9_1:first-child{grid-row:auto;grid-column:1 / 3;aspect-ratio:490/320}
 }
+
+/* ---------- Editor's Choice 넘기기: 화살표 버튼 + 끌어서 넘기기 (ns.js) ---------- */
+html.ns.v-d.pg-main body .main_banner_cont_type_3:first-child{position:relative}
+html.ns.v-d.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:156px!important}
+html.ns.v-d.pg-main body .ns-strip-nav{position:absolute;top:0;right:48px;display:flex;gap:8px;z-index:3}
+html.ns.v-d.pg-main body .ns-strip-nav button{width:44px;height:44px;border:1px solid #111;border-radius:50%;background:#fff;color:#111;font-size:26px;line-height:40px;padding:0 0 3px;cursor:pointer;transition:background .2s,color .2s,opacity .2s}
+html.ns.v-d.pg-main body .ns-strip-nav button:hover:not(:disabled){background:#111;color:#fff}
+html.ns.v-d.pg-main body .ns-strip-nav button:disabled{opacity:.25;cursor:default}
+html.ns.v-d.pg-main body .main_banner_cont_type_3:first-child .categoryProduct{cursor:grab;scroll-behavior:auto}
+html.ns.v-d.pg-main body .main_banner_cont_type_3:first-child .categoryProduct.ns-drag{cursor:grabbing;scroll-snap-type:none;user-select:none}
+html.ns.v-d.pg-main body .main_banner_cont_type_3:first-child .categoryProduct.ns-drag a{pointer-events:none}
+html.ns.v-d.pg-main body .main_banner_cont_type_3:first-child .categoryProduct::-webkit-scrollbar{height:4px}
+@media (max-width:767px){
+ html.ns.v-d.pg-main body .ns-strip-nav{display:none!important}
+ html.ns.v-d.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:16px!important}
+}
