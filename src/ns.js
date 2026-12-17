@@ -198,10 +198,11 @@
       }
     } else if (style === 'C') {
       box.className = 'nsq nsq-c';
-      box.innerHTML = '<button type="button" class="nsq-c-fab" aria-label="빠른 메뉴">' + svg(I.menu).replace('<svg', '<svg class="m"') + svg(I.x).replace('<svg', '<svg class="x"') + '</button>' +
+      box.innerHTML = '<div class="nsq-cap"><button type="button" class="nsq-c-fab" aria-label="빠른 메뉴">' + svg(I.menu).replace('<svg', '<svg class="m"') + svg(I.x).replace('<svg', '<svg class="x"') + '</button><span class="nsq-sep"></span></div>' +
         '<div class="nsq-c-card"><section><div class="nsq-h">최근 본 상품</div>' + thumbs(4) + '</section>' +
         '<section><div class="nsq-sm">고객센터</div>' + telH + '</section>' + (accH ? '<section>' + accH + '</section>' : '') + '<section>' + chips + '</section></div>';
       document.body.appendChild(box);
+      box.querySelector('.nsq-cap').appendChild(top);
       box.querySelector('.nsq-c-fab').onclick = function (e) { e.stopPropagation(); box.classList.toggle('open'); };
       document.addEventListener('click', function (e) { if (!box.contains(e.target)) box.classList.remove('open'); });
     } else {
