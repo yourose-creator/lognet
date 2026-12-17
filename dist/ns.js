@@ -101,9 +101,9 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', topFlag);
   window.addEventListener('load', topFlag);
 
-  /* 시안 C: Stories & Guides — 새 사진 + 설명 글 (지그재그) */
+  /* 시안 B·C: Stories & Guides — 새 사진 + 설명 글 (B 세로 카드, C 지그재그) */
   function storiesC() {
-    if (skin() !== 'C' || !H.classList.contains('pg-main')) return true;
+    if (!/^[BC]$/.test(skin()) || !H.classList.contains('pg-main')) return true;
     var sec = document.querySelector('.main_banner_cont_type_1');
     if (!sec) return false;
     var cards = sec.querySelectorAll('.cont_9_1');
@@ -124,7 +124,7 @@
       t.className = 'ns-st-txt';
       t.href = a.href;
       if (a.target) t.target = a.target;
-      t.innerHTML = '<span class="n">0' + (i + 1) + '</span><span class="t">' + D[i][1] + '</span><span class="d">' + D[i][2] + '</span><span class="e">EXPLORE \u2192</span>';
+      t.innerHTML = '<span class="n">0' + (i + 1) + '</span><span class="t">' + D[i][1] + '</span><span class="d">' + D[i][2] + '</span><span class="e">' + (skin() === 'B' ? '자세히 보기' : 'EXPLORE \u2192') + '</span>';
       c.appendChild(t);
     }
     sec.classList.add('ns-st');
