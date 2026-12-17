@@ -229,6 +229,22 @@
     return true;
   }
 
+
+  /* 배너 제목: 연결된 페이지의 제목 (임시로 알려진 것은 미리 적어 두고, 모르는 것은 한 번 불러와 저장) */
+  var HERO_T = { 'c275': 'Winter Gear Collection', 'c128': 'New Arrivals', 'c91': 'Shop', 'c247': 'FW26 Sportswear', 'p281': 'SR-10 Helmet', 'p295': 'Tech-Air Crash', 'c274': 'Re-stock' };
+  function heroKey(href) { var m = /(category|page)\.php\?wc_id=(\d+)/.exec(href || ''); return m ? (m[1] === 'page' ? 'p' : 'c') + m[2] : href; }
+  function heroTitle(href, cb) {
+    var k = heroKey(href);
+    if (HERO_T[k]) return HERO_T[k];
+    try { var c = localStorage.getItem('nsT:' + k); if (c) return c; } catch (e) {}
+    fetch(href).then(function (r) { return r.text(); }).then(function (h) {
+      var d = new DOMParser().parseFromString(h, 'text/html');
+      var t = d.querySelector('.new_category_ui_ h1'), v = t ? t.textContent.trim() : (d.title || '').split('|')[0].trim();
+      if (!v) return; HERO_T[k] = v; try { localStorage.setItem('nsT:' + k, v); } catch (e) {} cb && cb();
+    }).catch(function () {});
+    return '';
+  }
+
   /* ===== 메인 슬라이드 배너 (PC): A 진행 바 / B 카드형 / C 번호 탭 / D 분할형 ===== */
   function hero() {
     var sk = skin();
@@ -250,7 +266,7 @@
     if (sk === 'A') {
       ui.innerHTML = '<span class="nh-cur">01</span><span class="nh-track"><i></i></span><span class="nh-tot">' + pad(n) + '</span>' + arrows;
     } else if (sk === 'C') {
-      var t = ''; for (var i = 0; i < n; i++) t += '<button type="button" class="nh-tab" data-i="' + i + '"><span>' + pad(i + 1) + '</span><i></i></button>';
+      var t = ''; for (var i = 0; i < n; i++) t += '<button type="button" class="nh-tab" data-i="' + i + '"><span>' + pad(i + 1) + '</span><b></b><i></i></button>';
       ui.innerHTML = t;
     } else if (sk === 'B') {
       ui.innerHTML = '<span class="nh-dots">' + Array(n + 1).join('<i></i>') + '</span>' + arrows;
@@ -258,7 +274,7 @@
       sw.params.spaceBetween = 16;
       sw.params.slidesOffsetBefore = 0;
     } else {
-      ui.innerHTML = '<div class="nh-panel"><div class="nh-num"><b class="nh-cur">01</b><span>/ ' + pad(n) + '</span></div><a class="nh-shop" href="#">SHOP NOW <span>\u2192</span></a><div class="nh-next-h">NEXT</div><div class="nh-thumbs"></div><div class="nh-arw">' + arrows + '</div></div>';
+      ui.innerHTML = '<div class="nh-panel"><div class="nh-num"><b class="nh-cur">01</b><span>/ ' + pad(n) + '</span></div><div class="nh-title"></div><a class="nh-shop" href="#">SHOP NOW <span>\u2192</span></a><div class="nh-next-h">NEXT</div><div class="nh-thumbs"></div><div class="nh-arw">' + arrows + '</div></div>';
     }
     box.appendChild(ui);
     if (sk === 'B' || sk === 'D') { sw.update(); if (sk === 'B' && sw.params.loop && sw.loopFix) try { sw.loopFix(); } catch (e) {} }
@@ -278,6 +294,8 @@
       ui.classList.remove('run'); void ui.offsetWidth; ui.classList.add('run');
       [].forEach.call(ui.querySelectorAll('.nh-tab'), function (b, i) { b.classList.toggle('on', i === r); b.classList.toggle('done', i < r); });
       [].forEach.call(ui.querySelectorAll('.nh-dots i'), function (d, i) { d.classList.toggle('on', i === r); });
+      [].forEach.call(ui.querySelectorAll('.nh-tab'), function (b, i) { b.querySelector('b').textContent = heroTitle(srcOf(i).href, upd); });
+      var tt = ui.querySelector('.nh-title'); if (tt) tt.textContent = heroTitle(srcOf(r).href, upd);
       var shop = ui.querySelector('.nh-shop');
       if (shop) {
         shop.setAttribute('href', srcOf(r).href);
