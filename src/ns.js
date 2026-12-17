@@ -167,7 +167,8 @@
     window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
     var box = document.createElement('div');
-    if (sk === 'A') {
+    var style = /^[AB]$/.test(sk) ? 'D' : 'C'; /* A·B = 서랍, C·D = 플로팅 카드 */
+    if (style === 'A') {
       box.className = 'nsq nsq-a';
       box.innerHTML = '<button type="button" class="nsq-pill">' + svg(I.clock) + (recent.length ? '최근 본 상품 <b>' + recent.length + '</b>' : '고객센터') + '</button>' +
         '<div class="nsq-bar"><div><div class="nsq-h">최근 본 상품<button type="button" class="nsq-x">접기 ▾</button></div>' + thumbs(8) + '</div>' +
@@ -175,7 +176,7 @@
       document.body.appendChild(box);
       box.querySelector('.nsq-pill').onclick = function () { box.classList.add('open'); };
       box.querySelector('.nsq-x').onclick = function () { box.classList.remove('open'); };
-    } else if (sk === 'B') {
+    } else if (style === 'B') {
       var right = document.querySelector('.navbar .top_nav_right');
       if (right) {
         var ico = document.createElement('button');
@@ -195,7 +196,7 @@
         box.innerHTML = '<div><div class="nsq-sm">고객센터</div>' + telH + '</div><div><div class="nsq-sm">무통장 입금 계좌</div>' + accH + '</div>' + chips;
         ft.parentNode.insertBefore(box, ft);
       }
-    } else if (sk === 'C') {
+    } else if (style === 'C') {
       box.className = 'nsq nsq-c';
       box.innerHTML = '<button type="button" class="nsq-c-fab" aria-label="빠른 메뉴">' + svg(I.menu).replace('<svg', '<svg class="m"') + svg(I.x).replace('<svg', '<svg class="x"') + '</button>' +
         '<div class="nsq-c-card"><section><div class="nsq-h">최근 본 상품</div>' + thumbs(4) + '</section>' +
