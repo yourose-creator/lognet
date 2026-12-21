@@ -1,5 +1,5 @@
 window.__pdp=async(k)=>{
-const P='html.ns body #product-detail-form';
+const P='html.ns.ns.ns.ns body #product-detail-form';
 const base=`html.ns body .main-container{width:100%!important;max-width:1320px!important}
 html.ns body{zoom:.8}
 ${P} .row.transitionfx{display:flex;align-items:flex-start}
@@ -31,7 +31,7 @@ ${P} .post_text_cont:after{content:"  · 30일 무료 반품";color:#888}
 ${P} .productFilter select{height:52px!important;border:1px solid #111!important;border-radius:2px!important}
 ${P} #btn_go_checkout{height:58px!important;background:#111!important;color:#fff!important;border-radius:2px!important;letter-spacing:.12em}
 ${P} #btn_add_cart,${P} #btn_add_wishlist,${P} #btn_add_restock{border:1px solid #111!important;border-radius:2px!important;background:#fff!important}`,
-C:`html.ns body,html.ns body .main-container,html.ns body .main-container.headerOffset{background:#0a0a0a!important;color:#fff}
+C:`html.ns.ns.ns.ns body,html.ns.ns.ns.ns body .main-container,html.ns.ns.ns.ns body .main-container.headerOffset,html.ns.ns.ns.ns body .main-container>div{background:#0a0a0a!important;color:#fff}
 ${P} .row.transitionfx>div:first-child{flex:0 0 56%!important;max-width:none!important;width:auto!important}
 ${P} #navigation_right_cont{flex:0 0 44%!important;max-width:none!important;width:auto!important;padding-left:48px!important;padding-top:24px!important}
 ${P} *{color:#f2f2f2}
@@ -44,7 +44,7 @@ ${P} .productFilter select{height:54px!important;background:#141414!important;co
 ${P} #btn_go_checkout{height:60px!important;background:#e10b25!important;color:#fff!important;border:0!important;border-radius:0!important;letter-spacing:.14em}
 ${P} #btn_add_cart,${P} #btn_add_wishlist,${P} #btn_add_restock{background:transparent!important;color:#fff!important;border:1px solid #3a3a3a!important;border-radius:0!important}
 ${P} #thumbCarousel img{opacity:.6}${P} #thumbCarousel .slick-current img{opacity:1;outline:1px solid #e10b25}`,
-D:`html.ns body,html.ns body .main-container,html.ns body .main-container.headerOffset{background:#000!important;color:#fff}
+D:`html.ns.ns.ns.ns body,html.ns.ns.ns.ns body .main-container,html.ns.ns.ns.ns body .main-container.headerOffset,html.ns.ns.ns.ns body .main-container>div{background:#000!important;color:#fff}
 ${P} .row.transitionfx>div:first-child{flex:0 0 60%!important;max-width:none!important;width:auto!important}
 ${P} #navigation_right_cont{flex:0 0 40%!important;max-width:none!important;width:auto!important;padding-left:44px!important}
 ${P} *{color:#eee}
