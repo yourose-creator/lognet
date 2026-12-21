@@ -22,7 +22,7 @@
       sec.classList.add('ns-ec');
       var intro = document.createElement('div');
       intro.className = 'ns-ec-intro';
-      intro.innerHTML = '<div><div class="ns-eye">EDITOR\u2019S CHOICE</div><div class="ns-hd">This Season\u2019s<br>Picks</div><div class="ns-sub">에디터가 고른 이번 시즌 추천 제품</div></div>';
+      intro.innerHTML = '<div><div class="ns-eye">EDITOR\u2019S CHOICE</div><div class="ns-hd">Gear of<br>the Season</div><div class="ns-sub">에디터가 고른 이번 시즌 추천 제품</div></div>';
       sec.insertBefore(intro, sec.firstChild);
       holder = intro;
     }
