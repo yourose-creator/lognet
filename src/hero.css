@@ -175,7 +175,7 @@ html.ns-bdark[data-ns="B"] body .nsq-d-btn{background:#111;color:#fff;border-col
 @media (max-width:991px){
  html.ns.pg-main[data-ns="B"]:not(.ns-top) body .navbar,html.ns.pg-main[data-ns="B"]:not(.ns-top) body .navbar .navbar-top,html.ns.pg-main[data-ns="B"]:not(.ns-top) body .navbar .navbar-top + .container.text-center{background-color:#fff!important;opacity:1!important;background-image:none!important;border-bottom:1px solid #e5e5e5}
  html.ns.pg-main[data-ns="B"]:not(.ns-top) body .navbar a,html.ns.pg-main[data-ns="B"]:not(.ns-top) body .navbar i,html.ns.pg-main[data-ns="B"]:not(.ns-top) body .navbar span:not(.icon-bar){color:#111!important}
- html.ns.pg-main[data-ns="B"]:not(.ns-top) body .navbar .navbar-toggle .icon-bar{background-color:#111!important}
+ html.ns.pg-main[data-ns="B"]:not(.ns-top) body .navbar .navbar-toggle .icon-bar{background-color:#111!important;border-color:#111!important}
  html.ns.pg-main[data-ns="B"]:not(.ns-top) body .navbar .navbar-brand>img{filter:invert(1)!important}
  html.ns.pg-main[data-ns="D"]:not(.ns-top) body .navbar{background:rgba(0,0,0,.72)!important;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
 }
