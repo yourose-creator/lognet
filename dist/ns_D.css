@@ -565,7 +565,7 @@ html.ns.ns.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:first-child img
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3 strong{display:none}
 html.ns.pg-main body .main_banner_cont_type_3:first-child>h3:after{content:"Season Pick"}
-html.ns.pg-main body .main_banner_cont_type_1>h3:after{content:"Stories & Guides"}
+html.ns.pg-main body .main_banner_cont_type_1>h3:after{content:"Explore Alpinestars"}
 
 /* ===== 모바일 푸터 정리: 배지 겹침 해소, 글자 크기·여백 정돈 ===== */
 @media (max-width:991px){
@@ -937,6 +937,9 @@ html.ns.pg-main[data-ns="A"] body .ns-best-sub{margin:6px 0 28px}
 @media (max-width:991px){html.ns.pg-main[data-ns="A"] body .ns-best-sub{margin:4px 0 16px}}
 /* 12/21: 상품명 아래 줄에 컬러 */
 html.ns.pg-main body .main_items_type1 .description h5 a .ns-color{display:block;opacity:.6;font-weight:400;margin-top:2px}
+/* 12/21: Explore Alpinestars 설명 */
+html.ns.pg-main[data-ns="C"] body .ns-st-sub{color:rgba(255,255,255,.6);margin:-8px 0 24px}
+@media (max-width:991px){html.ns.pg-main[data-ns="C"] body .ns-st-sub{margin:-6px 0 16px}}
 
 /* ===== 이 시안의 NEW·BEST 라벨: 17번 (흰 칩 + 왼쪽 빨간 블록) ===== */
 html.ns.ns.ns body .main_items_type1 .new-product,

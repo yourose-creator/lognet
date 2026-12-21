@@ -389,6 +389,12 @@
       var bp = document.createElement('div'); bp.className = 'ns-ec-sub ns-best-sub'; bp.textContent = '지금 라이더들이 가장 많이 찾는 제품';
       bh.parentNode.insertBefore(bp, bh.nextSibling);
     }
+    var sh = document.querySelector('.main_banner_cont_type_1>h3');
+    if (sh && !sh.getAttribute('data-ns-t')) {
+      sh.setAttribute('data-ns-t', '1');
+      var sp = document.createElement('div'); sp.className = 'ns-ec-sub ns-st-sub'; sp.textContent = '사이즈, 룩북, 영상으로 만나는 알파인스타즈';
+      sh.parentNode.insertBefore(sp, sh.nextSibling);
+    }
     if (skin() === 'C') return true;
     var h = document.querySelector('.main_banner_cont_type_3:first-child>h3');
     if (!h) return false;

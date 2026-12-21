@@ -8,7 +8,7 @@ titles='''
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3 strong{display:none}
 html.ns.pg-main body .main_banner_cont_type_3:first-child>h3:after{content:"Season Pick"}
-html.ns.pg-main body .main_banner_cont_type_1>h3:after{content:"Stories & Guides"}
+html.ns.pg-main body .main_banner_cont_type_1>h3:after{content:"Explore Alpinestars"}
 '''
 
 mobile_footer='''

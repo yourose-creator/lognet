@@ -195,3 +195,6 @@ html.ns.pg-main[data-ns="A"] body .ns-best-sub{margin:6px 0 28px}
 @media (max-width:991px){html.ns.pg-main[data-ns="A"] body .ns-best-sub{margin:4px 0 16px}}
 /* 12/21: 상품명 아래 줄에 컬러 */
 html.ns.pg-main body .main_items_type1 .description h5 a .ns-color{display:block;opacity:.6;font-weight:400;margin-top:2px}
+/* 12/21: Explore Alpinestars 설명 */
+html.ns.pg-main[data-ns="C"] body .ns-st-sub{color:rgba(255,255,255,.6);margin:-8px 0 24px}
+@media (max-width:991px){html.ns.pg-main[data-ns="C"] body .ns-st-sub{margin:-6px 0 16px}}
