@@ -832,3 +832,28 @@ html.ns.ns-bdark.pg-main[data-ns="B"] body .main_banner_cont_type_3:has(iframe){
  html.ns.ns-bdark .ns-hero-b .nh-prev,html.ns.ns-bdark .ns-hero-b .nh-next{border-color:rgba(255,255,255,.3);color:#fff}
 }
 html.ns-bdark[data-ns="B"] body .nsq-d-btn{background:#111;color:#fff;border-color:#333}
+/* 12/21: 모바일 배너도 PC와 같은 시안별 스타일 */
+@media (max-width:991px){
+ html.ns.pg-main #swiper-container2 .nh-no{display:none}
+ /* A: 왼쪽 어둡게 + 글자형 SHOP NOW (PC A와 동일) */
+ html.ns.pg-main[data-ns="A"] #swiper-container2 .nh-has-cap:before{background:linear-gradient(90deg,rgba(0,0,0,.45),transparent 70%),linear-gradient(transparent 50%,rgba(0,0,0,.5))}
+ /* B: 카드형 — 둥근 모서리 사진 + 흰 버튼 */
+ html.ns.pg-main[data-ns="B"] #swiper-container2 .swiper-slide>a{clip-path:inset(0 12px 0 12px round 10px)}
+ html.ns.pg-main[data-ns="B"] #swiper-container2 .nh-cap{left:32px;right:32px}
+ html.ns.pg-main[data-ns="B"] #swiper-container2 .nh-btn{background:#fff;color:#111;padding:12px 16px;letter-spacing:.16em}
+ html.ns.pg-main[data-ns="B"] #swiper-container2 .nh-btn i{width:16px}
+ /* C: 번호 + 테두리 버튼 (PC C 번호 탭·테두리 버튼과 동일) */
+ html.ns.pg-main[data-ns="C"] #swiper-container2 .nh-has-cap:before{background:linear-gradient(90deg,rgba(0,0,0,.5),transparent 70%),linear-gradient(transparent 45%,rgba(0,0,0,.55))}
+ html.ns.pg-main[data-ns="C"] #swiper-container2 .nh-no{display:block;font-size:11px;font-weight:600;letter-spacing:.16em;color:rgba(255,255,255,.7);margin-bottom:10px;border-top:2px solid #fff;padding-top:8px;width:72px}
+ html.ns.pg-main[data-ns="C"] #swiper-container2 .nh-no b{color:#fff}
+ html.ns.pg-main[data-ns="C"] #swiper-container2 .nh-btn{border:1px solid rgba(255,255,255,.75);padding:12px 18px}
+ html.ns.pg-main[data-ns="C"] #swiper-container2 .nh-btn i{width:16px}
+ /* D: 큰 번호 01 / 07 + 대문자 제목 + 흰 버튼 (PC D 왼쪽 패널과 동일) */
+ html.ns.pg-main[data-ns="D"] #swiper-container2 .nh-has-cap:before{background:linear-gradient(transparent 35%,rgba(0,0,0,.85))}
+ html.ns.pg-main[data-ns="D"] #swiper-container2 .nh-no{display:flex;align-items:baseline;gap:6px;font-family:"Barlow Condensed","Inter",sans-serif;font-size:16px;color:rgba(255,255,255,.55);margin-bottom:6px}
+ html.ns.pg-main[data-ns="D"] #swiper-container2 .nh-no b{font-size:64px;font-weight:600;line-height:.9;color:#fff}
+ html.ns.pg-main[data-ns="D"] #swiper-container2 .nh-eye{display:none}
+ html.ns.pg-main[data-ns="D"] #swiper-container2 .nh-h{font-family:"Barlow Condensed","Inter",sans-serif;text-transform:uppercase;font-size:32px;letter-spacing:.01em}
+ html.ns.pg-main[data-ns="D"] #swiper-container2 .nh-btn{background:#fff;color:#111;padding:12px 16px;letter-spacing:.16em}
+ html.ns.pg-main[data-ns="D"] #swiper-container2 .nh-btn i{width:16px}
+}

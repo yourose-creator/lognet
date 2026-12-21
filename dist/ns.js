@@ -262,7 +262,7 @@
       if (a.querySelector('.nh-cap')) return;
       var cap = document.createElement('div');
       cap.className = 'nh-cap';
-      cap.innerHTML = '<span class="nh-eye">ALPINESTARS</span><span class="nh-h">' + (HERO_T[k] || '') + '</span><span class="nh-btn">SHOP NOW<i></i></span>';
+      cap.innerHTML = '<span class="nh-no"><b>0' + n + '</b> / 07</span><span class="nh-eye">ALPINESTARS</span><span class="nh-h">' + (HERO_T[k] || '') + '</span><span class="nh-btn">SHOP NOW<i></i></span>';
       a.appendChild(cap); a.classList.add('nh-has-cap');
     });
   }
