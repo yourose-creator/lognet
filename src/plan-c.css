@@ -251,3 +251,12 @@ html.ns.v-b.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1:nth-child(3
 }
 /* 12/21 BEST: 정사각 칸에서 머리가 잘리지 않게 사진 위쪽 기준 */
 html.ns.v-b.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .image img{object-position:50% 0%!important}
+/* 12/21 Editor's Choice (PC): 화살표 없이 4개를 한 번에 — 모바일은 옆으로 넘기기 유지 */
+@media (min-width:992px){
+ html.ns.v-b.ns.pg-main body .main_banner_cont_type_3:first-child{padding:0 48px!important}
+ html.ns.v-b.ns.pg-main body .main_banner_cont_type_3:first-child .categoryProduct{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;overflow:visible!important;padding:0!important;cursor:default;scroll-snap-type:none}
+ html.ns.v-b.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1{flex:none!important}
+ html.ns.v-b.ns.pg-main body .ns-ec-intro .ns-strip-nav{display:none!important}
+ html.ns.v-b.ns.pg-main body .ns-ec-intro{padding-bottom:64px}
+ html.ns.v-b.ns.pg-main body .main_banner_cont_type_3.ns-ec{grid-template-columns:260px minmax(0,1fr)}
+}
