@@ -377,7 +377,17 @@
   var tries = 0;
   /* 시안 A·B·D: Season Pick 제목 아래 설명 한 줄 */
   function ecSub() {
-    if (!/^[ABD]$/.test(skin()) || !H.classList.contains('pg-main')) return true;
+    if (!/^[ABCD]$/.test(skin()) || !H.classList.contains('pg-main')) return true;
+    /* BEST → Most Wanted + 설명 한 줄 (A~D 공통) */
+    var bh = document.querySelector('.main_banner_cont_type_3:nth-child(2):not(:has(iframe))>h3');
+    if (!bh) return false;
+    if (!bh.getAttribute('data-ns-t')) {
+      bh.setAttribute('data-ns-t', '1');
+      var st = bh.querySelector('strong') || bh; st.textContent = 'Most Wanted';
+      var bp = document.createElement('div'); bp.className = 'ns-ec-sub ns-best-sub'; bp.textContent = '지금 라이더들이 가장 많이 찾는 제품';
+      bh.parentNode.insertBefore(bp, bh.nextSibling);
+    }
+    if (skin() === 'C') return true;
     var h = document.querySelector('.main_banner_cont_type_3:first-child>h3');
     if (!h) return false;
     if (!h.nextElementSibling || !h.nextElementSibling.classList.contains('ns-ec-sub')) {

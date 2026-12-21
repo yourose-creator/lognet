@@ -874,3 +874,6 @@ html.ns.pg-main[data-ns="D"] body .ns-ec-sub{color:rgba(255,255,255,.6);margin:4
  html.ns.pg-main[data-ns="A"] body .ns-ec-sub{margin:-16px 16px 20px}
  html.ns.pg-main[data-ns="D"] body .ns-ec-sub{margin:2px 16px 16px 0}
 }
+/* 12/21: Most Wanted 설명 (C는 검정 바탕) */
+html.ns.pg-main[data-ns="C"] body .ns-best-sub{color:rgba(255,255,255,.6);margin:-8px 0 24px}
+@media (max-width:991px){html.ns.pg-main[data-ns="C"] body .ns-best-sub{margin:-6px 0 16px}}
