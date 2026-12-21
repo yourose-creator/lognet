@@ -77,7 +77,7 @@ mobile_hero='''
  html.ns.ns.pg-main.ns-top body .navbar .navbar-toggle .icon-bar{background-color:#fff!important}
 }
 '''
-hero_css='\n'+open('src/hero.css',encoding='utf-8').read()
+hero_css='\n'+open('src/hero.css',encoding='utf-8').read()+'\n'+open('src/pdp.css',encoding='utf-8').read()
 quick_css='\n'+open('src/quick.css',encoding='utf-8').read()
 plans={'A':('e','NS 스킨 + 비대칭 배치'),'B':('a','Gallery White'),'C':('b','Paddock Night'),'D':('d','Editorial')}
 srcfile={'e':'src/plan-a.css','a':'src/plan-b.css','b':'src/plan-c.css','d':'src/plan-d.css'}

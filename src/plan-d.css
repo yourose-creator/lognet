@@ -287,34 +287,7 @@ html.ns.v-d.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:nth-child(3) img{
 /* 12/21 Find Your Size 새 사진 위치 */
 html.ns.v-d.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:first-child img{object-position:50% 45%!important}
 
-/* ===== 12/21 상세(주문) 화면: 볼드 브랜드 ===== */
-@media (min-width:992px){
- html.ns.v-d.ns.ns.pg-detail body #product-detail-form .row.transitionfx{display:flex;align-items:flex-start}
- html.ns.v-d.ns.ns.pg-detail body #product-detail-form .row.transitionfx>div:first-child{flex:0 0 56%!important;max-width:none!important;width:auto!important}
- html.ns.v-d.ns.ns.pg-detail body #product-detail-form #navigation_right_cont{flex:0 0 44%!important;max-width:none!important;width:auto!important;padding-left:48px!important;position:sticky;top:110px}
- html.ns.v-d.ns.ns.pg-detail body #product-detail-form #itemCarousel,html.ns.v-d.ns.ns.pg-detail body #product-detail-form #thumbCarousel{width:100%!important;float:none!important}
- html.ns.v-d.ns.ns.pg-detail body #product-detail-form #itemCarousel img{width:100%!important;height:auto!important}
-}
-html.ns.v-d.ns.ns.pg-detail body #product-detail-form .post_border_cont_dv{display:none!important}
-html.ns.v-d.ns.ns.pg-detail body #product-detail-form #product-title{height:auto!important}
-html.ns.v-d.ns.ns.pg-detail body #product-detail-form #product-title{font-size:34px!important;font-weight:800!important;letter-spacing:-.02em!important;line-height:1.1!important;text-transform:uppercase}
-html.ns.v-d.ns.ns.pg-detail body #product-detail-form #product-title:before{content:"ALPINESTARS";display:block;font-size:12px;font-weight:700;letter-spacing:.24em;color:#e10b25;margin-bottom:12px}
-html.ns.v-d.ns.ns.pg-detail body #product-detail-form .product-price,html.ns.v-d.ns.ns.pg-detail body #product-detail-form .product-price *{font-size:28px!important;font-weight:800!important}
-html.ns.v-d.ns.ns.pg-detail body #product-detail-form .recommended{border-top:3px solid #e10b25;margin-top:18px}
-html.ns.v-d.ns.ns.pg-detail body #product-detail-form .productFilter select{height:54px!important;border:1px solid #d9d9d9!important;border-radius:0!important;font-weight:600}
-html.ns.v-d.ns.ns.pg-detail body #product-detail-form #btn_go_checkout{height:60px!important;background:#e10b25!important;color:#fff!important;border:0!important;border-radius:0!important;font-weight:800!important;letter-spacing:.16em}
-html.ns.v-d.ns.ns.pg-detail body #product-detail-form #btn_add_cart,html.ns.v-d.ns.ns.pg-detail body #product-detail-form #btn_add_wishlist,html.ns.v-d.ns.ns.pg-detail body #product-detail-form #btn_add_restock{height:52px!important;border:1px solid #d9d9d9!important;border-radius:0!important;background:#fff!important;font-weight:700!important}
-html.ns.v-d.ns.ns.pg-detail body #product-detail-form #thumbCarousel .slick-current img{outline:none!important}
-@media (max-width:991px){
- html.ns.v-d.ns.ns.pg-detail body #product-detail-form #product-title{font-size:24px!important}
- html.ns.v-d.ns.ns.pg-detail body #product-detail-form .product-price,html.ns.v-d.ns.ns.pg-detail body #product-detail-form .product-price *{font-size:22px!important}
-}
 
-/* 12/21 상세: 제목·가격을 메인과 같은 Barlow Condensed로 */
-html.ns.v-d.ns.ns.pg-detail body #product-detail-form #product-title{font-family:"Barlow Condensed","Inter","Noto Sans KR",sans-serif!important;font-size:46px!important;font-weight:600!important;letter-spacing:.005em!important;line-height:1!important}
-html.ns.v-d.ns.ns.pg-detail body #product-detail-form #product-title:before{font-family:"Inter",sans-serif}
-html.ns.v-d.ns.ns.pg-detail body #product-detail-form .product-price,html.ns.v-d.ns.ns.pg-detail body #product-detail-form .product-price *{font-family:"Barlow Condensed","Inter",sans-serif!important;font-size:32px!important;font-weight:600!important}
-@media (max-width:991px){ html.ns.v-d.ns.ns.pg-detail body #product-detail-form #product-title{font-size:32px!important} }
 /* 12/21 Season Pick (PC): 끌어서 넘길 수 있게 손 모양 커서 */
 @media (min-width:992px){
  html.ns.v-d.ns.pg-main body .main_banner_cont_type_3:first-child .categoryProduct{cursor:grab}

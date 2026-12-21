@@ -257,30 +257,6 @@ html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_typ
 /* 12/21 Find Your Size 새 사진 위치 */
 html.ns.v-a.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1:nth-child(1)>a:not(.ns-st-txt) img{object-position:50% 50%!important}
 
-/* ===== 12/21 상세(주문) 화면: 카드 패널 ===== */
-@media (min-width:992px){
- html.ns.v-a.ns.ns.pg-detail body #product-detail-form .row.transitionfx{display:flex;align-items:flex-start}
- html.ns.v-a.ns.ns.pg-detail body #product-detail-form .row.transitionfx>div:first-child{flex:0 0 56%!important;max-width:none!important;width:auto!important}
- html.ns.v-a.ns.ns.pg-detail body #product-detail-form #navigation_right_cont{flex:0 0 44%!important;max-width:none!important;width:auto!important;padding-left:48px!important;position:sticky;top:110px}
- html.ns.v-a.ns.ns.pg-detail body #product-detail-form #itemCarousel,html.ns.v-a.ns.ns.pg-detail body #product-detail-form #thumbCarousel{width:100%!important;float:none!important}
- html.ns.v-a.ns.ns.pg-detail body #product-detail-form #itemCarousel img{width:100%!important;height:auto!important}
-}
-html.ns.v-a.ns.ns.pg-detail body #product-detail-form .post_border_cont_dv{display:none!important}
-html.ns.v-a.ns.ns.pg-detail body #product-detail-form #product-title{height:auto!important}
-html.ns.v-a.ns.ns.pg-detail body #product-detail-form .product_view_txt{border:1px solid #e6e6e6;border-radius:16px;padding:32px!important;box-shadow:0 12px 40px rgba(0,0,0,.06);background:#fff}
-html.ns.v-a.ns.ns.pg-detail body #product-detail-form #product-title{font-size:26px!important;font-weight:600!important;line-height:1.3!important}
-html.ns.v-a.ns.ns.pg-detail body #product-detail-form .control-label{color:#999!important}
-html.ns.v-a.ns.ns.pg-detail body #product-detail-form .product-price,html.ns.v-a.ns.ns.pg-detail body #product-detail-form .product-price *{font-size:26px!important;font-weight:700!important}
-html.ns.v-a.ns.ns.pg-detail body #product-detail-form .recommended{border-top:1px solid #eee;border-bottom:1px solid #eee;margin:14px 0}
-html.ns.v-a.ns.ns.pg-detail body #product-detail-form .productFilter select{height:50px!important;border:1px solid #d9d9d9!important;border-radius:8px!important}
-html.ns.v-a.ns.ns.pg-detail body #product-detail-form #btn_go_checkout{height:56px!important;background:#111!important;color:#fff!important;border:0!important;border-radius:8px!important}
-html.ns.v-a.ns.ns.pg-detail body #product-detail-form #btn_add_cart,html.ns.v-a.ns.ns.pg-detail body #product-detail-form #btn_add_wishlist,html.ns.v-a.ns.ns.pg-detail body #product-detail-form #btn_add_restock{height:52px!important;border:1px solid #d9d9d9!important;border-radius:8px!important;background:#fff!important}
-html.ns.v-a.ns.ns.pg-detail body #product-detail-form .addto.row .col-lg-12{width:100%!important;float:none!important;padding:0!important;margin:0!important}
-html.ns.v-a.ns.ns.pg-detail body #product-detail-form #naver_pay_button_area{margin:8px 0 0 auto!important;max-width:100%}
-@media (max-width:991px){
- html.ns.v-a.ns.ns.pg-detail body #product-detail-form .product_view_txt{padding:20px 16px!important;border-radius:12px;box-shadow:none}
- html.ns.v-a.ns.ns.pg-detail body #product-detail-form #product-title{font-size:21px!important}
-}
 
 /* ===== 12/21 Season Pick: 큰 사진+목록 → 엇갈린 4칸 갤러리 (Most Wanted와 다른 구성) ===== */
 html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:first-child .categoryProduct{grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-template-rows:none!important;column-gap:24px!important;row-gap:0!important;align-items:start!important}
@@ -300,6 +276,3 @@ html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_typ
  html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1 .product>.item_hover_option_bt:not(.image),html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:first-child html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1 .product>.item_hover_option_bt:not(.image){display:block!important;padding:12px 0 0!important}
  html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1 .description h5 a,html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:first-child .description h5 a{font-size:13.5px!important}
 }
-/* ===== 12/21 상세 카드 패널: 모서리를 메인 배너 카드(6px)에 맞춤 ===== */
-html.ns.v-a.ns.ns.pg-detail body #product-detail-form .product_view_txt{border-radius:6px!important}
-html.ns.v-a.ns.ns.pg-detail body #product-detail-form .productFilter select,html.ns.v-a.ns.ns.pg-detail body #product-detail-form #btn_go_checkout,html.ns.v-a.ns.ns.pg-detail body #product-detail-form #btn_add_cart,html.ns.v-a.ns.ns.pg-detail body #product-detail-form #btn_add_wishlist,html.ns.v-a.ns.ns.pg-detail body #product-detail-form #btn_add_restock{border-radius:4px!important}

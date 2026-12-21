@@ -423,6 +423,21 @@
     return true;
   }
 
-  function run() { var a = stripD(), b = storiesC(), c = quick(), d = hero(), e = ecSub(), f = nameSplit(); if (!(a && b && c && d && e && f) && ++tries < 40) setTimeout(run, 250); }
+  function pdpTitle() {
+    if (!H.classList.contains('pg-detail')) return true;
+    var h = document.getElementById('product-title');
+    if (!h) return false;
+    if (h.getAttribute('data-ns-n')) return true;
+    var t = h.textContent.replace(/\s+/g, ' ').trim(), i = t.lastIndexOf(' - ');
+    h.setAttribute('data-ns-n', '1');
+    if (i < 1) return true;
+    h.innerHTML = '';
+    h.appendChild(document.createTextNode(t.slice(0, i)));
+    var c = document.createElement('span'); c.className = 'ns-pc'; c.textContent = t.slice(i + 3);
+    h.appendChild(c);
+    return true;
+  }
+
+  function run() { var a = stripD(), b = storiesC(), c = quick(), d = hero(), e = ecSub(), f = nameSplit(), g = pdpTitle(); if (!(a && b && c && d && e && f && g) && ++tries < 40) setTimeout(run, 250); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
