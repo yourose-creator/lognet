@@ -235,3 +235,8 @@ html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3:nth-child(2):not(:
 html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:not(:first-child) .product>.item_hover_option_bt:not(.image):after{color:#fff!important}
 html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .product:before{color:#fff!important}
 html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product:before{background:#000!important;color:#fff!important}
+/* 모바일 Stories 카드 높이가 0이 되던 문제 */
+@media (max-width:991px){
+ html.ns.v-a.ns.pg-main body .main_banner_cont_type_1.ns-st>div{height:auto!important;align-items:flex-start}
+ html.ns.v-a.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1{height:auto!important;width:78%!important;aspect-ratio:3/4}
+}
