@@ -482,7 +482,8 @@ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe
 html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product{position:relative}
 html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image){position:absolute;left:0;right:0;top:100%}
 html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .product{height:100%!important;grid-template-columns:56px auto minmax(0,1fr);padding:16px 0;box-sizing:border-box}
-html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .image{height:100%;width:auto;aspect-ratio:4/5}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .image{height:100%;width:auto;aspect-ratio:4/5;position:relative}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .image a{position:absolute;inset:0}
 @media (max-width:991px){
  html.ns.ns.ns.pg-main body .main_banner_cont_type_3>h3,html.ns.ns.ns.pg-main body .main_banner_cont_type_1>h3,html.ns.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:24px!important}
  html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct{grid-template-rows:none;padding-bottom:0!important}
