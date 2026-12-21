@@ -375,6 +375,18 @@
   }
 
   var tries = 0;
-  function run() { var a = stripD(), b = storiesC(), c = quick(), d = hero(); if (!(a && b && c && d) && ++tries < 40) setTimeout(run, 250); }
+  /* 시안 A·B·D: Season Pick 제목 아래 설명 한 줄 */
+  function ecSub() {
+    if (!/^[ABD]$/.test(skin()) || !H.classList.contains('pg-main')) return true;
+    var h = document.querySelector('.main_banner_cont_type_3:first-child>h3');
+    if (!h) return false;
+    if (!h.nextElementSibling || !h.nextElementSibling.classList.contains('ns-ec-sub')) {
+      var p = document.createElement('div'); p.className = 'ns-ec-sub'; p.textContent = '알파인스타즈가 추천하는 이번 시즌 제품';
+      h.parentNode.insertBefore(p, h.nextSibling);
+    }
+    return true;
+  }
+
+  function run() { var a = stripD(), b = storiesC(), c = quick(), d = hero(), e = ecSub(); if (!(a && b && c && d && e) && ++tries < 40) setTimeout(run, 250); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
