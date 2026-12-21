@@ -329,3 +329,7 @@ html.ns.v-b.ns.ns.pg-detail body #product-detail-form #naver_pay_button_area{mar
  html.ns.v-b.ns.ns.pg-detail body #product-detail-form #product-title{font-size:21px!important}
 }
 
+/* 12/21 Most Wanted 1위: 마우스 올리면 SHOP NOW 버튼 빨강 */
+html.ns.v-b.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product{cursor:pointer}
+html.ns.v-b.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image):after{transition:background .25s,color .25s}
+html.ns.v-b.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child:hover .product>.item_hover_option_bt:not(.image):after{background:#e10b25!important;color:#fff!important}

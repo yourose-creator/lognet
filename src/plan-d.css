@@ -310,3 +310,13 @@ html.ns.v-d.ns.ns.pg-detail body #product-detail-form #thumbCarousel .slick-curr
  html.ns.v-d.ns.ns.pg-detail body #product-detail-form .product-price,html.ns.v-d.ns.ns.pg-detail body #product-detail-form .product-price *{font-size:22px!important}
 }
 
+/* 12/21 상세: 제목·가격을 메인과 같은 Barlow Condensed로 */
+html.ns.v-d.ns.ns.pg-detail body #product-detail-form #product-title{font-family:"Barlow Condensed","Inter","Noto Sans KR",sans-serif!important;font-size:46px!important;font-weight:600!important;letter-spacing:.005em!important;line-height:1!important}
+html.ns.v-d.ns.ns.pg-detail body #product-detail-form #product-title:before{font-family:"Inter",sans-serif}
+html.ns.v-d.ns.ns.pg-detail body #product-detail-form .product-price,html.ns.v-d.ns.ns.pg-detail body #product-detail-form .product-price *{font-family:"Barlow Condensed","Inter",sans-serif!important;font-size:32px!important;font-weight:600!important}
+@media (max-width:991px){ html.ns.v-d.ns.ns.pg-detail body #product-detail-form #product-title{font-size:32px!important} }
+/* 12/21 Season Pick (PC): 끌어서 넘길 수 있게 손 모양 커서 */
+@media (min-width:992px){
+ html.ns.v-d.ns.pg-main body .main_banner_cont_type_3:first-child .categoryProduct{cursor:grab}
+ html.ns.v-d.ns.pg-main body .main_banner_cont_type_3:first-child .categoryProduct.ns-drag{cursor:grabbing}
+}
