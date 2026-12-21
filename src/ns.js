@@ -399,6 +399,24 @@
     return true;
   }
 
-  function run() { var a = stripD(), b = storiesC(), c = quick(), d = hero(), e = ecSub(); if (!(a && b && c && d && e) && ++tries < 40) setTimeout(run, 250); }
+  /* 상품명: "이름 - 컬러" → 이름 / 줄바꿈 - 컬러 (메인, 모든 시안) */
+  function nameSplit() {
+    if (!/^[ABCD]$/.test(skin()) || !H.classList.contains('pg-main')) return true;
+    var as = document.querySelectorAll('.main_items_type1 .description h5 a');
+    if (!as.length) return false;
+    [].forEach.call(as, function (a) {
+      if (a.getAttribute('data-ns-n')) return;
+      var t = a.textContent.replace(/\s+/g, ' ').trim(), i = t.lastIndexOf(' - ');
+      a.setAttribute('data-ns-n', '1');
+      if (i < 1) return;
+      a.innerHTML = '';
+      a.appendChild(document.createTextNode(t.slice(0, i)));
+      var c = document.createElement('span'); c.className = 'ns-color'; c.textContent = '- ' + t.slice(i + 3);
+      a.appendChild(c);
+    });
+    return true;
+  }
+
+  function run() { var a = stripD(), b = storiesC(), c = quick(), d = hero(), e = ecSub(), f = nameSplit(); if (!(a && b && c && d && e && f) && ++tries < 40) setTimeout(run, 250); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();

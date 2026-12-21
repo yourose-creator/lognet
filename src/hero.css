@@ -193,3 +193,5 @@ html.ns.pg-main[data-ns="C"] body .ns-best-sub{color:rgba(255,255,255,.6);margin
 @media (max-width:991px){html.ns.pg-main[data-ns="C"] body .ns-best-sub{margin:-6px 0 16px}}
 html.ns.pg-main[data-ns="A"] body .ns-best-sub{margin:6px 0 28px}
 @media (max-width:991px){html.ns.pg-main[data-ns="A"] body .ns-best-sub{margin:4px 0 16px}}
+/* 12/21: 상품명 아래 줄에 컬러 */
+html.ns.pg-main body .main_items_type1 .description h5 a .ns-color{display:block;opacity:.6;font-weight:400;margin-top:2px}

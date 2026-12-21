@@ -949,6 +949,8 @@ html.ns.pg-main[data-ns="C"] body .ns-best-sub{color:rgba(255,255,255,.6);margin
 @media (max-width:991px){html.ns.pg-main[data-ns="C"] body .ns-best-sub{margin:-6px 0 16px}}
 html.ns.pg-main[data-ns="A"] body .ns-best-sub{margin:6px 0 28px}
 @media (max-width:991px){html.ns.pg-main[data-ns="A"] body .ns-best-sub{margin:4px 0 16px}}
+/* 12/21: 상품명 아래 줄에 컬러 */
+html.ns.pg-main body .main_items_type1 .description h5 a .ns-color{display:block;opacity:.6;font-weight:400;margin-top:2px}
 
 /* ===== 이 시안의 NEW·BEST 라벨: 17번 (흰 칩 + 왼쪽 빨간 블록) ===== */
 html.ns.ns.ns body .main_items_type1 .new-product,
