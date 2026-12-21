@@ -278,19 +278,31 @@
     }
     box.appendChild(ui);
 
-    /* 1번 배너: 글자 없는 새 사진 + 코드로 넣은 제목·SHOP NOW */
-    var first = [].filter.call(sw.slides, function (x) { return +x.getAttribute('data-swiper-slide-index') === 0; })[0];
-    if (first) {
-      var fi = first.querySelector('img'), fa = first.querySelector('a');
-      if (fi) { fi.removeAttribute('srcset'); fi.src = DIR + 'img/hero_01.jpg'; fi.alt = 'Winter Gear Collection'; }
-      if (fa && sk !== 'D') {
+    /* 1~7번 배너: 글자 없는 새 사진(img/hero_01~07.jpg) + 코드로 넣은 제목·SHOP NOW
+       (반복 재생용 복제 슬라이드까지 같은 사진으로 바꿈) */
+    var HERO_IMG = [
+      ['hero_01.jpg', 'WINTER GEAR COLLECTION'],
+      ['hero_02.jpg', 'MC27'],
+      ['hero_03.jpg', 'MX27'],
+      ['hero_04.jpg', 'FW26 Sportswear'],
+      ['hero_05.jpg', 'SR-10 Helmet'],
+      ['hero_06.jpg', 'Tech-Air'],
+      ['hero_07.jpg', 'Re-stock']
+    ];
+    [].forEach.call(sw.slides, function (s) {
+      var idx = +s.getAttribute('data-swiper-slide-index'), hi = HERO_IMG[idx];
+      if (!hi || s.getAttribute('data-ns-img')) return;
+      s.setAttribute('data-ns-img', '1');
+      var si = s.querySelector('img'), sa = s.querySelector('a');
+      if (si) { si.removeAttribute('srcset'); si.src = DIR + 'img/' + hi[0]; si.alt = hi[1]; }
+      if (sa && sk !== 'D') {
         var cap = document.createElement('div');
         cap.className = 'nh-cap';
-        cap.innerHTML = '<span class="nh-eye">ALPINESTARS</span><span class="nh-h">' + (heroTitle(fa.getAttribute('href')) || 'WINTER GEAR COLLECTION') + '</span><span class="nh-btn">SHOP NOW<i></i></span>';
-        fa.appendChild(cap);
-        fa.classList.add('nh-has-cap');
+        cap.innerHTML = '<span class="nh-eye">ALPINESTARS</span><span class="nh-h">' + (heroTitle(sa.getAttribute('href')) || hi[1]) + '</span><span class="nh-btn">SHOP NOW<i></i></span>';
+        sa.appendChild(cap);
+        sa.classList.add('nh-has-cap');
       }
-    }
+    });
     if (sk === 'B' || sk === 'D') { sw.update(); if (sk === 'B' && sw.params.loop && sw.loopFix) try { sw.loopFix(); } catch (e) {} }
     var go = function (i) { sw.slideToLoop(i); };
     var pv = ui.querySelector('.nh-prev'), nx = ui.querySelector('.nh-next');
