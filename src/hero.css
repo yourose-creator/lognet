@@ -126,7 +126,7 @@ html[data-ns].ns.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="b
  html.ns.pg-main #swiper-container2 .swiper-slide>a.nh-has-cap{position:relative;display:block}
  html.ns.pg-main #swiper-container2 .nh-has-cap:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(transparent 45%,rgba(0,0,0,.6))}
  html.ns.pg-main #swiper-container2 .swiper-slide img{object-fit:cover}
- html.ns.pg-main #swiper-container2 .nh-cap{position:absolute;z-index:2;left:20px;right:20px;bottom:44px;color:#fff;display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+ html.ns.pg-main #swiper-container2 .nh-cap{position:absolute;z-index:2;left:20px;right:20px;bottom:60px;color:#fff;display:flex;flex-direction:column;align-items:flex-start;text-align:left}
  html.ns.pg-main #swiper-container2 .nh-eye{font-size:10px;font-weight:600;letter-spacing:.22em;opacity:.85}
  html.ns.pg-main #swiper-container2 .nh-h{font-size:28px;font-weight:600;letter-spacing:-.01em;line-height:1.05;margin-top:8px}
  html.ns.pg-main #swiper-container2 .nh-btn{display:inline-flex;align-items:center;gap:10px;margin-top:16px;font-size:11px;font-weight:600;letter-spacing:.2em}
