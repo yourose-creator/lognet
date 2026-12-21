@@ -238,5 +238,5 @@ html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3:nth-child(2):not(:
 /* 모바일 Stories 카드 높이가 0이 되던 문제 */
 @media (max-width:991px){
  html.ns.v-a.ns.pg-main body .main_banner_cont_type_1.ns-st>div{height:auto!important;align-items:flex-start}
- html.ns.v-a.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1{height:auto!important;width:78%!important;aspect-ratio:3/4}
+ html.ns.v-a.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1{height:auto!important;width:100%!important;flex:none!important;aspect-ratio:16/11}
 }
