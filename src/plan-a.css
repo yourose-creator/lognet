@@ -182,3 +182,38 @@ html.ns.v-e.pg-main body .main_banner_cont_type_1>h3 strong,
 html.ns.v-e.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3 strong{font-weight:500!important}
 html.ns.v-e.pg-main body .main_banner_cont_type_3>h3 *,html.ns.v-e.pg-main body .main_banner_cont_type_1>h3 *,html.ns.v-e.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3 *,
 html.ns.v-e.pg-main body .main_banner_cont_type_3>h3:after,html.ns.v-e.pg-main body .main_banner_cont_type_1>h3:after{font-family:"Inter Tight","Inter","Noto Sans KR",sans-serif!important}
+
+/* ===== 12/21 수정 ===== */
+/* Editor's Choice: 글자 아래 그라데이션 더 진하게 */
+html.ns.v-e.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1 .product>.item_hover_option_bt:not(.image){background:linear-gradient(transparent,rgba(0,0,0,.45) 40%,rgba(0,0,0,.82))!important}
+/* BEST 순위 숫자: 13px → 20px (작게 유지하되 눈에 띄게) */
+html.ns.v-e.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description:before{font-size:20px!important;letter-spacing:.02em!important}
+/* 섹션 간격 줄임 */
+html.ns.v-e.ns.pg-main body .main_banner_cont_type_3,html.ns.v-e.ns.pg-main body .main_banner_cont_type_1{margin-bottom:88px!important}
+html.ns.v-e.ns.pg-main body .main_banner_cont_type_1{margin-bottom:56px!important}
+/* Stories: 새 사진 + 왼쪽 아래 글자, Explore → 글자 링크 */
+html.ns.v-e.ns.pg-main body .main_banner_cont_type_1.ns-st>div{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:0!important}
+html.ns.v-e.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1{position:relative;overflow:hidden;aspect-ratio:490/320;width:auto!important;max-width:none!important;float:none!important;margin:0!important;padding:0!important}
+html.ns.v-e.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1>p{display:none!important}
+html.ns.v-e.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1>a:not(.ns-st-txt){position:absolute;inset:0;display:block}
+html.ns.v-e.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1>a:not(.ns-st-txt) img{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover}
+html.ns.v-e.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1:nth-child(1) img{object-position:50% 30%}
+html.ns.v-e.ns.pg-main body .ns-st-txt{position:absolute;left:0;right:0;bottom:0;z-index:2;display:flex!important;flex-direction:column;align-items:flex-start;padding:80px 32px 28px;background:linear-gradient(transparent,rgba(0,0,0,.62));color:#fff!important;text-decoration:none!important;text-align:left!important}
+html.ns.v-e.ns.pg-main body .ns-st-txt *{text-align:left!important}
+html.ns.v-e.ns.pg-main body .ns-st-txt .n{display:none}
+html.ns.v-e.ns.pg-main body .ns-st-txt .t{font-size:22px;font-weight:600;letter-spacing:-.01em;color:#fff}
+html.ns.v-e.ns.pg-main body .ns-st-txt .d{font-size:13.5px;color:rgba(255,255,255,.8);margin-top:4px}
+html.ns.v-e.ns.pg-main body .ns-st-txt .e{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;margin-top:14px;color:#fff}
+html.ns.v-e.ns.pg-main body .ns-st-txt .e i{font-style:normal;display:inline-block;margin-left:4px;transition:transform .3s}
+html.ns.v-e.ns.pg-main body .ns-st-txt:hover .e i,html.ns.v-e.ns.pg-main body .cont_9_1:hover .ns-st-txt .e i{transform:translateX(4px)}
+@media (max-width:991px){
+ html.ns.v-e.ns.pg-main body .main_banner_cont_type_3,html.ns.v-e.ns.pg-main body .main_banner_cont_type_1{margin-bottom:64px!important}
+ html.ns.v-e.ns.pg-main body .main_banner_cont_type_1{margin-bottom:40px!important}
+ html.ns.v-e.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1 .description:before{font-size:15px!important}
+ html.ns.v-e.ns.pg-main body .main_banner_cont_type_1.ns-st>div{grid-template-columns:minmax(0,1fr);gap:2px!important}
+ html.ns.v-e.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1{aspect-ratio:16/10}
+ html.ns.v-e.ns.pg-main body .ns-st-txt{padding:50px 18px 18px}
+ html.ns.v-e.ns.pg-main body .ns-st-txt .t{font-size:18px}
+ html.ns.v-e.ns.pg-main body .ns-st-txt .d{font-size:12.5px}
+ html.ns.v-e.ns.pg-main body .ns-st-txt .e{font-size:11px;margin-top:10px}
+}

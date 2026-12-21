@@ -102,3 +102,9 @@ html[data-ns="B"] .nsq-d-btn:hover{background:#111;color:#fff;border-color:#111}
 .nsq-cap:hover{border-color:rgba(255,255,255,.45)}
 .nsq-c .nsq-c-card{bottom:84px}
 .nsq-c.open .nsq-cap{border-color:#fff}
+
+/* 12/21: B 세로 MENU 탭이 내용을 가려서 → 오른쪽 아래 흰 원형 버튼 */
+html[data-ns="B"] body .nsq-d-btn{top:auto;bottom:20px;right:20px;transform:none;width:46px;height:46px;border-radius:50%;border:1px solid #ddd;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+html[data-ns="B"] body .nsq-d-btn:after{content:none}
+html[data-ns="B"] body .nsq-d-btn svg{display:block;width:18px;height:18px}
+html[data-ns="B"] body .nsq-top{right:76px;bottom:23px}

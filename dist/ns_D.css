@@ -526,6 +526,34 @@ html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) 
  html.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:nth-child(2){border-top-color:#262626!important}
 }
 
+/* ===== 12/21 수정 ===== */
+/* Editor's Choice ↔ BEST 간격 맞춤 (띠 아래 스크롤 막대 여백만큼 줄임) */
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:first-child{margin-bottom:96px!important}
+/* Stories: 모자이크 (큰 타일 1 + 작은 타일 2) + 새 사진·글자 */
+html.ns.ns.ns.pg-main body .main_banner_cont_type_1>div{grid-template-columns:2fr 1fr!important;grid-template-rows:1fr 1fr!important;gap:12px!important}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:first-child{grid-row:1 / 3!important;grid-column:auto!important;aspect-ratio:auto!important}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:not(:first-child){grid-row:auto!important;aspect-ratio:490/320!important}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:first-child img{object-position:50% 30%}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1 a.ns-st-txt{position:absolute!important;inset:auto 0 0 0!important;height:auto!important;z-index:2;display:flex!important;flex-direction:column;align-items:flex-start;padding:70px 28px 24px;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff!important;text-decoration:none!important;overflow:visible}
+html.ns.ns.ns.pg-main body .ns-st-txt,html.ns.ns.ns.pg-main body .ns-st-txt *{text-align:left!important}
+html.ns.ns.ns.pg-main body .ns-st-txt .n{font-family:"Barlow Condensed","Inter",sans-serif;font-size:14px;letter-spacing:.12em;color:rgba(255,255,255,.7)}
+html.ns.ns.ns.pg-main body .ns-st-txt .t{font-family:"Barlow Condensed","Inter",sans-serif;font-size:26px;font-weight:600;letter-spacing:.01em;text-transform:uppercase;color:#fff;line-height:1.05;margin-top:4px}
+html.ns.ns.ns.pg-main body .cont_9_1:first-child .ns-st-txt .t{font-size:44px}
+html.ns.ns.ns.pg-main body .ns-st-txt .d{font-size:13px;color:rgba(255,255,255,.75);margin-top:6px}
+html.ns.ns.ns.pg-main body .ns-st-txt .e{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;margin-top:14px;color:#fff}
+html.ns.ns.ns.pg-main body .ns-st-txt .e i{font-style:normal;display:inline-block;margin-left:4px;transition:transform .3s}
+html.ns.ns.ns.pg-main body .cont_9_1:hover .ns-st-txt .e i{transform:translateX(4px)}
+@media (max-width:991px){
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_1>div{grid-template-columns:1fr 1fr!important;grid-template-rows:auto!important;gap:8px!important}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:first-child{grid-row:auto!important;grid-column:1 / 3!important;aspect-ratio:16/11!important}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:not(:first-child){aspect-ratio:1/1!important}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1 a.ns-st-txt{padding:40px 12px 12px}
+ html.ns.ns.ns.pg-main body .ns-st-txt .t{font-size:17px}
+ html.ns.ns.ns.pg-main body .cont_9_1:first-child .ns-st-txt .t{font-size:28px}
+ html.ns.ns.ns.pg-main body .cont_9_1:not(:first-child) .ns-st-txt .d,html.ns.ns.ns.pg-main body .cont_9_1:not(:first-child) .ns-st-txt .e{display:none}
+ html.ns.ns.ns.pg-main body .ns-st-txt .e{font-size:11px;margin-top:8px}
+}
+
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3 strong{display:none}
@@ -689,6 +717,12 @@ html[data-ns="B"] .nsq-d-btn:hover{background:#111;color:#fff;border-color:#111}
 .nsq-c .nsq-c-card{bottom:84px}
 .nsq-c.open .nsq-cap{border-color:#fff}
 
+/* 12/21: B 세로 MENU 탭이 내용을 가려서 → 오른쪽 아래 흰 원형 버튼 */
+html[data-ns="B"] body .nsq-d-btn{top:auto;bottom:20px;right:20px;transform:none;width:46px;height:46px;border-radius:50%;border:1px solid #ddd;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+html[data-ns="B"] body .nsq-d-btn:after{content:none}
+html[data-ns="B"] body .nsq-d-btn svg{display:block;width:18px;height:18px}
+html[data-ns="B"] body .nsq-top{right:76px;bottom:23px}
+
 /* ==================== 메인 슬라이드 배너 (PC, ns.js) ====================
    A 진행 바 / B 카드형(다음 배너 살짝) / C 번호 탭 / D 분할형 — 모바일은 기존 슬라이더 유지 */
 @media (min-width:992px){
@@ -788,6 +822,29 @@ html[data-ns="B"] .nsq-d-btn:hover{background:#111;color:#fff;border-color:#111}
  .ns-hero-c .nh-btn i,.ns-hero-c .nh-has-cap:hover .nh-btn i{width:22px}
  .ns-hero-d .nh-shop span{display:inline-block;transition:transform .3s}
  .ns-hero-d .nh-shop:hover span{transform:translateX(4px)}
+}
+
+/* ==================== 12/21 수정 ==================== */
+/* 인스타그램 영역: 아주 연한 회색 띠 (C·D 검정 바탕은 살짝 밝은 검정) */
+html[data-ns].ns.pg-main body .main_banner_cont_type_3:has(iframe){background:#f4f4f2!important;box-shadow:0 0 0 100vmax #f4f4f2;clip-path:inset(0 -100vmax);padding-top:64px!important;padding-bottom:64px!important}
+html[data-ns="C"].ns.pg-main body .main_banner_cont_type_3:has(iframe),html[data-ns="D"].ns.pg-main body .main_banner_cont_type_3:has(iframe){background:#161616!important;box-shadow:0 0 0 100vmax #161616}
+html[data-ns].ns.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="background-color: black"]{background:transparent!important}
+@media (max-width:991px){
+ html[data-ns].ns.pg-main body .main_banner_cont_type_3:has(iframe){padding-top:40px!important;padding-bottom:40px!important}
+}
+@media (min-width:992px){
+ /* C: 배너 제목 가운데 → 왼쪽 아래 (얼굴 피함) */
+ .ns-hero-c .nh-has-cap:before{background:linear-gradient(90deg,rgba(0,0,0,.5),transparent 60%)}
+ .ns-hero-c .nh-cap{left:48px;right:auto;top:auto;bottom:150px;transform:none;align-items:flex-start;text-align:left}
+ .ns-hero-c .nh-h{font-size:56px;max-width:720px}
+ .ns-hero-c .nh-btn{align-self:flex-start}
+ /* C: 아래 탭 제목 잘림 없이 두 줄까지 */
+ .ns-hero-c .nh-tab b{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.3;font-size:12.5px}
+ /* D: 헤더를 검정으로 채우고 분할 패널은 헤더 아래에서 시작 */
+ html.ns.pg-main[data-ns="D"] body .navbar:not(.stuck),html.ns.pg-main[data-ns="D"] body .navbar:not(.stuck) .navbar-top,html.ns.pg-main[data-ns="D"] body .navbar:not(.stuck) .navbar-top + .container.text-center{background:#000!important}
+ html.ns.pg-main .ns-hero-d{padding-top:76px}
+ .ns-hero-d .ns-hero-ui{top:76px}
+ .ns-hero-d .nh-panel{padding:40px 48px 40px}
 }
 
 /* ===== 이 시안의 NEW·BEST 라벨: 17번 (흰 칩 + 왼쪽 빨간 블록) ===== */

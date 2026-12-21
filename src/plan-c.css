@@ -230,3 +230,13 @@ html.ns.v-b.pg-main body .ns-ec-intro .ns-sub{font-size:14px;color:rgba(255,255,
  html.ns.v-b.pg-main body .ns-ec-intro .ns-hd{font-size:28px}
  html.ns.v-b.pg-main body .ns-ec-intro .ns-sub{font-size:12.5px;margin-top:8px}
 }
+
+/* ===== 12/21 수정: Stories 지그재그 높이 2/3 ===== */
+html.ns.v-b.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1>a:not(.ns-st-txt){aspect-ratio:24/7}
+html.ns.v-b.ns.pg-main body .ns-st-txt{padding:24px 44px}
+html.ns.v-b.ns.pg-main body .ns-st-txt .t{font-size:26px;margin-top:6px}
+html.ns.v-b.ns.pg-main body .ns-st-txt .e{margin-top:14px}
+@media (max-width:991px){
+ html.ns.v-b.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1>a:not(.ns-st-txt){aspect-ratio:8/3}
+ html.ns.v-b.ns.pg-main body .ns-st-txt{padding:12px 16px 14px}
+}

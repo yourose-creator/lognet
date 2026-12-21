@@ -98,3 +98,26 @@
  .ns-hero-d .nh-shop span{display:inline-block;transition:transform .3s}
  .ns-hero-d .nh-shop:hover span{transform:translateX(4px)}
 }
+
+/* ==================== 12/21 수정 ==================== */
+/* 인스타그램 영역: 아주 연한 회색 띠 (C·D 검정 바탕은 살짝 밝은 검정) */
+html[data-ns].ns.pg-main body .main_banner_cont_type_3:has(iframe){background:#f4f4f2!important;box-shadow:0 0 0 100vmax #f4f4f2;clip-path:inset(0 -100vmax);padding-top:64px!important;padding-bottom:64px!important}
+html[data-ns="C"].ns.pg-main body .main_banner_cont_type_3:has(iframe),html[data-ns="D"].ns.pg-main body .main_banner_cont_type_3:has(iframe){background:#161616!important;box-shadow:0 0 0 100vmax #161616}
+html[data-ns].ns.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="background-color: black"]{background:transparent!important}
+@media (max-width:991px){
+ html[data-ns].ns.pg-main body .main_banner_cont_type_3:has(iframe){padding-top:40px!important;padding-bottom:40px!important}
+}
+@media (min-width:992px){
+ /* C: 배너 제목 가운데 → 왼쪽 아래 (얼굴 피함) */
+ .ns-hero-c .nh-has-cap:before{background:linear-gradient(90deg,rgba(0,0,0,.5),transparent 60%)}
+ .ns-hero-c .nh-cap{left:48px;right:auto;top:auto;bottom:150px;transform:none;align-items:flex-start;text-align:left}
+ .ns-hero-c .nh-h{font-size:56px;max-width:720px}
+ .ns-hero-c .nh-btn{align-self:flex-start}
+ /* C: 아래 탭 제목 잘림 없이 두 줄까지 */
+ .ns-hero-c .nh-tab b{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.3;font-size:12.5px}
+ /* D: 헤더를 검정으로 채우고 분할 패널은 헤더 아래에서 시작 */
+ html.ns.pg-main[data-ns="D"] body .navbar:not(.stuck),html.ns.pg-main[data-ns="D"] body .navbar:not(.stuck) .navbar-top,html.ns.pg-main[data-ns="D"] body .navbar:not(.stuck) .navbar-top + .container.text-center{background:#000!important}
+ html.ns.pg-main .ns-hero-d{padding-top:76px}
+ .ns-hero-d .ns-hero-ui{top:76px}
+ .ns-hero-d .nh-panel{padding:40px 48px 40px}
+}

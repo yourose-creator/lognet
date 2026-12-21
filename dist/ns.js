@@ -103,7 +103,7 @@
 
   /* 시안 B·C: Stories & Guides — 새 사진 + 설명 글 (B 세로 카드, C 지그재그) */
   function storiesC() {
-    if (!/^[BC]$/.test(skin()) || !H.classList.contains('pg-main')) return true;
+    if (!/^[ABCD]$/.test(skin()) || !H.classList.contains('pg-main')) return true;
     var sec = document.querySelector('.main_banner_cont_type_1');
     if (!sec) return false;
     var cards = sec.querySelectorAll('.cont_9_1');
@@ -124,7 +124,7 @@
       t.className = 'ns-st-txt';
       t.href = a.href;
       if (a.target) t.target = a.target;
-      t.innerHTML = '<span class="n">0' + (i + 1) + '</span><span class="t">' + D[i][1] + '</span><span class="d">' + D[i][2] + '</span><span class="e">' + (skin() === 'B' ? '자세히 보기' : 'EXPLORE \u2192') + '</span>';
+      t.innerHTML = '<span class="n">0' + (i + 1) + '</span><span class="t">' + D[i][1] + '</span><span class="d">' + D[i][2] + '</span><span class="e">' + (skin() === 'C' ? 'EXPLORE \u2192' : 'Explore <i>\u2192</i>') + '</span>';
       c.appendChild(t);
     }
     sec.classList.add('ns-st');
@@ -231,7 +231,7 @@
 
 
   /* 배너 제목: 연결된 페이지의 제목 (임시로 알려진 것은 미리 적어 두고, 모르는 것은 한 번 불러와 저장) */
-  var HERO_T = { 'c275': 'WINTER GEAR COLLECTION', 'c128': 'MC27', 'c91': 'MX27', 'c247': 'FW26 Sportswear', 'p281': '알파인스타즈 헬멧, SR-10헬멧', 'p295': 'Tech-Air Crash', 'c274': 'Re-stock' };
+  var HERO_T = { 'c275': 'WINTER GEAR COLLECTION', 'c128': 'MC27', 'c91': 'MX27', 'c247': 'FW26 Sportswear', 'p281': 'SR-10 HELMET', 'p295': 'Tech-Air Crash', 'c274': 'Re-stock' };
   function heroKey(href) { var m = /(category|page)\.php\?wc_id=(\d+)/.exec(href || ''); return m ? (m[1] === 'page' ? 'p' : 'c') + m[2] : href; }
   function heroTitle(href, cb) {
     var k = heroKey(href);

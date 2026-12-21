@@ -195,3 +195,20 @@ html.ns.v-a.pg-main body .ns-st-txt .e{font-size:12.5px;margin-top:16px;color:#f
  html.ns.v-a.pg-main body .ns-st-txt .t{font-size:18px}
  html.ns.v-a.pg-main body .ns-st-txt .d{font-size:12.5px}
 }
+
+/* ===== 12/21 수정 ===== */
+/* 섹션 제목 크게 */
+html.ns.v-a.ns.pg-main body .main_banner_cont_type_3>h3,html.ns.v-a.ns.pg-main body .main_banner_cont_type_1>h3,html.ns.v-a.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:34px!important;letter-spacing:-.02em!important}
+/* 링크 글자 영문으로 통일 */
+html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:not(:first-child) .product>.item_hover_option_bt:not(.image):after{content:"Shop now"}
+html.ns.v-a.ns.pg-main body .ns-st-txt .e i{font-style:normal}
+/* BEST 2~4위: 행 높이를 1위 사진 높이에 맞춤 */
+html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct{grid-template-rows:repeat(3,auto) 1fr;align-content:start}
+html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child{grid-row:1 / 5}
+html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .product{grid-template-columns:56px 150px minmax(0,1fr)}
+@media (max-width:991px){
+ html.ns.v-a.ns.pg-main body .main_banner_cont_type_3>h3,html.ns.v-a.ns.pg-main body .main_banner_cont_type_1>h3,html.ns.v-a.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:24px!important}
+ html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct{grid-template-rows:none}
+ html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child{grid-row:auto}
+ html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .product{grid-template-columns:28px 80px minmax(0,1fr)}
+}
