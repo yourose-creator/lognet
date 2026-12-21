@@ -916,6 +916,8 @@ html.ns.pg-main[data-ns="D"] body .ns-ec-sub{color:rgba(255,255,255,.6);margin:4
 /* 12/21: Most Wanted 설명 (C는 검정 바탕) */
 html.ns.pg-main[data-ns="C"] body .ns-best-sub{color:rgba(255,255,255,.6);margin:-8px 0 24px}
 @media (max-width:991px){html.ns.pg-main[data-ns="C"] body .ns-best-sub{margin:-6px 0 16px}}
+html.ns.pg-main[data-ns="A"] body .ns-best-sub{margin:6px 0 28px}
+@media (max-width:991px){html.ns.pg-main[data-ns="A"] body .ns-best-sub{margin:4px 0 16px}}
 
 /* ===== 이 시안의 NEW·BEST 라벨: 17번 (흰 칩 + 왼쪽 빨간 블록) ===== */
 html.ns.ns.ns body .main_items_type1 .new-product,
