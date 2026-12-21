@@ -240,3 +240,8 @@ html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3:nth-child(2):not(:
  html.ns.v-a.ns.pg-main body .main_banner_cont_type_1.ns-st>div{height:auto!important;align-items:flex-start}
  html.ns.v-a.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1{height:auto!important;width:100%!important;flex:none!important;aspect-ratio:16/11}
 }
+/* 12/21 모바일 Season Pick 목록: Shop now 왼쪽 정렬 */
+@media (max-width:991px){
+ html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:not(:first-child) .product>.item_hover_option_bt:not(.image){text-align:left!important}
+ html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:not(:first-child) .product>.item_hover_option_bt:not(.image):after{display:block!important;width:max-content;margin:8px 0 0!important;text-align:left}
+}

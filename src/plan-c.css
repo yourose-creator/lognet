@@ -295,3 +295,8 @@ html.ns.v-b.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(ifram
 html.ns.v-b.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image){align-items:flex-start}
 html.ns.v-b.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .description,html.ns.v-b.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .description h5{margin:0!important;padding:0!important;min-height:0!important;height:auto!important}
 html.ns.v-b.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .description h5 a{height:auto!important;min-height:0!important;max-height:none!important}
+/* 12/21 Season Pick: 큰 제목만 (빨간 작은 글씨 숨김) / Stories 3번 새 사진 위치 */
+html.ns.v-b.ns.pg-main body .ns-ec-intro .ns-eye{display:none}
+html.ns.v-b.ns.pg-main body .ns-ec-intro .ns-hd{margin-top:0!important}
+html.ns.v-b.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1:nth-child(3)>a:not(.ns-st-txt) img{object-position:50% 8%!important}
+@media (max-width:991px){ html.ns.v-b.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1:nth-child(3)>a:not(.ns-st-txt) img{object-position:50% 12%!important} }

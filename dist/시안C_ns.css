@@ -569,6 +569,11 @@ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe
 html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image){align-items:flex-start}
 html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .description,html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .description h5{margin:0!important;padding:0!important;min-height:0!important;height:auto!important}
 html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .description h5 a{height:auto!important;min-height:0!important;max-height:none!important}
+/* 12/21 Season Pick: 큰 제목만 (빨간 작은 글씨 숨김) / Stories 3번 새 사진 위치 */
+html.ns.ns.ns.pg-main body .ns-ec-intro .ns-eye{display:none}
+html.ns.ns.ns.pg-main body .ns-ec-intro .ns-hd{margin-top:0!important}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1:nth-child(3)>a:not(.ns-st-txt) img{object-position:50% 8%!important}
+@media (max-width:991px){ html.ns.ns.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1:nth-child(3)>a:not(.ns-st-txt) img{object-position:50% 12%!important} }
 
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
@@ -738,6 +743,16 @@ html[data-ns="B"] body .nsq-d-btn{top:auto;bottom:20px;right:20px;transform:none
 html[data-ns="B"] body .nsq-d-btn:after{content:none}
 html[data-ns="B"] body .nsq-d-btn svg{display:block;width:18px;height:18px}
 html[data-ns="B"] body .nsq-top{right:76px;bottom:23px}
+
+/* 12/21: 빠른 메뉴가 내용을 가리지 않게 — 작게·모서리로, 스크롤 중엔 흐리게, 페이지 끝 여백 */
+.nsq-d-btn,.nsq-cap,.nsq-top{transition:opacity .3s}
+html.ns-scrolling .nsq-d-btn,html.ns-scrolling .nsq-cap,html.ns-scrolling .nsq-top{opacity:.15!important;pointer-events:none}
+html[data-ns] body .nsq-d-btn{right:14px;bottom:14px}
+html[data-ns="A"] body .nsq-d-btn,html[data-ns="B"] body .nsq-d-btn{width:40px;height:40px}
+html[data-ns="A"] body .nsq-top,html[data-ns="B"] body .nsq-top{right:62px;bottom:14px;width:40px;height:40px}
+html[data-ns] body .nsq-cap{right:14px;bottom:14px;width:40px}
+html[data-ns] body .nsq-cap .nsq-c-fab,html[data-ns] body .nsq-cap .nsq-top{width:38px;height:38px}
+html.ns body footer{padding-bottom:64px}
 
 /* ==================== 메인 슬라이드 배너 (PC, ns.js) ====================
    A 진행 바 / B 카드형(다음 배너 살짝) / C 번호 탭 / D 분할형 — 모바일은 기존 슬라이더 유지 */

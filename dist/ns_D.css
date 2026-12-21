@@ -553,6 +553,11 @@ html.ns.ns.ns.pg-main body .cont_9_1:hover .ns-st-txt .e i{transform:translateX(
  html.ns.ns.ns.pg-main body .cont_9_1:not(:first-child) .ns-st-txt .d,html.ns.ns.ns.pg-main body .cont_9_1:not(:first-child) .ns-st-txt .e{display:none}
  html.ns.ns.ns.pg-main body .ns-st-txt .e{font-size:11px;margin-top:8px}
 }
+/* 12/21 Season Pick: 화살표·숫자 없애고 아래 스크롤 막대만 */
+html.ns.ns.ns.pg-main body .ns-strip-nav{display:none!important}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:48px!important}
+@media (max-width:991px){ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:16px!important} }
+html.ns.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:nth-child(3) img{object-position:50% 35%}
 
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
@@ -722,6 +727,16 @@ html[data-ns="B"] body .nsq-d-btn{top:auto;bottom:20px;right:20px;transform:none
 html[data-ns="B"] body .nsq-d-btn:after{content:none}
 html[data-ns="B"] body .nsq-d-btn svg{display:block;width:18px;height:18px}
 html[data-ns="B"] body .nsq-top{right:76px;bottom:23px}
+
+/* 12/21: 빠른 메뉴가 내용을 가리지 않게 — 작게·모서리로, 스크롤 중엔 흐리게, 페이지 끝 여백 */
+.nsq-d-btn,.nsq-cap,.nsq-top{transition:opacity .3s}
+html.ns-scrolling .nsq-d-btn,html.ns-scrolling .nsq-cap,html.ns-scrolling .nsq-top{opacity:.15!important;pointer-events:none}
+html[data-ns] body .nsq-d-btn{right:14px;bottom:14px}
+html[data-ns="A"] body .nsq-d-btn,html[data-ns="B"] body .nsq-d-btn{width:40px;height:40px}
+html[data-ns="A"] body .nsq-top,html[data-ns="B"] body .nsq-top{right:62px;bottom:14px;width:40px;height:40px}
+html[data-ns] body .nsq-cap{right:14px;bottom:14px;width:40px}
+html[data-ns] body .nsq-cap .nsq-c-fab,html[data-ns] body .nsq-cap .nsq-top{width:38px;height:38px}
+html.ns body footer{padding-bottom:64px}
 
 /* ==================== 메인 슬라이드 배너 (PC, ns.js) ====================
    A 진행 바 / B 카드형(다음 배너 살짝) / C 번호 탭 / D 분할형 — 모바일은 기존 슬라이더 유지 */

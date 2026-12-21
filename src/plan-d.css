@@ -279,3 +279,8 @@ html.ns.v-d.ns.pg-main body .cont_9_1:hover .ns-st-txt .e i{transform:translateX
  html.ns.v-d.ns.pg-main body .cont_9_1:not(:first-child) .ns-st-txt .d,html.ns.v-d.ns.pg-main body .cont_9_1:not(:first-child) .ns-st-txt .e{display:none}
  html.ns.v-d.ns.pg-main body .ns-st-txt .e{font-size:11px;margin-top:8px}
 }
+/* 12/21 Season Pick: 화살표·숫자 없애고 아래 스크롤 막대만 */
+html.ns.v-d.ns.pg-main body .ns-strip-nav{display:none!important}
+html.ns.v-d.ns.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:48px!important}
+@media (max-width:991px){ html.ns.v-d.ns.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:16px!important} }
+html.ns.v-d.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:nth-child(3) img{object-position:50% 35%}

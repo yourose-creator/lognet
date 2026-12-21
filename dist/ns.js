@@ -22,7 +22,7 @@
       sec.classList.add('ns-ec');
       var intro = document.createElement('div');
       intro.className = 'ns-ec-intro';
-      intro.innerHTML = '<div><div class="ns-eye">SEASON PICK</div><div class="ns-hd">Gear of<br>the Season</div><div class="ns-sub">알파인스타즈가 추천하는 이번 시즌 제품</div></div>';
+      intro.innerHTML = '<div><div class="ns-eye">SEASON PICK</div><div class="ns-hd">Season<br>Pick</div><div class="ns-sub">알파인스타즈가 추천하는 이번 시즌 제품</div></div>';
       sec.insertBefore(intro, sec.firstChild);
       holder = intro;
     }
@@ -110,6 +110,8 @@
     H.classList.toggle('ns-top', window.scrollY < Math.max(40, lim));
   }
   window.addEventListener('scroll', topFlag, { passive: true });
+  /* 스크롤하는 동안 빠른 메뉴 버튼을 흐리게 (내용 가림 줄임) */
+  var scT; window.addEventListener('scroll', function () { H.classList.add('ns-scrolling'); clearTimeout(scT); scT = setTimeout(function () { H.classList.remove('ns-scrolling'); }, 600); }, { passive: true });
   window.addEventListener('resize', topFlag);
   topFlag();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', topFlag);
@@ -126,7 +128,7 @@
     var D = [
       ['story_size.jpg', 'Find Your Size', '나에게 맞는 사이즈 찾기'],
       ['story_lookbook.jpg', 'Brand Lookbook', '이번 시즌 룩북'],
-      ['story_media.jpg', 'Alpinestars Media Spot', '영상·라이딩 콘텐츠']
+      ['story_media2.jpg', 'Alpinestars Media Spot', '영상·라이딩 콘텐츠']
     ];
     for (var i = 0; i < 3; i++) {
       var c = cards[i], a = c.querySelector('a'), im = c.querySelector('img');
