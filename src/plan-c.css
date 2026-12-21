@@ -300,3 +300,6 @@ html.ns.v-b.ns.pg-main body .ns-ec-intro .ns-eye{display:none}
 html.ns.v-b.ns.pg-main body .ns-ec-intro .ns-hd{margin-top:0!important}
 html.ns.v-b.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1:nth-child(3)>a:not(.ns-st-txt) img{object-position:50% 8%!important}
 @media (max-width:991px){ html.ns.v-b.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1:nth-child(3)>a:not(.ns-st-txt) img{object-position:50% 12%!important} }
+/* 12/21 Find Your Size 새 사진 위치 */
+html.ns.v-b.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1:nth-child(1)>a:not(.ns-st-txt) img{object-position:50% 4%!important}
+@media (max-width:991px){ html.ns.v-b.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1:nth-child(1)>a:not(.ns-st-txt) img{object-position:50% 0%!important} }

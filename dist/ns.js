@@ -126,7 +126,7 @@
     if (cards.length < 3) return false;
     if (sec.classList.contains('ns-st')) return true;
     var D = [
-      ['story_size.jpg', 'Find Your Size', '나에게 맞는 사이즈 찾기'],
+      ['story_size2.jpg', 'Find Your Size', '나에게 맞는 사이즈 찾기'],
       ['story_lookbook.jpg', 'Brand Lookbook', '이번 시즌 룩북'],
       ['story_media2.jpg', 'Alpinestars Media Spot', '영상·라이딩 콘텐츠']
     ];

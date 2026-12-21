@@ -284,3 +284,5 @@ html.ns.v-d.ns.pg-main body .ns-strip-nav{display:none!important}
 html.ns.v-d.ns.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:48px!important}
 @media (max-width:991px){ html.ns.v-d.ns.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:16px!important} }
 html.ns.v-d.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:nth-child(3) img{object-position:50% 35%}
+/* 12/21 Find Your Size 새 사진 위치 */
+html.ns.v-d.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:first-child img{object-position:50% 45%!important}

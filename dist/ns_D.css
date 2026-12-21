@@ -558,6 +558,8 @@ html.ns.ns.ns.pg-main body .ns-strip-nav{display:none!important}
 html.ns.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:48px!important}
 @media (max-width:991px){ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3{margin-right:16px!important} }
 html.ns.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:nth-child(3) img{object-position:50% 35%}
+/* 12/21 Find Your Size 새 사진 위치 */
+html.ns.ns.ns.ns.pg-main body .main_banner_cont_type_1 .cont_9_1:first-child img{object-position:50% 45%!important}
 
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
