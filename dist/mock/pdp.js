@@ -1,6 +1,7 @@
 window.__pdp=async(k)=>{
 const P='html.ns body #product-detail-form';
-const base=`html.ns body .main-container{max-width:1360px!important}
+const base=`html.ns body .main-container{width:100%!important;max-width:1320px!important}
+html.ns body{zoom:.8}
 ${P} .row.transitionfx{display:flex;align-items:flex-start}
 ${P} #navigation_right_cont{position:sticky;top:96px}
 ${P} .post_border_cont_dv{border:0!important}
