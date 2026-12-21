@@ -565,6 +565,9 @@ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe
  html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .image img{object-position:50% 0%!important}
  html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .product>.item_hover_option_bt:not(.image){margin:0!important}
 }
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image),html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image) *{text-align:left!important}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image){align-items:flex-start}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .description,html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .description h5{margin:0!important;padding:0!important;min-height:0!important;height:auto!important}
 
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
