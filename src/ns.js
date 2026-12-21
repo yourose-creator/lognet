@@ -245,6 +245,33 @@
     return '';
   }
 
+  /* 1~7번 배너 새 사진 + 제목·SHOP NOW (PC·모바일 공통). PC의 D는 왼쪽 패널에 제목이 있어 캡션 생략 */
+  function heroImgs(sw, sk, mob) {
+    var HERO_IMG = [
+      ['hero_01.jpg', 'WINTER GEAR COLLECTION'],
+      ['hero_02.jpg', 'MC27'],
+      ['hero_03.jpg', 'MX27'],
+      ['hero_04.jpg', 'FW26 Sportswear'],
+      ['hero_05.jpg', 'SR-10 Helmet'],
+      ['hero_06.jpg', 'Tech-Air'],
+      ['hero_07.jpg', 'Re-stock']
+    ];
+    [].forEach.call(sw.slides, function (s) {
+      var idx = +s.getAttribute('data-swiper-slide-index'), hi = HERO_IMG[idx];
+      if (!hi || s.getAttribute('data-ns-img')) return;
+      s.setAttribute('data-ns-img', '1');
+      var si = s.querySelector('img'), sa = s.querySelector('a');
+      if (si) { si.removeAttribute('srcset'); si.src = DIR + 'img/' + hi[0]; si.alt = hi[1]; }
+      if (sa && (mob || sk !== 'D')) {
+        var cap = document.createElement('div');
+        cap.className = 'nh-cap';
+        cap.innerHTML = '<span class="nh-eye">ALPINESTARS</span><span class="nh-h">' + (heroTitle(sa.getAttribute('href')) || hi[1]) + '</span><span class="nh-btn">SHOP NOW<i></i></span>';
+        sa.appendChild(cap);
+        sa.classList.add('nh-has-cap');
+      }
+    });
+  }
+
   /* ===== 메인 슬라이드 배너 (PC): A 진행 바 / B 카드형 / C 번호 탭 / D 분할형 ===== */
   function hero() {
     var sk = skin();
@@ -252,7 +279,7 @@
     var el = document.getElementById('swiper-container1');
     if (!el || !el.swiper) return document.readyState === 'complete' && !!el === false;
     if (el.getAttribute('data-ns-hero')) return true;
-    if (window.innerWidth < 992) return true;
+    if (window.innerWidth < 992) { if (!el.getAttribute('data-ns-mimg')) { el.setAttribute('data-ns-mimg', '1'); heroImgs(el.swiper, sk, true); } return true; }
     el.setAttribute('data-ns-hero', '1');
     var sw = el.swiper, n = sw.slides.length, pad = function (x) { return (x < 10 ? '0' : '') + x; };
     var delay = (sw.params.autoplay && sw.params.autoplay.delay) || 3000;
@@ -280,29 +307,7 @@
 
     /* 1~7번 배너: 글자 없는 새 사진(img/hero_01~07.jpg) + 코드로 넣은 제목·SHOP NOW
        (반복 재생용 복제 슬라이드까지 같은 사진으로 바꿈) */
-    var HERO_IMG = [
-      ['hero_01.jpg', 'WINTER GEAR COLLECTION'],
-      ['hero_02.jpg', 'MC27'],
-      ['hero_03.jpg', 'MX27'],
-      ['hero_04.jpg', 'FW26 Sportswear'],
-      ['hero_05.jpg', 'SR-10 Helmet'],
-      ['hero_06.jpg', 'Tech-Air'],
-      ['hero_07.jpg', 'Re-stock']
-    ];
-    [].forEach.call(sw.slides, function (s) {
-      var idx = +s.getAttribute('data-swiper-slide-index'), hi = HERO_IMG[idx];
-      if (!hi || s.getAttribute('data-ns-img')) return;
-      s.setAttribute('data-ns-img', '1');
-      var si = s.querySelector('img'), sa = s.querySelector('a');
-      if (si) { si.removeAttribute('srcset'); si.src = DIR + 'img/' + hi[0]; si.alt = hi[1]; }
-      if (sa && sk !== 'D') {
-        var cap = document.createElement('div');
-        cap.className = 'nh-cap';
-        cap.innerHTML = '<span class="nh-eye">ALPINESTARS</span><span class="nh-h">' + (heroTitle(sa.getAttribute('href')) || hi[1]) + '</span><span class="nh-btn">SHOP NOW<i></i></span>';
-        sa.appendChild(cap);
-        sa.classList.add('nh-has-cap');
-      }
-    });
+    heroImgs(sw, sk, false);
     if (sk === 'B' || sk === 'D') { sw.update(); if (sk === 'B' && sw.params.loop && sw.loopFix) try { sw.loopFix(); } catch (e) {} }
     var go = function (i) { sw.slideToLoop(i); };
     var pv = ui.querySelector('.nh-prev'), nx = ui.querySelector('.nh-next');

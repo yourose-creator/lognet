@@ -846,6 +846,18 @@ html[data-ns].ns.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="b
  .ns-hero-d .ns-hero-ui{top:76px}
  .ns-hero-d .nh-panel{padding:40px 48px 40px}
 }
+/* 12/21: 모바일 배너도 새 사진 + 왼쪽 아래 제목·SHOP NOW */
+@media (max-width:991px){
+ html.ns.pg-main #swiper-container1 .swiper-slide>a.nh-has-cap{position:relative;display:block}
+ html.ns.pg-main #swiper-container1 .nh-has-cap:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(transparent 45%,rgba(0,0,0,.6))}
+ html.ns.pg-main #swiper-container1 .swiper-slide img{object-fit:cover}
+ html.ns.pg-main #swiper-container1 .nh-cap{position:absolute;z-index:2;left:20px;right:20px;bottom:44px;color:#fff;display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+ html.ns.pg-main #swiper-container1 .nh-eye{font-size:10px;font-weight:600;letter-spacing:.22em;opacity:.85}
+ html.ns.pg-main #swiper-container1 .nh-h{font-size:28px;font-weight:600;letter-spacing:-.01em;line-height:1.05;margin-top:8px}
+ html.ns.pg-main #swiper-container1 .nh-btn{display:inline-flex;align-items:center;gap:10px;margin-top:16px;font-size:11px;font-weight:600;letter-spacing:.2em}
+ html.ns.pg-main #swiper-container1 .nh-btn i{display:block;width:24px;height:1px;background:currentColor;position:relative}
+ html.ns.pg-main #swiper-container1 .nh-btn i:after{content:"";position:absolute;right:0;top:-3px;width:6px;height:6px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg)}
+}
 
 /* ===== 이 시안의 NEW·BEST 라벨: 17번 (흰 칩 + 왼쪽 빨간 블록) ===== */
 html.ns.ns.ns body .main_items_type1 .new-product,
