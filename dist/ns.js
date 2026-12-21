@@ -4,6 +4,8 @@
   var H = document.documentElement;
   var ME = (document.currentScript && document.currentScript.src) || '';
   var DIR = ME ? ME.replace(/ns\.js.*$/, '') : 'https://yourose-creator.github.io/lognet/dist/';
+  /* 미리보기: ?ns=B&bdark=1 → B 시안 검정 바탕 */
+  if (/[?&]bdark=1/.test(location.search)) H.classList.add('ns-bdark');
   function skin() { return H.getAttribute('data-ns') || ''; }
 
   /* 시안 C·D: Editor's Choice 가로 띠 — 화살표 버튼 + 마우스로 끌어서 넘기기 */

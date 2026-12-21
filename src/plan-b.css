@@ -218,3 +218,20 @@ html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(ifram
  html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .product{height:auto!important;grid-template-columns:28px 80px minmax(0,1fr);padding:12px 0}
  html.ns.v-a.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .image{height:auto;width:auto}
 }
+
+/* ===== 미리보기 (?ns=B&bdark=1): B 시안 검정 바탕 — 확인용, 평소 B에는 영향 없음 ===== */
+html.ns.v-a.ns.ns-bdark.pg-main body,html.ns.v-a.ns.ns-bdark.pg-main body .main-container,html.ns.v-a.ns.ns-bdark.pg-main body .main-container.headerOffset,html.ns.v-a.ns.ns-bdark.pg-main body .col-xs-12.text-center[style*="padding: 60px"]{background:#000!important}
+html.ns.v-a.ns.ns-bdark.pg-main ::selection{background:#fff;color:#000}
+html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3>h3,html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_1>h3,html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"]{border-top-color:rgba(255,255,255,.55)!important}
+html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3>h3,html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_1>h3,html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3>h3 *,html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_1>h3 *,html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{color:#fff!important}
+html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] a{color:rgba(255,255,255,.55)!important}
+html.ns.v-a.ns.ns-bdark.pg-main body .main_items_type1 .image{background:#171717!important}
+html.ns.v-a.ns.ns-bdark.pg-main body .item .description h5 a{color:#f2f2f2!important}
+html.ns.v-a.ns.ns-bdark.pg-main body .main_items_type1 .price,html.ns.v-a.ns.ns-bdark.pg-main body .main_items_type1 .price span{color:rgba(255,255,255,.72)!important}
+html.ns.v-a.ns.ns-bdark.pg-main body .main_items_type1 .price span.old-price{color:rgba(255,255,255,.35)!important}
+html.ns.v-a.ns.ns-bdark.pg-main body .main_items_type1 .new-product,html.ns.v-a.ns.ns-bdark.pg-main body .main_items_type1 .best-product,html.ns.v-a.ns.ns-bdark.pg-main body .main_items_type1 .discount{background:#000!important;color:#fff!important}
+html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3 .main_items_type1:not(:first-child){border-bottom-color:#262626!important}
+html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:nth-child(2){border-top-color:rgba(255,255,255,.55)!important}
+html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:not(:first-child) .product>.item_hover_option_bt:not(.image):after{color:#fff!important}
+html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .product:before{color:#fff!important}
+html.ns.v-a.ns.ns-bdark.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product:before{background:#000!important;color:#fff!important}

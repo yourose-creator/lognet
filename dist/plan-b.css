@@ -493,6 +493,23 @@ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe
  html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .image{height:auto;width:auto}
 }
 
+/* ===== 미리보기 (?ns=B&bdark=1): B 시안 검정 바탕 — 확인용, 평소 B에는 영향 없음 ===== */
+html.ns.ns.ns.ns-bdark.pg-main body,html.ns.ns.ns.ns-bdark.pg-main body .main-container,html.ns.ns.ns.ns-bdark.pg-main body .main-container.headerOffset,html.ns.ns.ns.ns-bdark.pg-main body .col-xs-12.text-center[style*="padding: 60px"]{background:#000!important}
+html.ns.ns.ns.ns-bdark.pg-main ::selection{background:#fff;color:#000}
+html.ns.ns.ns.ns-bdark.pg-main body .main_banner_cont_type_3>h3,html.ns.ns.ns.ns-bdark.pg-main body .main_banner_cont_type_1>h3,html.ns.ns.ns.ns-bdark.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"]{border-top-color:rgba(255,255,255,.55)!important}
+html.ns.ns.ns.ns-bdark.pg-main body .main_banner_cont_type_3>h3,html.ns.ns.ns.ns-bdark.pg-main body .main_banner_cont_type_1>h3,html.ns.ns.ns.ns-bdark.pg-main body .main_banner_cont_type_3>h3 *,html.ns.ns.ns.ns-bdark.pg-main body .main_banner_cont_type_1>h3 *,html.ns.ns.ns.ns-bdark.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{color:#fff!important}
+html.ns.ns.ns.ns-bdark.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] a{color:rgba(255,255,255,.55)!important}
+html.ns.ns.ns.ns-bdark.pg-main body .main_items_type1 .image{background:#171717!important}
+html.ns.ns.ns.ns-bdark.pg-main body .item .description h5 a{color:#f2f2f2!important}
+html.ns.ns.ns.ns-bdark.pg-main body .main_items_type1 .price,html.ns.ns.ns.ns-bdark.pg-main body .main_items_type1 .price span{color:rgba(255,255,255,.72)!important}
+html.ns.ns.ns.ns-bdark.pg-main body .main_items_type1 .price span.old-price{color:rgba(255,255,255,.35)!important}
+html.ns.ns.ns.ns-bdark.pg-main body .main_items_type1 .new-product,html.ns.ns.ns.ns-bdark.pg-main body .main_items_type1 .best-product,html.ns.ns.ns.ns-bdark.pg-main body .main_items_type1 .discount{background:#000!important;color:#fff!important}
+html.ns.ns.ns.ns-bdark.pg-main body .main_banner_cont_type_3 .main_items_type1:not(:first-child){border-bottom-color:#262626!important}
+html.ns.ns.ns.ns-bdark.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:nth-child(2){border-top-color:rgba(255,255,255,.55)!important}
+html.ns.ns.ns.ns-bdark.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:not(:first-child) .product>.item_hover_option_bt:not(.image):after{color:#fff!important}
+html.ns.ns.ns.ns-bdark.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .product:before{color:#fff!important}
+html.ns.ns.ns.ns-bdark.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product:before{background:#000!important;color:#fff!important}
+
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3 strong{display:none}
@@ -797,3 +814,16 @@ html[data-ns].ns.pg-main body .main_banner_cont_type_3:has(iframe)>div[style*="b
  html.ns.pg-main #swiper-container2 .nh-btn i{display:block;width:24px;height:1px;background:currentColor;position:relative}
  html.ns.pg-main #swiper-container2 .nh-btn i:after{content:"";position:absolute;right:0;top:-3px;width:6px;height:6px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg)}
 }
+/* 미리보기 (?ns=B&bdark=1): B 검정 바탕 — 배너 주변·헤더·인스타 띠 */
+html.ns.ns-bdark.pg-main[data-ns="B"] body .top_banner.headerOffset,html.ns.ns-bdark.ns.pg-main[data-ns="B"] body .ns-hero-b{background:#000!important}
+html.ns.ns-bdark.pg-main[data-ns="B"] body .main_banner_cont_type_3:has(iframe){background:#161616!important;box-shadow:0 0 0 100vmax #161616}
+@media (min-width:992px){
+ html.ns.ns-bdark.pg-main[data-ns="B"] body .navbar:not(.stuck),html.ns.ns-bdark.pg-main[data-ns="B"] body .navbar:not(.stuck) .navbar-top,html.ns.ns-bdark.pg-main[data-ns="B"] body .navbar:not(.stuck) .navbar-top + .container.text-center,html.ns.ns-bdark.pg-main[data-ns="B"] body .navbar.stuck,html.ns.ns-bdark.pg-main[data-ns="B"] body .navbar.stuck .navbar-top + .container.text-center{background:#000!important;border-bottom-color:#1c1c1c!important}
+ html.ns.ns-bdark.pg-main[data-ns="B"] body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle,html.ns.ns-bdark.pg-main[data-ns="B"] body .navbar .top_nav_right a,html.ns.ns-bdark.pg-main[data-ns="B"] body .navbar .top_nav_right i,html.ns.ns-bdark.pg-main[data-ns="B"] body .navbar .userMenu li a{color:#fff!important}
+ html.ns.ns-bdark.pg-main[data-ns="B"] body .navbar .navbar-brand>img{filter:none!important}
+ html.ns.ns-bdark .ns-hero-b .ns-hero-ui{color:#fff}
+ html.ns.ns-bdark .ns-hero-b .nh-dots i{background:rgba(255,255,255,.3)}
+ html.ns.ns-bdark .ns-hero-b .nh-dots i.on{background:#fff}
+ html.ns.ns-bdark .ns-hero-b .nh-prev,html.ns.ns-bdark .ns-hero-b .nh-next{border-color:rgba(255,255,255,.3);color:#fff}
+}
+html.ns-bdark[data-ns="B"] body .nsq-d-btn{background:#111;color:#fff;border-color:#333}
