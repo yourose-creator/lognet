@@ -6,6 +6,8 @@
   var DIR = ME ? ME.replace(/ns\.js.*$/, '') : 'https://yourose-creator.github.io/lognet/dist/';
   /* 미리보기: ?ns=B&bdark=1 → B 시안 검정 바탕 */
   if (/[?&]bdark=1/.test(location.search)) H.classList.add('ns-bdark');
+  /* 미리보기: ?ns=A&ecv=1~3 → A Season Pick 크기 조정안 */
+  var ecv = location.search.match(/[?&]ecv=(\d)/); if (ecv) H.classList.add('ns-ecv' + ecv[1]);
   function skin() { return H.getAttribute('data-ns') || ''; }
 
   /* 시안 C·D: Editor's Choice 가로 띠 — 화살표 버튼 + 마우스로 끌어서 넘기기 */
