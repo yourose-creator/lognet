@@ -392,7 +392,7 @@
     var sh = document.querySelector('.main_banner_cont_type_1>h3');
     if (sh && !sh.getAttribute('data-ns-t')) {
       sh.setAttribute('data-ns-t', '1');
-      var sp = document.createElement('div'); sp.className = 'ns-ec-sub ns-st-sub'; sp.textContent = '사이즈, 룩북, 영상으로 만나는 알파인스타즈';
+      var sp = document.createElement('div'); sp.className = 'ns-ec-sub ns-st-sub'; sp.textContent = '제품 너머, 알파인스타즈를 더 가까이';
       sh.parentNode.insertBefore(sp, sh.nextSibling);
     }
     if (skin() === 'C') return true;
