@@ -962,6 +962,11 @@ html.ns.pg-main[data-ns="C"] body .ns-st-sub{color:rgba(255,255,255,.6);margin:-
  html.ns.pg-detail[data-ns="A"] body #selected_item_list_cont .option_list .form-group>label,html.ns.pg-detail[data-ns="C"] body #selected_item_list_cont .option_list .form-group>label,html.ns.pg-detail[data-ns="D"] body #selected_item_list_cont .option_list .form-group>label{padding-right:36px!important}
 }
 
+@media (max-width:991px){
+ html.ns.pg-detail[data-ns="A"] body #selected_item_list_cont .option_list .form-group>.form-control-static,html.ns.pg-detail[data-ns="C"] body #selected_item_list_cont .option_list .form-group>.form-control-static,html.ns.pg-detail[data-ns="D"] body #selected_item_list_cont .option_list .form-group>.form-control-static{position:static!important;height:auto!important;line-height:1.4!important;text-align:left!important}
+ html.ns.pg-detail[data-ns="A"] body #selected_item_list_cont .option_list .form-group>label,html.ns.pg-detail[data-ns="C"] body #selected_item_list_cont .option_list .form-group>label,html.ns.pg-detail[data-ns="D"] body #selected_item_list_cont .option_list .form-group>label{height:auto!important;min-height:0!important;line-height:1.4!important;white-space:normal}
+}
+
 /* ===== 이 시안의 NEW·BEST 라벨: 17번 (흰 칩 + 왼쪽 빨간 블록) ===== */
 html.ns.ns.ns body .main_items_type1 .new-product,
 html.ns.ns.ns body .main_items_type1 .best-product,
