@@ -245,7 +245,7 @@ html.ns.v-e.ns.ns.pg-detail body #product-detail-form .recommended{border-top:3p
 html.ns.v-e.ns.ns.pg-detail body #product-detail-form .productFilter select{height:54px!important;border:1px solid #d9d9d9!important;border-radius:0!important;font-weight:600}
 html.ns.v-e.ns.ns.pg-detail body #product-detail-form #btn_go_checkout{height:60px!important;background:#e10b25!important;color:#fff!important;border:0!important;border-radius:0!important;font-weight:800!important;letter-spacing:.16em}
 html.ns.v-e.ns.ns.pg-detail body #product-detail-form #btn_add_cart,html.ns.v-e.ns.ns.pg-detail body #product-detail-form #btn_add_wishlist,html.ns.v-e.ns.ns.pg-detail body #product-detail-form #btn_add_restock{height:52px!important;border:1px solid #d9d9d9!important;border-radius:0!important;background:#fff!important;font-weight:700!important}
-html.ns.v-e.ns.ns.pg-detail body #product-detail-form #thumbCarousel .slick-current img{outline:2px solid #e10b25;outline-offset:2px}
+html.ns.v-e.ns.ns.pg-detail body #product-detail-form #thumbCarousel .slick-current img{outline:none!important}
 @media (max-width:991px){
  html.ns.v-e.ns.ns.pg-detail body #product-detail-form #product-title{font-size:24px!important}
  html.ns.v-e.ns.ns.pg-detail body #product-detail-form .product-price,html.ns.v-e.ns.ns.pg-detail body #product-detail-form .product-price *{font-size:22px!important}
