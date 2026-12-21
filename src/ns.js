@@ -245,6 +245,26 @@
     return '';
   }
 
+  /* 모바일 배너(#swiper-container2, 세로 사진): 링크 주소로 1~7번을 찾아 세로 사진(hero_0X_m.jpg) + 제목·SHOP NOW */
+  function heroMob(sk) {
+    var m = document.getElementById('swiper-container2');
+    if (!m || m.getAttribute('data-ns-mimg')) return;
+    m.setAttribute('data-ns-mimg', '1');
+    var KEY = { c275: 1, c128: 2, c91: 3, c247: 4, p281: 5, p295: 6, c274: 7 };
+    [].forEach.call(m.querySelectorAll('.swiper-slide'), function (s) {
+      var a = s.querySelector('a'), im = s.querySelector('img');
+      if (!a || !im) return;
+      var k = heroKey(a.getAttribute('href')), n = KEY[k];
+      if (!n) return;
+      im.removeAttribute('srcset'); im.src = DIR + 'img/hero_0' + n + '_m.jpg'; im.alt = HERO_T[k] || '';
+      if (a.querySelector('.nh-cap')) return;
+      var cap = document.createElement('div');
+      cap.className = 'nh-cap';
+      cap.innerHTML = '<span class="nh-eye">ALPINESTARS</span><span class="nh-h">' + (HERO_T[k] || '') + '</span><span class="nh-btn">SHOP NOW<i></i></span>';
+      a.appendChild(cap); a.classList.add('nh-has-cap');
+    });
+  }
+
   /* 1~7번 배너 새 사진 + 제목·SHOP NOW (PC·모바일 공통). PC의 D는 왼쪽 패널에 제목이 있어 캡션 생략 */
   function heroImgs(sw, sk, mob) {
     var HERO_IMG = [
@@ -279,7 +299,7 @@
     var el = document.getElementById('swiper-container1');
     if (!el || !el.swiper) return document.readyState === 'complete' && !!el === false;
     if (el.getAttribute('data-ns-hero')) return true;
-    if (window.innerWidth < 992) { if (!el.getAttribute('data-ns-mimg')) { el.setAttribute('data-ns-mimg', '1'); heroImgs(el.swiper, sk, true); } return true; }
+    if (window.innerWidth < 992) { heroMob(sk); return true; }
     el.setAttribute('data-ns-hero', '1');
     var sw = el.swiper, n = sw.slides.length, pad = function (x) { return (x < 10 ? '0' : '') + x; };
     var delay = (sw.params.autoplay && sw.params.autoplay.delay) || 3000;
