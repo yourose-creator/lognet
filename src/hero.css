@@ -182,9 +182,9 @@ html.ns-bdark[data-ns="B"] body .nsq-d-btn{background:#111;color:#fff;border-col
 /* 12/21: Season Pick 설명 한 줄 (A·B·D) */
 html.ns.pg-main body .ns-ec-sub{font-size:14px;line-height:1.5;color:#666;text-align:left;margin:-22px 0 28px}
 html.ns.pg-main[data-ns="A"] body .ns-ec-sub{margin:-24px 48px 36px}
-html.ns.pg-main[data-ns="D"] body .ns-ec-sub{color:rgba(255,255,255,.6);margin:-14px 0 26px}
+html.ns.pg-main[data-ns="D"] body .ns-ec-sub{color:rgba(255,255,255,.6);margin:4px 0 26px}
 @media (max-width:991px){
  html.ns.pg-main body .ns-ec-sub{font-size:12.5px;margin:-14px 0 18px}
  html.ns.pg-main[data-ns="A"] body .ns-ec-sub{margin:-16px 16px 20px}
- html.ns.pg-main[data-ns="D"] body .ns-ec-sub{margin:-10px 16px 16px 0}
+ html.ns.pg-main[data-ns="D"] body .ns-ec-sub{margin:2px 16px 16px 0}
 }
