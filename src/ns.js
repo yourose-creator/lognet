@@ -42,17 +42,29 @@
       var it = strip.querySelector('.main_items_type1');
       return it ? it.getBoundingClientRect().width + 20 : strip.clientWidth * 0.8;
     }
+    /* 몇 번째 상품인지 직접 세기 (끝에 닿아도 01→02→03→04 차례로) */
+    var idx = 0, lock = 0;
+    function go(i) {
+      idx = Math.max(0, Math.min(total - 1, i));
+      var it = strip.querySelectorAll('.main_items_type1')[idx];
+      lock = Date.now() + 700;
+      if (it) strip.scrollTo({ left: it.offsetLeft - strip.firstElementChild.offsetLeft, behavior: 'smooth' });
+      update();
+    }
     function update() {
       var max = strip.scrollWidth - strip.clientWidth;
       nav.style.display = max > 4 ? '' : 'none';
-      prev.disabled = strip.scrollLeft <= 2;
-      next.disabled = strip.scrollLeft >= max - 2;
-      var cur = Math.min(total, Math.round(strip.scrollLeft / step()) + 1);
-      if (strip.scrollLeft >= max - 2) cur = total;
-      count.textContent = pad(cur) + ' / ' + pad(total);
+      if (Date.now() > lock) {
+        var c = Math.round(strip.scrollLeft / step());
+        if (strip.scrollLeft >= max - 2) c = Math.max(c, idx);
+        idx = Math.max(0, Math.min(total - 1, c));
+      }
+      prev.disabled = idx <= 0;
+      next.disabled = idx >= total - 1;
+      count.textContent = pad(idx + 1) + ' / ' + pad(total);
     }
-    prev.onclick = function () { strip.scrollBy({ left: -step(), behavior: 'smooth' }); };
-    next.onclick = function () { strip.scrollBy({ left: step(), behavior: 'smooth' }); };
+    prev.onclick = function () { go(idx - 1); };
+    next.onclick = function () { go(idx + 1); };
     strip.addEventListener('scroll', update, { passive: true });
     window.addEventListener('resize', update);
 
