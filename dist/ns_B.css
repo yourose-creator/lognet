@@ -476,17 +476,18 @@ html.ns.ns.ns.pg-main body .main_banner_cont_type_3>h3,html.ns.ns.ns.pg-main bod
 /* 링크 글자 영문으로 통일 */
 html.ns.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:not(:first-child) .product>.item_hover_option_bt:not(.image):after{content:"Shop now"}
 html.ns.ns.ns.pg-main body .ns-st-txt .e i{font-style:normal}
-/* BEST 2~4위: 행 높이를 1위 사진 높이에 맞춤 */
-html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct{grid-template-rows:repeat(3,auto) 1fr;align-content:start}
-html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child{grid-row:1 / 5}
-html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child){aspect-ratio:3/1}
-html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .product{height:100%!important;grid-template-columns:56px auto minmax(0,1fr);padding:16px 0}
+/* BEST 2~4위: 1위 사진 높이를 세 줄로 똑같이 나눔 (1위 상품명은 사진 아래로 빼서 높이 계산에서 제외) */
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct{grid-template-rows:repeat(3,minmax(0,1fr));padding-bottom:110px!important}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child{grid-row:1 / 4}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product{position:relative}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image){position:absolute;left:0;right:0;top:100%}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .product{height:100%!important;grid-template-columns:56px auto minmax(0,1fr);padding:16px 0;box-sizing:border-box}
 html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .image{height:100%;width:auto;aspect-ratio:4/5}
 @media (max-width:991px){
  html.ns.ns.ns.pg-main body .main_banner_cont_type_3>h3,html.ns.ns.ns.pg-main body .main_banner_cont_type_1>h3,html.ns.ns.ns.pg-main body .main_banner_cont_type_3>div[style*="background-color: black"] h3{font-size:24px!important}
- html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct{grid-template-rows:none}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct{grid-template-rows:none;padding-bottom:0!important}
  html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child{grid-row:auto}
- html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child){aspect-ratio:auto}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image){position:static}
  html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .product{height:auto!important;grid-template-columns:28px 80px minmax(0,1fr);padding:12px 0}
  html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .image{height:auto;width:auto}
 }
