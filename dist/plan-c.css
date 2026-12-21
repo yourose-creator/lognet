@@ -535,6 +535,37 @@ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe
  html.ns.ns.ns.pg-main body .main_banner_cont_type_3.ns-ec{grid-template-columns:260px minmax(0,1fr)}
 }
 
+/* ===== 12/21 BEST: 1위 스포트라이트 (1위 가로로 크게 + 2~4위 아래 3칸) ===== */
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:56px 24px!important}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child{grid-column:1 / -1}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product{display:grid!important;grid-template-columns:1.25fr 1fr;gap:64px;align-items:center;background:#121212}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .image{aspect-ratio:16/10!important}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .image img{object-position:50% 20%!important}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image){display:flex!important;flex-direction:column;margin:0!important;padding-right:56px}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image):before{content:"No.01  BEST SELLER";font-size:13px;font-weight:600;letter-spacing:.2em;line-height:1.4;color:#e10b25;margin-bottom:18px}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .description h5 a{font-size:34px!important;line-height:1.15!important;font-weight:500!important}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .price,html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .price span{font-size:20px!important;margin-top:14px!important}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image):after{content:"SHOP NOW  \2192";align-self:flex-start;margin-top:32px;background:#fff;color:#111;font-size:12px;font-weight:600;letter-spacing:.18em;padding:15px 22px;pointer-events:none}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .image{aspect-ratio:4/3!important}
+html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .image img{object-position:50% 15%!important}
+@media (max-width:991px){
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .categoryProduct{grid-template-columns:minmax(0,1fr)!important;gap:0!important}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child{margin-bottom:20px!important}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product{grid-template-columns:minmax(0,1fr);gap:0}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .image{aspect-ratio:4/3!important}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image){padding:20px 18px 22px}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image):before{font-size:11px;margin-bottom:10px}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .description h5 a{font-size:21px!important}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .price,html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .price span{font-size:16px!important;margin-top:8px!important}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image):after{margin-top:18px;padding:12px 18px;font-size:11px}
+ /* 2~4위: 작은 사진 + 번호·이름 목록 */
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child){border-top:1px solid #262626;padding:14px 0!important}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .product{display:grid!important;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .image{aspect-ratio:1/1!important}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .image img{object-position:50% 0%!important}
+ html.ns.ns.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:not(:first-child) .product>.item_hover_option_bt:not(.image){margin:0!important}
+}
+
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3 strong{display:none}
