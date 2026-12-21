@@ -6,7 +6,7 @@ ALL = 'html.ns.ns.ns.ns.ns.pg-detail ' + F
 
 V='.product_view_txt'; ROW='.product_view_txt>.row'; GRP='.product_view_txt>.row>.form-group'
 T='#product-title'; PC='#product-title .ns-pc'
-CODE='.product_view_txt>.row .control-label'; CODEW='.product_view_txt>.row>.form-group>.form-group'
+CODE='.product_view_txt>.row .control-label'; CODEW='.product_view_txt>.row>.form-group>.form-group:not(.post_border_cont_dv)'
 PRICEW='.product_view_txt>.row>.form-group>.col-xs-12:not(.form-group)'
 PRICE='.product_view_txt>.row .product-price'
 REC='.recommended'; CA='.cart-actions'; SW='.option_item_selet_container_dv'
@@ -78,7 +78,10 @@ a('#navigation_right_cont', 'flex:0 0 44%!important;max-width:none!important;wid
 a('#itemCarousel,#thumbCarousel', 'width:100%!important;float:none!important')
 out.append('}\n')
 
+def imp(b):
+    return ';'.join(d if (not d.strip() or 'important' in d) else d+'!important' for d in b.split(';'))
 def skin(k, rules, pc=(), mo=()):
+    rules=[(x,imp(y)) for x,y in rules]; pc=[(x,imp(y)) for x,y in pc]; mo=[(x,imp(y)) for x,y in mo]
     out.append(f'\n/* ---------- 시안 {k} ---------- */\n')
     for s, b in rules: out.append(r(S(k), s, b))
     if pc:
