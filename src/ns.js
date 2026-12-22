@@ -456,6 +456,20 @@
     var favT; new MutationObserver(function () { clearTimeout(favT); favT = setTimeout(favMove, 150); }).observe(document.documentElement, { childList: true, subtree: true });
   }
 
-  function run() { var a = stripD(), b = storiesC(), c = quick(), d = hero(), e = ecSub(), f = nameSplit(), g = pdpTitle(); favMove(); if (!(a && b && c && d && e && f && g) && ++tries < 40) setTimeout(run, 250); }
+  /* 12/22 팝업: '오늘 하루 보지 않기'를 누르면 체크 후 바로 닫기 */
+  document.addEventListener('click', function (e) {
+    var l = e.target.closest && e.target.closest('#popup_today_close_cont label');
+    if (!l) return;
+    e.preventDefault();
+    var cb = document.getElementById('popup_multi_today_no_see');
+    if (cb) {
+      if (window.jQuery && jQuery.fn.iCheck) jQuery(cb).iCheck('check'); else cb.checked = true;
+      try { cb.dispatchEvent(new Event('change', { bubbles: true })); } catch (x) {}
+    }
+    setTimeout(function () { var b = document.getElementById('popup_multi_close'); if (b) b.click(); }, 60);
+  }, true);
+  function popLabel() { var l = document.querySelector('#popup_today_close_cont label'); if (l && !l.getAttribute('data-ns')) { l.setAttribute('data-ns', '1'); l.textContent = '오늘 하루 보지 않기'; } return true; }
+
+  function run() { var a = stripD(), b = storiesC(), c = quick(), d = hero(), e = ecSub(), f = nameSplit(), g = pdpTitle(); favMove(); popLabel(); if (!(a && b && c && d && e && f && g) && ++tries < 40) setTimeout(run, 250); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();

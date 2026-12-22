@@ -241,3 +241,14 @@ html.ns.v-e.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1:nth-child(1
  html.ns.v-e.ns.ns.pg-main body .main_banner_cont_type_3:first-child .item .description h5 a{font-size:14px!important}
  html.ns.v-e.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:not(:first-child) .product>.item_hover_option_bt:not(.image){padding:56px 20px 18px!important}
 }
+
+/* ===== 12/22 목록·상세 등 메인 외 페이지: 흰 헤더 + 얇은 선 (검정 띠 대신) ===== */
+@media (min-width:992px){
+ html.ns.v-e.ns.ns:not(.pg-main) body .navbar,html.ns.v-e.ns.ns:not(.pg-main) body .navbar-top + .container.text-center{background:#fff!important}
+ html.ns.v-e.ns.ns:not(.pg-main) body .navbar-top + .container.text-center{border-bottom:1px solid #e8e8e8!important}
+ html.ns.v-e.ns.ns:not(.pg-main) body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle{color:#111!important}
+ html.ns.v-e.ns.ns:not(.pg-main) body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle:hover{color:#111!important}
+ html.ns.v-e.ns.ns:not(.pg-main) body .navbar .navbar-brand>img{filter:invert(1)!important}
+ html.ns.v-e.ns.ns:not(.pg-main) body .navbar .top_nav_right a,html.ns.v-e.ns.ns:not(.pg-main) body .navbar .top_nav_right i,html.ns.v-e.ns.ns:not(.pg-main) body .navbar .top_nav_right span{color:#111!important}
+ html.ns.v-e.ns.ns:not(.pg-main) body .navbar .top_nav_right .badge,html.ns.v-e.ns.ns:not(.pg-main) body .navbar .top_nav_right .label{background:#111!important;color:#fff!important}
+}

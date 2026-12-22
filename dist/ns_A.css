@@ -516,6 +516,17 @@ html.ns.ns.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1:nth-child(1)
  html.ns.ns.ns.ns.pg-main body .main_banner_cont_type_3:first-child .main_items_type1:not(:first-child) .product>.item_hover_option_bt:not(.image){padding:56px 20px 18px!important}
 }
 
+/* ===== 12/22 목록·상세 등 메인 외 페이지: 흰 헤더 + 얇은 선 (검정 띠 대신) ===== */
+@media (min-width:992px){
+ html.ns.ns.ns.ns:not(.pg-main) body .navbar,html.ns.ns.ns.ns:not(.pg-main) body .navbar-top + .container.text-center{background:#fff!important}
+ html.ns.ns.ns.ns:not(.pg-main) body .navbar-top + .container.text-center{border-bottom:1px solid #e8e8e8!important}
+ html.ns.ns.ns.ns:not(.pg-main) body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle{color:#111!important}
+ html.ns.ns.ns.ns:not(.pg-main) body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle:hover{color:#111!important}
+ html.ns.ns.ns.ns:not(.pg-main) body .navbar .navbar-brand>img{filter:invert(1)!important}
+ html.ns.ns.ns.ns:not(.pg-main) body .navbar .top_nav_right a,html.ns.ns.ns.ns:not(.pg-main) body .navbar .top_nav_right i,html.ns.ns.ns.ns:not(.pg-main) body .navbar .top_nav_right span{color:#111!important}
+ html.ns.ns.ns.ns:not(.pg-main) body .navbar .top_nav_right .badge,html.ns.ns.ns.ns:not(.pg-main) body .navbar .top_nav_right .label{background:#111!important;color:#fff!important}
+}
+
 /* ===== 섹션 제목 변경: MD'S PICK → Editor's Choice, Picks & Guides → Stories & Guides ===== */
 html.ns.ns.pg-main body .main_banner_cont_type_3:first-child>h3 strong,
 html.ns.ns.pg-main body .main_banner_cont_type_1>h3 strong{display:none}
@@ -928,6 +939,21 @@ html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row>.add-fav+.toolti
 html.ns.ns.ns.ns.pg-main body .main_items_type1 .add-fav{display:none!important}
 /* 12/22 상품 목록: 긴 상품명도 줄임표 없이 전부 표시 (메인은 기존 2줄 유지) */
 html.ns.ns.ns.ns:not(.pg-main) body .main_items_type1 .description h5 a{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important;white-space:normal!important;text-overflow:clip!important;height:auto!important;max-height:none!important}
+
+/* ===== 12/22 홈페이지 팝업: 화면 높이에 맞춤 + 하단 2분할 버튼(오늘 하루 보지 않기 | 닫기) ===== */
+html.ns.ns.ns body #modal_cont_popup_multi{width:fit-content!important;max-width:min(860px,92vw)!important;padding:0!important;margin:0 auto!important;background:#fff!important;border-radius:0!important;overflow:hidden}
+html.ns.ns.ns body #modal_cont_popup_multi>h2#popup_multi_title{display:none!important}
+html.ns.ns.ns body #modal_cont_popup_multi>p{margin:0!important;padding:0!important;line-height:0}
+html.ns.ns.ns body #modal_cont_popup_multi>p>br{display:none}
+html.ns.ns.ns body #modal_cont_popup_multi #popup_multi_img{display:block!important;width:auto!important;max-width:100%!important;height:auto!important;max-height:calc(85vh - 50px)!important;margin:0 auto}
+html.ns.ns.ns body #modal_cont_popup_multi .mfp-close{color:#fff!important;opacity:.9;text-shadow:0 1px 4px rgba(0,0,0,.5);font-size:30px!important;top:4px!important;right:4px!important}
+html.ns.ns.ns body #popup_today_close_cont{float:none!important;display:grid!important;grid-template-columns:1fr 1fr;width:100%!important;height:50px;margin:0!important;padding:0!important}
+html.ns.ns.ns body #popup_today_close_cont .icheckbox_square{position:absolute!important;width:1px!important;height:1px!important;opacity:0!important;overflow:hidden;margin:0!important}
+html.ns.ns.ns body #popup_today_close_cont label,html.ns.ns.ns body #popup_today_close_cont #popup_multi_close{display:flex!important;align-items:center;justify-content:center;height:50px!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;font-size:13px!important;line-height:1!important;cursor:pointer;box-shadow:none!important;width:100%!important}
+html.ns.ns.ns body #popup_today_close_cont label{background:#f2f2f2!important;color:#555!important;font-weight:500!important}
+html.ns.ns.ns body #popup_today_close_cont label:hover{background:#e8e8e8!important;color:#111!important}
+html.ns.ns.ns body #popup_today_close_cont #popup_multi_close{background:#111!important;color:#fff!important;font-weight:700!important;letter-spacing:.04em}
+html.ns.ns.ns body #popup_today_close_cont #popup_multi_close:hover{background:#000!important}
 
 /* ===== 12/21 상세(주문) 화면 — 시안별 디자인 (gen_pdp.py로 생성) ===== */
 html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .post_border_cont_dv,html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .product_view_txt>.row .gap{display:none!important}

@@ -309,3 +309,12 @@ html.ns.v-b.ns.pg-main body .main_banner_cont_type_1.ns-st .cont_9_1:nth-child(1
 html.ns.v-b.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product{cursor:pointer}
 html.ns.v-b.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child .product>.item_hover_option_bt:not(.image):after{transition:background .25s,color .25s}
 html.ns.v-b.ns.pg-main body .main_banner_cont_type_3:nth-child(2):not(:has(iframe)) .main_items_type1:first-child:hover .product>.item_hover_option_bt:not(.image):after{background:#e10b25!important;color:#fff!important}
+
+/* ===== 12/22 목록·상세 등 메인 외 페이지: 검정은 유지, 높이를 줄이고 글자를 가늘게 ===== */
+@media (min-width:992px){
+ html.ns.v-b.ns.ns:not(.pg-main) body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle{height:42px!important;line-height:42px!important;font-weight:400!important;font-size:12px!important;letter-spacing:.1em!important;color:rgba(255,255,255,.82)!important}
+ html.ns.v-b.ns.ns:not(.pg-main) body .navbar ul.nav.navbar-nav>li>a.dropdown-toggle:hover{color:#fff!important}
+ html.ns.v-b.ns.ns:not(.pg-main) body .navbar .navbar-brand{height:42px!important}
+ html.ns.v-b.ns.ns:not(.pg-main) body .navbar .navbar-brand>img{height:19px!important}
+ html.ns.v-b.ns.ns:not(.pg-main) body .navbar .top_nav_right i{font-size:15px!important}
+}
