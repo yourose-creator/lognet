@@ -981,6 +981,20 @@ html.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter)>.btn_filter:hover,h
 html.ns.ns.ns body .col-lg-12:has(>.btn_filter)>.btn_filter:before,html.ns.ns.ns body .col-lg-12:has(>.btn_filter)>.btn_filter:after{content:none!important;display:none!important}
 html.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter),html.ns.ns.ns[data-ns="D"] body .col-lg-12:has(>.btn_filter){column-gap:0!important}
 html.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter)>.ns-cnt,html.ns.ns.ns[data-ns="D"] body .col-lg-12:has(>.btn_filter)>.ns-cnt{padding-left:24px!important}
+/* 12/22 C 목록 타이틀: 검정 타이틀 띠(5번) — 흰 제목 + 빨간 상품 수 + 흰 필터 버튼 */
+html.ns.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter){background:#0b0b0b;padding:30px 34px 26px!important;align-items:flex-end;column-gap:12px!important;margin-bottom:26px}
+html.ns.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter)>h1{order:1;flex:0 1 auto!important;font-family:"Inter","Noto Sans KR",sans-serif!important;font-size:40px!important;font-weight:800!important;line-height:1.05!important;text-transform:none;color:#fff!important;border:0!important;padding:0!important}
+html.ns.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter)>.ns-cnt{order:2;align-self:flex-end;margin:0 auto 6px 0!important;padding:0!important;border:0!important;font-family:"Inter",sans-serif;font-size:14px;font-weight:700;letter-spacing:0;color:#e10b25}
+html.ns.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter)>.btn_filter{order:3;margin:0!important;height:38px!important;padding:0 16px!important;border:0!important;background:#fff!important;color:#111!important;font-size:13px!important;letter-spacing:0}
+html.ns.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter)>.btn_filter:hover{background:#e10b25!important;color:#fff!important}
+html.ns.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter)>.change-order{order:4}
+html.ns.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter)>.change-order select{height:38px!important;padding:0 32px 0 14px!important;border:1px solid #444!important;color:#fff!important;background:#0b0b0b url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2710%27 height=%276%27%3E%3Cpath d=%27M1 1l4 4 4-4%27 fill=%27none%27 stroke=%27%23fff%27 stroke-width=%271.6%27/%3E%3C/svg%3E") no-repeat right 12px center!important}
+html.ns.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter)>.change-order select option{color:#111;background:#fff}
+@media (max-width:991px){
+ html.ns.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter){padding:22px 18px 18px!important;row-gap:14px!important}
+ html.ns.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter)>h1{font-size:28px!important}
+ html.ns.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter)>.ns-cnt{margin-bottom:3px!important}
+}
 
 /* ===== 12/21 상세(주문) 화면 — 시안별 디자인 (gen_pdp.py로 생성) ===== */
 html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .post_border_cont_dv,html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .product_view_txt>.row .gap{display:none!important}

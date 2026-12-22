@@ -476,11 +476,11 @@
     for (var i = 0; i < bs.length; i++) { var hh = bs[i].parentNode.querySelector(':scope > h1'); if (hh) { b = bs[i]; h = hh; break; } }
     if (!b || b.getAttribute('data-ns')) return true;
     b.setAttribute('data-ns', '1');
-    var dark = /^[CD]$/.test(skin());
+    var dark = skin() === 'D';
     var t = document.createElement('span'); t.textContent = dark ? 'FILTER' : '필터'; b.appendChild(t);
     var m = (document.body.innerText.match(/Total\s+(\d+)\s+result/) || [])[1];
     if (m) {
-      var c = document.createElement('span'); c.className = 'ns-cnt'; c.textContent = dark ? m + ' PRODUCTS' : m + '개 상품';
+      var c = document.createElement('span'); c.className = 'ns-cnt'; c.textContent = dark ? m + ' PRODUCTS' : (skin() === 'C' ? m : m + '개 상품');
       h.parentNode.insertBefore(c, h.nextSibling);
     }
     if (dark) { var br = document.createElement('span'); br.className = 'ns-br'; h.parentNode.appendChild(br); }
