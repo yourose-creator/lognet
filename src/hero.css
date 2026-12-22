@@ -198,3 +198,16 @@ html.ns.pg-main body .main_items_type1 .description h5 a .ns-color{display:block
 /* 12/21: Explore Alpinestars 설명 */
 html.ns.pg-main[data-ns="C"] body .ns-st-sub{color:rgba(255,255,255,.6);margin:-8px 0 24px}
 @media (max-width:991px){html.ns.pg-main[data-ns="C"] body .ns-st-sub{margin:-6px 0 16px}}
+
+/* ===== 12/22 품절 상품: 사진 흐리게 + NEW·BEST 라벨 회색 + 품절 칩은 라벨 아래 + 가격 취소선 (라벨 겹침 해결 10번) ===== */
+html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .image img{opacity:.45!important}
+html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .new-product,
+html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .best-product,
+html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .discount{background:#f2f2f2!important;color:#999!important;box-shadow:none!important}
+html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .new-product:before,
+html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .best-product:before,
+html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .discount:before{background:#bbb!important}
+html.ns.ns.ns.ns body .main_items_type1 .product>.soldout{position:absolute!important;top:38px!important;left:10px!important;right:auto!important;bottom:auto!important;z-index:3!important;display:inline-flex!important;align-items:center;height:22px!important;line-height:22px!important;padding:0 9px!important;margin:0!important;background:#777!important;color:#fff!important;font-size:10px!important;font-weight:600!important;letter-spacing:.08em;border-radius:3px!important;box-shadow:none!important;width:auto!important}
+html.ns.ns.ns.ns body .main_items_type1 .product:not(:has(.new-product,.best-product,.discount))>.soldout{top:10px!important}
+html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .price span{text-decoration:line-through;color:#aaa!important}
+html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .price:after{content:"품절";margin-left:6px;font-size:12px;font-weight:700;color:#777;text-decoration:none}
