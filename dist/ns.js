@@ -470,6 +470,24 @@
   }, true);
   function popLabel() { var l = document.querySelector('#popup_today_close_cont label'); if (l && !l.getAttribute('data-ns')) { l.setAttribute('data-ns', '1'); l.textContent = '오늘 하루 보지 않기'; } return true; }
 
-  function run() { var a = stripD(), b = storiesC(), c = quick(), d = hero(), e = ecSub(), f = nameSplit(), g = pdpTitle(); favMove(); popLabel(); if (!(a && b && c && d && e && f && g) && ++tries < 40) setTimeout(run, 250); }
+  /* 12/22 상품 목록 타이틀: 필터 버튼에 글자, 상품 수 표시 */
+  function listHead() {
+    var b = document.querySelector('.btn_filter');
+    if (!b || b.getAttribute('data-ns')) return true;
+    var h = b.parentNode.querySelector('h1');
+    if (!h) return false;
+    b.setAttribute('data-ns', '1');
+    var dark = /^[CD]$/.test(skin());
+    var t = document.createElement('span'); t.textContent = dark ? 'FILTER' : '필터'; b.appendChild(t);
+    var m = (document.body.innerText.match(/Total\s+(\d+)\s+result/) || [])[1];
+    if (m) {
+      var c = document.createElement('span'); c.className = 'ns-cnt'; c.textContent = dark ? m + ' PRODUCTS' : m + '개 상품';
+      h.parentNode.insertBefore(c, h.nextSibling);
+    }
+    if (dark) { var br = document.createElement('span'); br.className = 'ns-br'; h.parentNode.appendChild(br); }
+    return true;
+  }
+
+  function run() { var a = stripD(), b = storiesC(), c = quick(), d = hero(), e = ecSub(), f = nameSplit(), g = pdpTitle(); favMove(); popLabel(); listHead(); if (!(a && b && c && d && e && f && g) && ++tries < 40) setTimeout(run, 250); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
