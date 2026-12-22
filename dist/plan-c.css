@@ -994,6 +994,8 @@ html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row>.add-fav.on i{co
 html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row>.add-fav+.tooltip,html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row .tooltip{display:none!important}
 /* 12/22 메인 화면에서는 관심상품 하트 숨김 (목록에서만 표시) */
 html.ns.ns.ns.ns.pg-main body .main_items_type1 .add-fav{display:none!important}
+/* 12/22 상품 목록: 긴 상품명도 줄임표 없이 전부 표시 (메인은 기존 2줄 유지) */
+html.ns.ns.ns.ns:not(.pg-main) body .main_items_type1 .description h5 a{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important;white-space:normal!important;text-overflow:clip!important;height:auto!important;max-height:none!important}
 
 /* ===== 12/21 상세(주문) 화면 — 시안별 디자인 (gen_pdp.py로 생성) ===== */
 html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .post_border_cont_dv,html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .product_view_txt>.row .gap{display:none!important}
@@ -1038,6 +1040,15 @@ html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .buy_btn_groupcont>div:f
 html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .buy_btn_groupcont>div:has(>button[style*="display: none"]),html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .buy_btn_groupcont>div:has(>button[style*="display:none"]){display:none!important}
 html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #btn_go_checkout,html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #btn_add_cart,html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #btn_add_wishlist,html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #btn_add_restock{width:100%!important;margin:0!important;box-shadow:none!important;text-shadow:none!important;height:52px!important;line-height:1!important;font-size:14px!important;font-weight:600!important;letter-spacing:.04em;padding:0 10px!important;display:flex!important;align-items:center;justify-content:center}
 html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #btn_go_checkout{height:56px!important;font-size:15px!important}
+html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .buy_btn_groupcont{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 52px!important}
+html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .buy_btn_groupcont>div:nth-child(2){order:2}
+html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .buy_btn_groupcont>div:nth-child(4){order:3}
+html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .buy_btn_groupcont>div:nth-child(3){order:4}
+html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .buy_btn_groupcont:not(:has(>div:nth-child(4)>button:not([style*="display: none"]):not([style*="display:none"]))){grid-template-columns:minmax(0,1fr) 52px!important}
+html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #btn_add_wishlist{font-size:0!important;letter-spacing:0!important;padding:0!important;position:relative}
+html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #btn_add_wishlist:before{content:"";width:20px;height:20px;background-color:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 7 4.5c2.1 0 3.6 1.2 5 3 1.4-1.8 2.9-3 5-3 3.6 0 5.6 3.5 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z%27 fill=%27none%27 stroke=%27black%27 stroke-width=%271.8%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 7 4.5c2.1 0 3.6 1.2 5 3 1.4-1.8 2.9-3 5-3 3.6 0 5.6 3.5 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z%27 fill=%27none%27 stroke=%27black%27 stroke-width=%271.8%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .2s}
+html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #btn_add_wishlist:hover:before{transform:scale(1.12)}
+html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #btn_add_wishlist.active,html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #btn_add_wishlist.on,html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #btn_add_wishlist.wished{color:#e10b25!important}
 html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .addto.row:not(.buy_btn_groupcont){margin:10px 0 0!important;float:none!important}
 html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .addto.row:not(.buy_btn_groupcont)>div{padding:0!important;float:none!important;width:100%!important}
 html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #thumbCarousel img,html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #thumbCarousel .slick-current img{outline:0!important}
