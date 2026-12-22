@@ -897,7 +897,8 @@ html.ns.pg-main[data-ns="C"] body .ns-st-sub{color:rgba(255,255,255,.6);margin:-
 @media (max-width:991px){html.ns.pg-main[data-ns="C"] body .ns-st-sub{margin:-6px 0 16px}}
 
 /* ===== 12/22 품절 상품: 사진 흐리게 + NEW·BEST 라벨 회색 + 품절 칩은 라벨 아래 + 가격 취소선 (라벨 겹침 해결 10번) ===== */
-html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .image img{opacity:.45!important}
+html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .image img{opacity:.45!important;transition:opacity .3s ease!important}
+html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout):hover .image img{opacity:1!important}
 html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .new-product,
 html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .best-product,
 html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .discount{background:#f2f2f2!important;color:#999!important;box-shadow:none!important}
