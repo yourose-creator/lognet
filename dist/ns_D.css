@@ -961,6 +961,10 @@ html.ns.ns.ns.ns body .main_items_type1 .product>.soldout{position:absolute!impo
 html.ns.ns.ns.ns body .main_items_type1 .product:not(:has(.new-product,.best-product,.discount))>.soldout{top:10px!important}
 html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .price span{text-decoration:line-through;color:#aaa!important}
 html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .price:after{content:"품절";margin-left:6px;font-size:12px;font-weight:700;color:#777;text-decoration:none}
+/* 12/22 C·D: 품절 표시를 칩 대신 사진 하단 검정 띠(SOLD OUT)로 */
+html.ns.ns.ns.ns[data-ns="C"] body .main_items_type1 .product>.soldout,html.ns.ns.ns.ns[data-ns="D"] body .main_items_type1 .product>.soldout{display:none!important}
+html.ns.ns.ns.ns[data-ns="C"] body .main_items_type1 .product:has(>.soldout)>.image,html.ns.ns.ns.ns[data-ns="D"] body .main_items_type1 .product:has(>.soldout)>.image{position:relative!important}
+html.ns.ns.ns.ns[data-ns="C"] body .main_items_type1 .product:has(>.soldout)>.image:after,html.ns.ns.ns.ns[data-ns="D"] body .main_items_type1 .product:has(>.soldout)>.image:after{content:"SOLD OUT"!important;position:absolute!important;left:0!important;right:0!important;bottom:0!important;top:auto!important;z-index:3!important;height:34px!important;display:flex!important;align-items:center;justify-content:center;background:rgba(17,17,17,.88)!important;color:#fff!important;font-size:12px!important;font-weight:700!important;letter-spacing:.22em!important;pointer-events:none;opacity:1!important;transform:none!important}
 
 /* ===== 12/21 상세(주문) 화면 — 시안별 디자인 (gen_pdp.py로 생성) ===== */
 html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .post_border_cont_dv,html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .product_view_txt>.row .gap{display:none!important}
