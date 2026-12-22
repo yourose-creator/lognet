@@ -472,10 +472,9 @@
 
   /* 12/22 상품 목록 타이틀: 필터 버튼에 글자, 상품 수 표시 */
   function listHead() {
-    var b = document.querySelector('.btn_filter');
+    var bs = document.querySelectorAll('.btn_filter'), b = null, h = null;
+    for (var i = 0; i < bs.length; i++) { var hh = bs[i].parentNode.querySelector(':scope > h1'); if (hh) { b = bs[i]; h = hh; break; } }
     if (!b || b.getAttribute('data-ns')) return true;
-    var h = b.parentNode.querySelector('h1');
-    if (!h) return false;
     b.setAttribute('data-ns', '1');
     var dark = /^[CD]$/.test(skin());
     var t = document.createElement('span'); t.textContent = dark ? 'FILTER' : '필터'; b.appendChild(t);
