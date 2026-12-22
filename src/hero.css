@@ -270,3 +270,6 @@ html.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter)>.btn_filter:hover,h
  html.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter)>h1,html.ns.ns.ns[data-ns="D"] body .col-lg-12:has(>.btn_filter)>h1{font-size:42px!important}
  html.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter)>.ns-cnt,html.ns.ns.ns[data-ns="D"] body .col-lg-12:has(>.btn_filter)>.ns-cnt{font-size:14px;padding-bottom:8px}
 }
+html.ns.ns.ns body .col-lg-12:has(>.btn_filter)>.btn_filter:before,html.ns.ns.ns body .col-lg-12:has(>.btn_filter)>.btn_filter:after{content:none!important;display:none!important}
+html.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter),html.ns.ns.ns[data-ns="D"] body .col-lg-12:has(>.btn_filter){column-gap:0!important}
+html.ns.ns.ns[data-ns="C"] body .col-lg-12:has(>.btn_filter)>.ns-cnt,html.ns.ns.ns[data-ns="D"] body .col-lg-12:has(>.btn_filter)>.ns-cnt{padding-left:24px!important}
