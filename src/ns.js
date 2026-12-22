@@ -453,7 +453,7 @@
     return true;
   }
   if (window.MutationObserver) {
-    var favT; new MutationObserver(function () { clearTimeout(favT); favT = setTimeout(favMove, 150); }).observe(document.documentElement, { childList: true, subtree: true });
+    var favT; new MutationObserver(function () { clearTimeout(favT); favT = setTimeout(function () { favMove(); try { listHead(); popLabel(); } catch (x) {} }, 150); }).observe(document.documentElement, { childList: true, subtree: true });
   }
 
   /* 12/22 팝업: '오늘 하루 보지 않기'를 누르면 체크 후 바로 닫기 */
@@ -490,4 +490,5 @@
 
   function run() { var a = stripD(), b = storiesC(), c = quick(), d = hero(), e = ecSub(), f = nameSplit(), g = pdpTitle(); favMove(); popLabel(); listHead(); if (!(a && b && c && d && e && f && g) && ++tries < 40) setTimeout(run, 250); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+  window.addEventListener('load', function () { try { listHead(); popLabel(); favMove(); } catch (x) {} });
 })();
