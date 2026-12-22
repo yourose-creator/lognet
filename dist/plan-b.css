@@ -959,6 +959,8 @@ html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row>.add-fav i.glyph
 html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row>.add-fav.active i,
 html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row>.add-fav.on i{color:#e10b25!important}
 html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row>.add-fav+.tooltip,html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row .tooltip{display:none!important}
+/* 12/22 메인 화면에서는 관심상품 하트 숨김 (목록에서만 표시) */
+html.ns.ns.ns.ns.pg-main body .main_items_type1 .add-fav{display:none!important}
 
 /* ===== 12/21 상세(주문) 화면 — 시안별 디자인 (gen_pdp.py로 생성) ===== */
 html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .post_border_cont_dv,html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .product_view_txt>.row .gap{display:none!important}

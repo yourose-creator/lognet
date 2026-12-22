@@ -440,6 +440,7 @@
 
   /* 12/22 관심상품 하트: 사진 위 → 상품명 오른쪽으로 옮김 (모바일에서도 항상 보이게) */
   function favMove() {
+    if (H.classList.contains('pg-main')) return true;
     var fs = document.querySelectorAll('.main_items_type1 .product > .add-fav:not([data-ns-f])');
     [].forEach.call(fs, function (f) {
       var p = f.parentNode, d = p.querySelector('.description');
