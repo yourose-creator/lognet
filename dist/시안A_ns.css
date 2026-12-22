@@ -986,8 +986,8 @@ html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .addto.row:not(.buy_btn_
 html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #thumbCarousel img,html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #thumbCarousel .slick-current img{outline:0!important}
 @media (min-width:992px){
 html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .row.transitionfx{display:flex!important;align-items:flex-start}
-html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .row.transitionfx>div:first-child{flex:0 0 56%!important;max-width:none!important;width:auto!important;float:none!important}
-html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #navigation_right_cont{flex:0 0 44%!important;max-width:none!important;width:auto!important;float:none!important;padding-left:48px!important;position:sticky!important;top:110px}
+html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form .row.transitionfx>div:first-child{flex:0 0 56%!important;min-width:0!important;max-width:none!important;width:auto!important;float:none!important}
+html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #navigation_right_cont{flex:1 1 0!important;min-width:0!important;max-width:none!important;width:auto!important;float:none!important;padding-left:48px!important;position:sticky!important;top:110px}
 html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #itemCarousel,html.ns.ns.ns.ns.ns.pg-detail body #product-detail-form #thumbCarousel{width:100%!important;float:none!important}
 }
 
