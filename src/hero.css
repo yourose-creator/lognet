@@ -216,3 +216,14 @@ html.ns.ns.ns.ns body .main_items_type1 .product:has(>.soldout) .price:after{con
 html.ns.ns.ns.ns[data-ns="C"] body .main_items_type1 .product>.soldout,html.ns.ns.ns.ns[data-ns="D"] body .main_items_type1 .product>.soldout{display:none!important}
 html.ns.ns.ns.ns[data-ns="C"] body .main_items_type1 .product:has(>.soldout)>.image,html.ns.ns.ns.ns[data-ns="D"] body .main_items_type1 .product:has(>.soldout)>.image{position:relative!important}
 html.ns.ns.ns.ns[data-ns="C"] body .main_items_type1 .product:has(>.soldout)>.image:after,html.ns.ns.ns.ns[data-ns="D"] body .main_items_type1 .product:has(>.soldout)>.image:after{content:"SOLD OUT"!important;position:absolute!important;left:0!important;right:0!important;bottom:0!important;top:auto!important;z-index:3!important;height:34px!important;display:flex!important;align-items:center;justify-content:center;background:rgba(17,17,17,.88)!important;color:#fff!important;font-size:12px!important;font-weight:700!important;letter-spacing:.22em!important;pointer-events:none;opacity:1!important;transform:none!important}
+
+/* ===== 12/22 관심상품 하트: 상품명 오른쪽 (ns.js가 .description 안으로 옮김) ===== */
+html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row{display:flex!important;align-items:flex-start;gap:8px}
+html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row>h5{flex:1 1 auto;min-width:0}
+html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row>.add-fav{position:static!important;flex:0 0 auto;display:inline-flex!important;align-items:center;justify-content:center;width:24px!important;height:24px!important;margin:0 -4px 0 0!important;padding:0!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;opacity:1!important;visibility:visible!important;transform:none!important;cursor:pointer;pointer-events:auto!important}
+html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row>.add-fav i{position:static!important;top:0!important;font-size:15px!important;color:inherit!important;line-height:1!important;transition:transform .2s}
+html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row>.add-fav:hover i{transform:scale(1.15)}
+html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row>.add-fav i.glyphicon-heart,
+html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row>.add-fav.active i,
+html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row>.add-fav.on i{color:#e10b25!important}
+html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row>.add-fav+.tooltip,html.ns.ns.ns.ns body .main_items_type1 .description.ns-fav-row .tooltip{display:none!important}

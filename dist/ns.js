@@ -438,6 +438,23 @@
     return true;
   }
 
-  function run() { var a = stripD(), b = storiesC(), c = quick(), d = hero(), e = ecSub(), f = nameSplit(), g = pdpTitle(); if (!(a && b && c && d && e && f && g) && ++tries < 40) setTimeout(run, 250); }
+  /* 12/22 관심상품 하트: 사진 위 → 상품명 오른쪽으로 옮김 (모바일에서도 항상 보이게) */
+  function favMove() {
+    var fs = document.querySelectorAll('.main_items_type1 .product > .add-fav:not([data-ns-f])');
+    [].forEach.call(fs, function (f) {
+      var p = f.parentNode, d = p.querySelector('.description');
+      if (!d) return;
+      f.setAttribute('data-ns-f', '1');
+      var a = d.querySelector('h5 a'); if (a) f.style.color = getComputedStyle(a).color;
+      d.classList.add('ns-fav-row');
+      d.appendChild(f);
+    });
+    return true;
+  }
+  if (window.MutationObserver) {
+    var favT; new MutationObserver(function () { clearTimeout(favT); favT = setTimeout(favMove, 150); }).observe(document.documentElement, { childList: true, subtree: true });
+  }
+
+  function run() { var a = stripD(), b = storiesC(), c = quick(), d = hero(), e = ecSub(), f = nameSplit(), g = pdpTitle(); favMove(); if (!(a && b && c && d && e && f && g) && ++tries < 40) setTimeout(run, 250); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
